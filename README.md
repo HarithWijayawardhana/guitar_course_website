@@ -93,11 +93,27 @@ practice sessions, spaced-review boxes, badges already celebrated, settings.
   intervals 1 → 3 → 7 → 14 → 30 → 60 → 120 days, and "Needs work" sends it back to 1 day.
 - **Badges** are derived from state (`src/lib/achievements.js`), so they never drift.
 
-## Accounts (`src/lib/auth.js`, `/account`)
+## Accounts and the database (Supabase)
 
-Accounts are local to the browser until there is a backend. Each account stores a username, a random salt and a PBKDF2-SHA256 hash of the password (210,000 iterations, Web Crypto); the password itself is never stored. Each account's progress lives under `fretpath:progress:v1:user:<username>`, and guest progress stays under `fretpath:progress:v1`. When you create an account, "Keep my current progress" copies the guest history into it. `/account?create=<name>` pre-fills the username.
+People sign up and sign in with a **username and password only**. Accounts and progress are stored in Supabase (Postgres), provisioned through the Vercel Marketplace, so progress follows a learner across devices. Visitors who never sign in keep their progress in the browser as a guest.
 
-This keeps profiles separate on a shared browser, but it is not real security: anyone using the browser can read localStorage. Signing in on other devices needs a server; the account records already have the shape a server would store.
+- **Sign-up** runs on the server: `api/signup.js` (a Vercel Function) checks the username, creates the Supabase user and can copy the guest progress into the new account. Supabase Auth needs an email, so each account gets a made-up address, `<username>@users.fretpath.invalid`, created already confirmed. No email is ever sent, so there is no password reset by email.
+- **Sign-in** uses Supabase Auth from the browser (`src/lib/auth.js`). Supabase stores and checks the hashed passwords.
+- **Sync** (`src/lib/cloudSync.js`): changes are cached locally and uploaded about 1.5 seconds later. On sign-in the newer of the server copy and the local copy wins.
+- **Tables** (`supabase/schema.sql`): `profiles` (username) and `progress` (the whole progress object as JSON). Row level security lets each user read and write only their own rows; signed-out visitors can read nothing.
+
+Setup on a new machine:
+
+```bash
+vercel link                 # connect the folder to the Vercel project
+vercel env pull             # writes the Supabase keys to .env.local (git-ignored)
+npm run db:setup            # creates the tables and access rules (safe to re-run)
+npm run dev                 # also serves /api/signup locally
+```
+
+Only the public URL and publishable key (`NEXT_PUBLIC_*`) reach the browser. The service-role key is used only by `api/signup.js`.
+
+Supabase also allows sign-ups straight from the browser with a real email. The site never uses that path, so you can turn it off in the Supabase dashboard (Authentication → Sign In / Providers → "Allow new users to sign up"); sign-up through `/api/signup` keeps working because it uses the admin key.
 
 ## Structure
 

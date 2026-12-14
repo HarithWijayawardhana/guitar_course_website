@@ -1,5 +1,5 @@
 /**
- * Progress store.
+ * Progress store (guest progress in localStorage; signed-in progress syncs to Supabase via cloudSync.js).
  *
  * All learner state lives in ONE serialisable object (see `emptyState`), read and
  * written through a small storage adapter. Today the adapter is localStorage; to move
@@ -31,19 +31,21 @@ export const emptyState = () => ({
   settings: { dailyGoal: 20 },
 })
 
-/** Guest progress uses the original key; each signed-in account gets its own key. */
-const keyFor = (username) => (username ? `${STORAGE_KEY}:user:${username}` : STORAGE_KEY)
+/** Fill in any fields a stored or downloaded state is missing. */
+export function normalizeState(parsed) {
+  const base = emptyState()
+  if (!parsed || typeof parsed !== 'object') return base
+  return { ...base, ...parsed, settings: { ...base.settings, ...parsed.settings } }
+}
 
+/** Guests' progress lives under STORAGE_KEY; signed-in accounts use their own cache key (see cloudSync.js). */
 export function createLocalStorageAdapter(key = STORAGE_KEY) {
   return {
     key,
     load() {
       try {
         const raw = localStorage.getItem(key)
-        if (!raw) return emptyState()
-        const parsed = JSON.parse(raw)
-        const base = emptyState()
-        return { ...base, ...parsed, settings: { ...base.settings, ...parsed.settings } }
+        return raw ? normalizeState(JSON.parse(raw)) : emptyState()
       } catch {
         return emptyState()
       }
@@ -59,24 +61,27 @@ export function createLocalStorageAdapter(key = STORAGE_KEY) {
 }
 export const localStorageAdapter = createLocalStorageAdapter()
 
-/** Point the store at a signed-in account's progress (or back to the guest's with null). */
-export function switchStorageUser(username) {
-  setAdapter(createLocalStorageAdapter(keyFor(username)))
-}
+/** The progress this browser made while signed out. */
+export const guestState = () => localStorageAdapter.load()
 
 /** Whether this browser holds progress made before signing in. */
 export function guestHasProgress() {
-  const g = localStorageAdapter.load()
+  const g = guestState()
   return !!(g.placement || Object.keys(g.stages).length || g.practice.length)
 }
 
-/** Copy the guest history into an account (used when creating an account). */
-export function copyGuestTo(username) {
-  const raw = localStorage.getItem(STORAGE_KEY)
-  if (raw) localStorage.setItem(keyFor(username), raw)
-}
-
 let adapter = localStorageAdapter
+export const getAdapter = () => adapter
+
+/**
+ * Replace the whole state with a newer copy (for example one downloaded from the server).
+ * It is cached locally but not sent back, since it came from there.
+ */
+export function replaceState(next) {
+  state = normalizeState(next)
+  ;(adapter.saveLocal ?? adapter.save)(state)
+  emit()
+}
 let state = typeof window !== 'undefined' ? adapter.load() : emptyState()
 const listeners = new Set()
 

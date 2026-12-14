@@ -1,9 +1,10 @@
 import { useState } from 'react'
 import { Link, useNavigate, useSearchParams } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
-import { UserRound, LogOut, KeyRound, UserPlus, History } from 'lucide-react'
+import { UserRound, LogOut, KeyRound, UserPlus, History, Cloud, CloudOff, RefreshCw } from 'lucide-react'
 import { Page } from '../components/motion'
-import { createAccount, signIn, signOut, useCurrentUser, accountExists, guestHasProgress, MIN_PASSWORD } from '../lib/auth'
+import { createAccount, signIn, signOut, useCurrentUser, guestHasProgress, accountsEnabled, MIN_PASSWORD } from '../lib/auth'
+import { useSyncStatus } from '../lib/cloudSync'
 import { useProgress, overallProgress, totalMinutes, streak, currentStage } from '../lib/progress'
 
 const field = 'w-full rounded-xl border border-white/10 bg-white/[0.04] px-4 py-3 text-cream placeholder:text-muted focus:border-amber-brand/60 focus:outline-none focus:ring-2 focus:ring-amber-brand/30'
@@ -29,6 +30,19 @@ function Summary() {
   )
 }
 
+function SyncNote() {
+  const status = useSyncStatus()
+  const [I, text, color] = {
+    saving: [RefreshCw, 'Saving to your account…', 'text-sand'],
+    offline: [CloudOff, 'Can’t reach the server. Changes are kept on this device and will upload when you’re back online.', 'text-ember'],
+  }[status] ?? [Cloud, 'Progress is saved to your account. Sign in on any device to pick up where you left off.', 'text-muted']
+  return (
+    <p className={`mt-6 flex items-start gap-2 text-xs ${color}`} role="status">
+      <I size={14} className={`mt-px shrink-0 ${status === 'saving' ? 'animate-spin' : ''}`} aria-hidden="true" /> {text}
+    </p>
+  )
+}
+
 export default function AccountPage() {
   const user = useCurrentUser()
   const navigate = useNavigate()
@@ -47,7 +61,6 @@ export default function AccountPage() {
     e.preventDefault()
     setError('')
     if (mode === 'create' && password !== confirm) return setError('The passwords don’t match.')
-    if (mode === 'create' && accountExists(username)) return setError('That username is taken on this device.')
     setBusy(true)
     try {
       if (mode === 'create') await createAccount(username, password, { keepGuestProgress: hasGuest && keep })
@@ -79,7 +92,7 @@ export default function AccountPage() {
               <Link to="/path" className="btn-primary">Continue learning</Link>
               <button className="btn-ghost" onClick={signOut}><LogOut size={16} aria-hidden="true" /> Sign out</button>
             </div>
-            <p className="mt-6 text-xs text-muted">Your account and progress are saved in this browser only.</p>
+            <SyncNote />
           </div>
         ) : (
           <div className="card p-8">
@@ -125,11 +138,11 @@ export default function AccountPage() {
                 )}
               </AnimatePresence>
               {error && <p role="alert" className="text-sm font-medium text-ember">{error}</p>}
-              <button type="submit" className="btn-primary w-full justify-center" disabled={busy || !username || !password}>
+              <button type="submit" className="btn-primary w-full justify-center" disabled={busy || !username || !password || !accountsEnabled}>
                 {busy ? 'One moment…' : mode === 'create' ? 'Create account' : 'Sign in'}
               </button>
             </form>
-            <p className="mt-6 text-xs text-muted">Accounts are stored in this browser only, so sign in on the same browser to see your progress.</p>
+            <p className="mt-6 text-xs text-muted">{accountsEnabled ? 'Your progress is saved to your account, so you can sign in on any device. No email needed.' : 'Accounts are unavailable right now. Your progress is still saved in this browser.'}</p>
           </div>
         )}
       </main>
