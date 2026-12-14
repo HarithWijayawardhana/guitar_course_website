@@ -76,7 +76,7 @@ function lockPage({ nextPath = '/', error = '', status = 401 } = {}) {
 </head>
 <body>
   <main class="card">
-    <div class="logo"><img src="/favicon.svg" alt="" />Fret<span>path</span></div>
+    <div class="logo"><img src="/favicon.svg" alt="" /><div>Fret<span>path</span></div></div>
     <h1>Private preview</h1>
     <p>Enter the password to continue.</p>
     <form method="post" action="${UNLOCK_PATH}">
