@@ -1,0 +1,41 @@
+{
+  "name": "Fretpath",
+  "tagline": "One path. Every stage. Your sound.",
+  "hero": {
+    "headline": "Learn guitar on one unbroken path",
+    "sub": "48 stages, from the first time you pick up a guitar to writing and recording your own music. A placement quiz finds where you start, every stage ends with a check, and old skills come back for review before you forget them.",
+    "image": "https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=2000&q=70",
+    "imageSmall": "https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=900&q=60",
+    "imageAlt": "Close-up of hands playing an acoustic guitar in warm, low light",
+    "_imageNote": "PLACEHOLDER from Unsplash (credit the photographer from the photo's Unsplash page). Replace with your own photo or video at any time."
+  },
+  "secondaryImage": {
+    "src": "https://images.unsplash.com/photo-1550291652-6ea9114a47b1?auto=format&fit=crop&w=1200&q=65",
+    "alt": "An electric guitar leaning against an amplifier in a wood-panelled room",
+    "_imageNote": "PLACEHOLDER from Unsplash. Replace freely."
+  },
+  "howItWorks": [
+    { "icon": "Compass", "title": "Find your stage", "text": "A 5-minute adaptive quiz checks skills, theory and your ear, then drops you at the exact stage you need. No re-learning what you already know." },
+    { "icon": "PlayCircle", "title": "Watch, then play", "text": "Each stage pairs a hand-picked video lesson with written theory, animated diagrams and a tempo-tracked exercise." },
+    { "icon": "Timer", "title": "Practise 15–30 minutes a day", "text": "A ready-made routine for every stage: warm-up, technique, a real song, and a review block for older skills." },
+    { "icon": "BadgeCheck", "title": "Prove it, move on", "text": "A short check at the end of each stage unlocks the next one, so you never build on shaky foundations." }
+  ],
+  "features": [
+    { "icon": "Gauge", "title": "Built-in tuner", "text": "Microphone tuner with a live needle, plus reference tones for every string." },
+    { "icon": "Activity", "title": "Metronome", "text": "Sample-accurate clicks with a swinging pendulum. Every exercise opens it at the right tempo." },
+    { "icon": "BookOpen", "title": "Theory when you need it", "text": "Each idea arrives on the fretboard right when the music needs it, never as a lecture." },
+    { "icon": "Repeat", "title": "Spaced review", "text": "Finished stages come back on a 1-3-7-14-30 day schedule, so skills stay sharp." },
+    { "icon": "Flame", "title": "Streaks and a practice log", "text": "A practice timer, a daily streak and a log of every minute you play." },
+    { "icon": "Trophy", "title": "Milestones", "text": "Badges for the moments that matter: first chord, first song, first solo, first barre." }
+  ],
+  "focusColors": {
+    "Foundations": "#e8c36a",
+    "Chords": "#f0a63a",
+    "Rhythm": "#e0684b",
+    "Technique": "#c9772a",
+    "Lead": "#ffd27a",
+    "Theory": "#8fbf7a",
+    "Harmony": "#7fb6c9",
+    "Artistry": "#d79bd0"
+  }
+}

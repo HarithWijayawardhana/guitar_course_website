@@ -1,0 +1,282 @@
+{
+  "_doc": "Placement questionnaire. Questions are ordered easiest to hardest by `stage` (the stage that teaches the skill). Scored questions pass/fail: multiple choice passes on the option with correct:true; skill checks pass on options with pass:true. Questions with scored:false are profile questions and never stop the quiz. See src/lib/placement.js for the scoring rules.",
+  "stopAfterFails": 2,
+  "questions": [
+    {
+      "id": "exp-time",
+      "type": "experience",
+      "scored": false,
+      "prompt": "How long have you been playing guitar?",
+      "options": [
+        { "label": "I haven't started yet", "value": "none" },
+        { "label": "Less than 6 months", "value": "lt6m" },
+        { "label": "6 months to 2 years", "value": "6m-2y" },
+        { "label": "2 to 5 years", "value": "2-5y" },
+        { "label": "More than 5 years", "value": "5y+" }
+      ]
+    },
+    {
+      "id": "exp-reading",
+      "type": "experience",
+      "scored": false,
+      "prompt": "What can you read?",
+      "options": [
+        { "label": "Neither tab nor notation", "value": "none" },
+        { "label": "Guitar tab", "value": "tab" },
+        { "label": "Tab and standard notation", "value": "both" },
+        { "label": "Standard notation only", "value": "notation" }
+      ]
+    },
+    {
+      "id": "posture",
+      "stage": 1,
+      "type": "skill",
+      "prompt": "Can you hold the guitar and a pick comfortably, and let a single open string ring clearly?",
+      "options": [
+        { "label": "Yes, that feels natural", "pass": true },
+        { "label": "Mostly, it still feels awkward", "pass": false },
+        { "label": "Not yet", "pass": false }
+      ]
+    },
+    {
+      "id": "tuning",
+      "stage": 2,
+      "type": "knowledge",
+      "prompt": "Standard tuning, from the thickest string to the thinnest, is…",
+      "options": [
+        { "label": "E A D G B E", "correct": true },
+        { "label": "E B G D A E" },
+        { "label": "A D G C E A" },
+        { "label": "Not sure" }
+      ]
+    },
+    {
+      "id": "tab-read",
+      "stage": 4,
+      "type": "knowledge",
+      "prompt": "In this tab, what do you play?",
+      "tab": ["e|-----------|", "B|-----------|", "G|-----------|", "D|-----------|", "A|-----3-----|", "E|-----------|"],
+      "options": [
+        { "label": "The 3rd fret of the A string (5th string)", "correct": true },
+        { "label": "The 3rd fret of the B string (2nd string)" },
+        { "label": "Three strums on the A string" },
+        { "label": "Not sure" }
+      ]
+    },
+    {
+      "id": "chord-id-d",
+      "stage": 5,
+      "type": "knowledge",
+      "prompt": "Which chord is shown in this diagram?",
+      "chord": "D",
+      "options": [
+        { "label": "G major" },
+        { "label": "D major", "correct": true },
+        { "label": "A major" },
+        { "label": "Not sure" }
+      ]
+    },
+    {
+      "id": "changes-ade",
+      "stage": 7,
+      "type": "skill",
+      "prompt": "Can you change between A, D and E chords at 30 or more changes per minute, every string ringing?",
+      "options": [
+        { "label": "Yes, comfortably", "pass": true },
+        { "label": "Only slowly, I have to stop to find my fingers", "pass": false },
+        { "label": "I don't know those chords yet", "pass": false }
+      ]
+    },
+    {
+      "id": "audio-maj-min",
+      "stage": 8,
+      "type": "audio",
+      "prompt": "Listen. Is this chord major or minor?",
+      "audio": { "kind": "chord", "chord": "Am", "direction": "down" },
+      "options": [
+        { "label": "Major (bright)" },
+        { "label": "Minor (darker, sadder)", "correct": true },
+        { "label": "Not sure" }
+      ]
+    },
+    {
+      "id": "changes-gcd",
+      "stage": 10,
+      "type": "skill",
+      "prompt": "Can you switch between G, C and D smoothly at 80 BPM while keeping a down-up eighth-note strum going?",
+      "options": [
+        { "label": "Yes, without the strum stopping", "pass": true },
+        { "label": "I can change, but the strum hiccups", "pass": false },
+        { "label": "Not yet", "pass": false }
+      ]
+    },
+    {
+      "id": "audio-seventh",
+      "stage": 12,
+      "type": "audio",
+      "prompt": "Listen. Which chord is this?",
+      "audio": { "kind": "chord", "chord": "E7", "direction": "down" },
+      "compare": ["E", "Em", "E7"],
+      "options": [
+        { "label": "E major" },
+        { "label": "E minor" },
+        { "label": "E7", "correct": true },
+        { "label": "Not sure" }
+      ]
+    },
+    {
+      "id": "power-chords",
+      "stage": 13,
+      "type": "skill",
+      "prompt": "Can you play power chords rooted on the 6th and 5th strings, with palm muting, and keep the other strings silent?",
+      "options": [
+        { "label": "Yes", "pass": true },
+        { "label": "Sort of, other strings ring out", "pass": false },
+        { "label": "Not yet", "pass": false }
+      ]
+    },
+    {
+      "id": "fretboard-note",
+      "stage": 14,
+      "type": "knowledge",
+      "prompt": "What note is at the 5th fret of the low E string?",
+      "options": [
+        { "label": "G" },
+        { "label": "B" },
+        { "label": "A", "correct": true },
+        { "label": "Not sure" }
+      ]
+    },
+    {
+      "id": "barre-f",
+      "stage": 15,
+      "type": "skill",
+      "prompt": "Can you play a full F barre chord with every string ringing, and change to it from C in time?",
+      "options": [
+        { "label": "Yes, clean and in time", "pass": true },
+        { "label": "Some strings buzz or I'm late on the change", "pass": false },
+        { "label": "Not yet", "pass": false }
+      ]
+    },
+    {
+      "id": "fingerpicking",
+      "stage": 17,
+      "type": "skill",
+      "prompt": "Can you fingerpick a steady pattern (thumb on the bass strings, fingers on the treble strings) through a chord progression?",
+      "options": [
+        { "label": "Yes", "pass": true },
+        { "label": "Only very slowly", "pass": false },
+        { "label": "Not yet", "pass": false }
+      ]
+    },
+    {
+      "id": "pentatonic-notes",
+      "stage": 19,
+      "type": "knowledge",
+      "prompt": "Which notes make up the A minor pentatonic scale?",
+      "fretboard": {
+        "title": "A minor pentatonic, shape 1",
+        "startFret": 5,
+        "fretCount": 4,
+        "notes": [
+          { "s": 6, "f": 5, "root": true }, { "s": 6, "f": 8 },
+          { "s": 5, "f": 5 }, { "s": 5, "f": 7 },
+          { "s": 4, "f": 5 }, { "s": 4, "f": 7, "root": true },
+          { "s": 3, "f": 5 }, { "s": 3, "f": 7 },
+          { "s": 2, "f": 5 }, { "s": 2, "f": 8 },
+          { "s": 1, "f": 5, "root": true }, { "s": 1, "f": 8 }
+        ]
+      },
+      "options": [
+        { "label": "A B C D E" },
+        { "label": "A C D E G", "correct": true },
+        { "label": "A C# E F# G" },
+        { "label": "Not sure" }
+      ]
+    },
+    {
+      "id": "bends",
+      "stage": 21,
+      "type": "skill",
+      "prompt": "Can you bend a note up a whole step (two frets) and land it in tune, then add vibrato?",
+      "options": [
+        { "label": "Yes, in tune", "pass": true },
+        { "label": "I can bend, but I'm not sure it's in tune", "pass": false },
+        { "label": "Not yet", "pass": false }
+      ]
+    },
+    {
+      "id": "major-scale",
+      "stage": 24,
+      "type": "knowledge",
+      "prompt": "The major scale follows which pattern of whole (W) and half (H) steps?",
+      "options": [
+        { "label": "W W H W W W H", "correct": true },
+        { "label": "W H W W H W W" },
+        { "label": "W W W H W W H" },
+        { "label": "Not sure" }
+      ]
+    },
+    {
+      "id": "diatonic",
+      "stage": 25,
+      "type": "knowledge",
+      "prompt": "In the key of G major, which chord is the vi chord?",
+      "options": [
+        { "label": "D major" },
+        { "label": "C major" },
+        { "label": "E minor", "correct": true },
+        { "label": "Not sure" }
+      ]
+    },
+    {
+      "id": "caged",
+      "stage": 28,
+      "type": "skill",
+      "prompt": "Can you play a C major chord in all five CAGED positions up the neck, and say where the root is in each?",
+      "options": [
+        { "label": "Yes, all five", "pass": true },
+        { "label": "Two or three of them", "pass": false },
+        { "label": "What's CAGED?", "pass": false }
+      ]
+    },
+    {
+      "id": "audio-interval",
+      "stage": 31,
+      "type": "audio",
+      "prompt": "Listen to the two notes. What interval is this?",
+      "audio": { "kind": "interval", "root": 52, "semitones": 7 },
+      "options": [
+        { "label": "Major 3rd" },
+        { "label": "Perfect 4th" },
+        { "label": "Perfect 5th", "correct": true },
+        { "label": "Octave" },
+        { "label": "Not sure" }
+      ]
+    },
+    {
+      "id": "dorian",
+      "stage": 35,
+      "type": "knowledge",
+      "prompt": "Compared with the natural minor scale, the Dorian mode has a…",
+      "options": [
+        { "label": "flat 2nd" },
+        { "label": "natural (raised) 6th", "correct": true },
+        { "label": "sharp 4th" },
+        { "label": "Not sure" }
+      ]
+    },
+    {
+      "id": "ii-v-i",
+      "stage": 44,
+      "type": "knowledge",
+      "prompt": "Which is a ii–V–I in C major?",
+      "options": [
+        { "label": "Dm7 – G7 – Cmaj7", "correct": true },
+        { "label": "Em7 – A7 – Dmaj7" },
+        { "label": "Fmaj7 – G7 – C7" },
+        { "label": "Not sure" }
+      ]
+    }
+  ]
+}

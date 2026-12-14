@@ -1,0 +1,3434 @@
+[
+  {
+    "stage": 25,
+    "slug": "keys-diatonic-chords",
+    "title": "Keys & Diatonic Chords",
+    "focus": "Theory",
+    "tagline": "Discover why G, C, D and Em keep showing up together — and predict the chords of any song before you hear them.",
+    "estimatedTime": "1–2 weeks",
+    "dailyMinutes": 20,
+    "goals": [
+      "Build the seven diatonic chords of any major key from its scale using the major–minor–minor–major–major–minor–diminished pattern.",
+      "Name all diatonic chords in G, C and D in under 10 seconds per key.",
+      "Play I–IV–V–vi in G, C, D and A without stopping, at 70 BPM, one chord per bar.",
+      "Find the I, IV and V of any key on the 6th string as E-shape barre chords in under 5 seconds."
+    ],
+    "theory": [
+      {
+        "heading": "What a key actually is",
+        "body": [
+          "In stage 24 you learned the major scale and its whole/half-step recipe. A **key** is simply that scale used as home base: a song \"in G\" draws most of its notes from G major (G A B C D E F#) and feels resolved when it lands on G. The key signature is just a list of which notes are sharpened or flattened — G major has one sharp, F#.",
+          "Why should a guitarist care? Because once you know the key, you know which chords are likely, which notes will sound right in a solo, and where to put a capo. Instead of memorising songs as random chord lists, you start to see the same handful of families over and over."
+        ]
+      },
+      {
+        "heading": "Stacking thirds: where the chords come from",
+        "body": [
+          "Take any note of the scale, skip one, take the next, skip one, take the next. From G you get G–B–D (G major). From A you get A–C–E (A minor). Do that from all seven notes and you get the seven **diatonic chords** — every chord built only from notes of the key.",
+          "The qualities always fall in the same order in every major key: **major, minor, minor, major, major, minor, diminished**. We label them with Roman numerals — upper case for major, lower case for minor, ° for diminished: I ii iii IV V vi vii°. Learn that pattern once and it works in all twelve keys.",
+          "The diminished vii° is the odd one out: it sounds tense and is used rarely in pop and rock. The six workhorse chords are I, ii, iii, IV, V and vi, and the three majors (I, IV, V) carry most of rock, folk and country."
+        ],
+        "list": [
+          "Key of G: G, Am, Bm, C, D, Em, F#dim",
+          "Key of C: C, Dm, Em, F, G, Am, Bdim",
+          "Key of D: D, Em, F#m, G, A, Bm, C#dim",
+          "Key of A: A, Bm, C#m, D, E, F#m, G#dim",
+          "Key of E: E, F#m, G#m, A, B, C#m, D#dim"
+        ],
+        "diagrams": [
+          {
+            "type": "chord",
+            "chord": "G"
+          },
+          {
+            "type": "chord",
+            "chord": "Am"
+          },
+          {
+            "type": "chord",
+            "chord": "Bm"
+          },
+          {
+            "type": "chord",
+            "chord": "C"
+          },
+          {
+            "type": "chord",
+            "chord": "D"
+          },
+          {
+            "type": "chord",
+            "chord": "Em"
+          },
+          {
+            "type": "chord",
+            "name": "F#dim",
+            "frets": [
+              -1,
+              -1,
+              4,
+              2,
+              1,
+              2
+            ],
+            "fingers": [
+              0,
+              0,
+              4,
+              2,
+              1,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Seeing keys on the neck",
+        "body": [
+          "Your barre chords from stages 15 and 16 turn this theory into geometry. Play an E-shape G at fret 3 and walk the G major scale along the 6th string: frets 3, 5, 7, 8, 10, 12, 14. Put the right barre shape on each fret — major, minor, minor, major, major, minor — and you have played the whole key.",
+          "Even faster: the I, IV and V of any key form a fixed shape. With the I as an E-shape barre on the 6th string, the IV is an A-shape barre at the same fret on the 5th string, and the V is an A-shape two frets higher. G at fret 3 → C at fret 3 (5th string) → D at fret 5 (5th string). Move that triangle anywhere and you have the three main chords of a new key."
+        ],
+        "diagrams": [
+          {
+            "type": "fretboard",
+            "title": "Key of G along the 6th string (Roman numerals = chord on that fret)",
+            "startFret": 3,
+            "fretCount": 12,
+            "notes": [
+              {
+                "s": 6,
+                "f": 3,
+                "l": "I",
+                "root": true
+              },
+              {
+                "s": 6,
+                "f": 5,
+                "l": "ii"
+              },
+              {
+                "s": 6,
+                "f": 7,
+                "l": "iii"
+              },
+              {
+                "s": 6,
+                "f": 8,
+                "l": "IV"
+              },
+              {
+                "s": 6,
+                "f": 10,
+                "l": "V"
+              },
+              {
+                "s": 6,
+                "f": 12,
+                "l": "vi"
+              },
+              {
+                "s": 6,
+                "f": 14,
+                "l": "vii°"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "Numeral flash drill",
+        "description": "Write I–vii° on a card. Pick a key (G, C, D, A or E), point at random numerals and say the chord name aloud. Done when you can name all seven chords of each of the five keys in under 10 seconds per key, two days in a row.",
+        "minutes": 4
+      },
+      {
+        "title": "I–IV–V–vi in four keys",
+        "description": "Play I–IV–V–vi with open chords in G (G C D Em), C (C F G Am), D (D G A Bm) and A (A D E F#m — barre at fret 2). Four downstrokes per chord, then move straight to the next key. Done when all four keys run without a stop at 70 BPM.",
+        "startBpm": 60,
+        "targetBpm": 70,
+        "minutes": 6
+      },
+      {
+        "title": "Diatonic walk on the 6th string",
+        "description": "Using E-shape barres, play G (3), Am (5), Bm (7), C (8), D (10), Em (12) and back down — major or minor shape as the pattern dictates. Say the numeral as you land on each. Done when you can do it up and down with every chord ringing clean at 60 BPM, two beats per chord.",
+        "startBpm": 50,
+        "targetBpm": 60,
+        "minutes": 5,
+        "diagram": {
+          "type": "tab",
+          "title": "Root notes of the diatonic walk in G (play a full barre on each)",
+          "lines": [
+            "e|---------------|---------------|",
+            "B|---------------|---------------|",
+            "G|---------------|---------------|",
+            "D|---------------|---------------|",
+            "A|---------------|---------------|",
+            "E|-3-5-7-8-10-12-|-12-10-8-7-5-3-|"
+          ]
+        }
+      }
+    ],
+    "routine": [
+      {
+        "label": "Warm-up",
+        "minutes": 3,
+        "task": "G major scale, one octave from the 6th string fret 3, saying the degree numbers aloud."
+      },
+      {
+        "label": "Theory drill",
+        "minutes": 4,
+        "task": "Numeral flash drill in two keys (rotate keys daily)."
+      },
+      {
+        "label": "Keys on the neck",
+        "minutes": 6,
+        "task": "I–IV–V–vi in four keys, then the 6th-string diatonic walk."
+      },
+      {
+        "label": "Song",
+        "minutes": 4,
+        "task": "Brown Eyed Girl: label every chord with its numeral, then play through."
+      },
+      {
+        "label": "Review",
+        "minutes": 3,
+        "task": "Stage 16: A-shape barre chords — play C, D and E on the 5th string with every string ringing."
+      }
+    ],
+    "song": {
+      "title": "Brown Eyed Girl",
+      "artist": "Van Morrison",
+      "why": "Almost entirely I, IV, V and vi in G (G, C, D, Em). Labelling each change with its numeral is the quickest way to feel how keys organise a song.",
+      "chords": [
+        "G",
+        "C",
+        "D",
+        "Em"
+      ],
+      "tip": "Once it feels easy, transpose it to D (D, G, A, Bm) by numeral alone — no chord chart."
+    },
+    "mistakes": [
+      {
+        "mistake": "Memorising chord lists per key instead of the quality pattern.",
+        "fix": "Learn major–minor–minor–major–major–minor–diminished once, then derive any key from its scale."
+      },
+      {
+        "mistake": "Forgetting the sharps when building keys (e.g. writing F instead of F# in G).",
+        "fix": "Spell the scale first, letter by letter, using the W-W-H-W-W-W-H recipe from stage 24, then stack thirds."
+      },
+      {
+        "mistake": "Assuming every chord in a song must be diatonic.",
+        "fix": "Most chords will be; treat an outsider (like a major chord where a minor should be) as a deliberate colour, not a mistake in your analysis."
+      }
+    ],
+    "review": "Name the I, IV, V and vi chords in the key of D, then play them as barre chords on the 5th and 6th strings.",
+    "quiz": [
+      {
+        "question": "Which chord is the vi in the key of D major?",
+        "options": [
+          "F#m",
+          "Bm",
+          "G",
+          "Em"
+        ],
+        "answer": 1,
+        "explain": "D major is D E F# G A B C#. The 6th note is B, and the vi chord is minor: Bm."
+      },
+      {
+        "question": "Which of these chords does NOT belong to the key of C major?",
+        "options": [
+          "Dm",
+          "F",
+          "E",
+          "Am"
+        ],
+        "answer": 2,
+        "explain": "The iii in C is E minor (E–G–B). E major needs G#, which is not in C major."
+      },
+      {
+        "question": "Why is the ii chord minor in every major key?",
+        "options": [
+          "Stacking thirds from the 2nd degree gives a minor third then a major third",
+          "Because the 2nd degree is a flat note",
+          "It is a convention with no musical reason"
+        ],
+        "answer": 0,
+        "explain": "From D in C major: D–F is a minor third (3 semitones), F–A a major third. That is a minor triad, and the step pattern of the major scale makes it the same in every key."
+      },
+      {
+        "question": "If you play an E-shape G barre at fret 3, where is the V chord (D) as an A-shape barre?",
+        "options": [
+          "5th string, fret 3",
+          "5th string, fret 5",
+          "6th string, fret 7",
+          "5th string, fret 7"
+        ],
+        "answer": 1,
+        "explain": "D is on the 5th string at fret 5. The IV (C) sits at the same fret as the I on the 5th string; the V is two frets higher."
+      }
+    ]
+  },
+  {
+    "stage": 26,
+    "slug": "circle-of-fifths",
+    "title": "The Circle of Fifths",
+    "focus": "Theory",
+    "tagline": "One map that tells you every key signature, every relative minor and which chords are neighbours.",
+    "estimatedTime": "1 week",
+    "dailyMinutes": 20,
+    "goals": [
+      "Recite the circle clockwise (C G D A E B F#) and counter-clockwise (C F Bb Eb Ab Db Gb) in under 15 seconds.",
+      "State the number of sharps or flats in any major key in under 3 seconds.",
+      "Name the relative minor of any major key.",
+      "Play the full cycle of fourths as barre chords at 60 BPM, one chord per bar, without stopping."
+    ],
+    "theory": [
+      {
+        "heading": "The map",
+        "body": [
+          "Arrange the twelve keys so that each one is a perfect fifth above the last: C → G → D → A → E → B → F#/Gb → Db → Ab → Eb → Bb → F → back to C. That loop is the **circle of fifths**. Going clockwise, each new key adds one sharp; going counter-clockwise from C, each key adds one flat.",
+          "The sharps always arrive in the order **F C G D A E B**, and the flats in the reverse order **B E A D G C F**. So A major (three steps clockwise) has three sharps: F#, C#, G#. Eb major (three steps counter-clockwise) has three flats: Bb, Eb, Ab."
+        ],
+        "list": [
+          "Sharp keys: G (1), D (2), A (3), E (4), B (5), F# (6)",
+          "Flat keys: F (1), Bb (2), Eb (3), Ab (4), Db (5), Gb (6)",
+          "Relative minors (same notes, home on the 6th degree): Am, Em, Bm, F#m, C#m, G#m, D#m/Ebm, Bbm, Fm, Cm, Gm, Dm"
+        ]
+      },
+      {
+        "heading": "Why neighbours matter",
+        "body": [
+          "Pick any key on the circle. The key one step clockwise is its V, the key one step counter-clockwise is its IV. In other words, the I, IV and V chords you met in stage 25 sit right next to each other on the circle. For G, that is C (left), G and D (right). Their relative minors — Am, Em, Bm — are the ii, vi and iii. All six common chords of a key live in one slice of the circle.",
+          "This also explains why modulating to a neighbouring key sounds smooth: the two keys share six of their seven notes. Jumping across the circle (C to F#) shares almost nothing and sounds dramatic.",
+          "Many progressions literally walk around the circle. Moving counter-clockwise (down a fifth, or up a fourth) is the strongest pull in tonal music — think E7 → A, or the ii–V–I family you will meet much later."
+        ]
+      },
+      {
+        "heading": "The circle is built into your neck",
+        "body": [
+          "In standard tuning, the same fret on the next string up is a perfect fourth higher — one step counter-clockwise. Fret 8 on the 6th string is C; fret 8 on the 5th is F; fret 8 on the 4th is Bb; fret 8 on the 3rd is Eb. The B string is tuned a major third above G, so add one fret there: fret 9 is Ab, and fret 9 on the 1st string is Db.",
+          "Going the other way — up a fifth, clockwise — is the shape of a power chord: two frets higher on the next string. Root on the 5th string fret 3 (C), fifth on the 4th string fret 5 (G). Every power chord you have played is a tiny slice of the circle."
+        ],
+        "diagrams": [
+          {
+            "type": "fretboard",
+            "title": "Walking counter-clockwise across the strings (fourths)",
+            "startFret": 7,
+            "fretCount": 4,
+            "notes": [
+              {
+                "s": 6,
+                "f": 8,
+                "l": "C"
+              },
+              {
+                "s": 5,
+                "f": 8,
+                "l": "F"
+              },
+              {
+                "s": 4,
+                "f": 8,
+                "l": "Bb"
+              },
+              {
+                "s": 3,
+                "f": 8,
+                "l": "Eb"
+              },
+              {
+                "s": 2,
+                "f": 9,
+                "l": "Ab"
+              },
+              {
+                "s": 1,
+                "f": 9,
+                "l": "Db"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "Recite and write",
+        "description": "Draw a clock face from memory and fill in all twelve major keys plus their relative minors. Check against the theory list. Done when you can draw the complete circle with no errors in under 90 seconds.",
+        "minutes": 4
+      },
+      {
+        "title": "Key-signature rapid fire",
+        "description": "Have someone (or a random-picker app) call out a key. Say the number of sharps/flats and name them in order. Done when you answer 12 keys in a row correctly, each in under 3 seconds.",
+        "minutes": 3
+      },
+      {
+        "title": "Cycle of fourths with barre chords",
+        "description": "Play C F Bb Eb Ab Db Gb B E A D G as major barre chords, alternating E-shape and A-shape to stay within frets 1–6 (E and A can be open chords). One bar of four downstrokes each. Done when the full cycle runs without a stop at 60 BPM.",
+        "startBpm": 50,
+        "targetBpm": 60,
+        "minutes": 6,
+        "diagram": {
+          "type": "tab",
+          "title": "Roots for the cycle of fourths (E-shape on 6th, A-shape on 5th)",
+          "lines": [
+            "e|-------------------------|",
+            "B|-------------------------|",
+            "G|-------------------------|",
+            "D|-------------------------|",
+            "A|-3---1-6---4---2---0-5---|",
+            "E|---1-----4---2---0-----3-|"
+          ]
+        }
+      }
+    ],
+    "routine": [
+      {
+        "label": "Warm-up",
+        "minutes": 3,
+        "task": "Power chords up a fifth: play C5, G5, D5, A5, E5, B5 on the 5th and 6th strings."
+      },
+      {
+        "label": "Theory drill",
+        "minutes": 5,
+        "task": "Draw the circle from memory, then key-signature rapid fire."
+      },
+      {
+        "label": "Cycle of fourths",
+        "minutes": 6,
+        "task": "Barre-chord cycle with the metronome."
+      },
+      {
+        "label": "Song",
+        "minutes": 3,
+        "task": "Hey Joe progression, naming each move around the circle."
+      },
+      {
+        "label": "Review",
+        "minutes": 3,
+        "task": "Stage 25: name the diatonic chords of A and E major, then play I–IV–V–vi in each."
+      }
+    ],
+    "song": {
+      "title": "Hey Joe",
+      "artist": "The Jimi Hendrix Experience",
+      "why": "The progression C – G – D – A – E steps clockwise around the circle of fifths, one chord at a time — the clearest real-world example there is.",
+      "chords": [
+        "C",
+        "G",
+        "D",
+        "A",
+        "E"
+      ],
+      "tip": "Count each move as \"up a fifth\" while you play; you will start hearing the circle rather than just reading it."
+    },
+    "mistakes": [
+      {
+        "mistake": "Mixing up the order of sharps and flats.",
+        "fix": "Learn one phrase: sharps are F C G D A E B, flats are the same letters backwards."
+      },
+      {
+        "mistake": "Forgetting the B-string offset when using the fretboard fourths trick.",
+        "fix": "Any time you cross from the 3rd to the 2nd string, move up one fret."
+      },
+      {
+        "mistake": "Treating the circle as trivia to memorise once.",
+        "fix": "Use it every time you learn a song: find the key, then its neighbours, and predict the chords."
+      }
+    ],
+    "review": "Say the key signature and relative minor for E, Bb and A major, then play their I chords as barre chords.",
+    "quiz": [
+      {
+        "question": "How many sharps does A major have?",
+        "options": [
+          "2",
+          "4",
+          "3",
+          "1"
+        ],
+        "answer": 2,
+        "explain": "A is three steps clockwise from C, so three sharps: F#, C#, G#."
+      },
+      {
+        "question": "What is the relative minor of Eb major?",
+        "options": [
+          "Gm",
+          "Cm",
+          "Fm",
+          "Bbm"
+        ],
+        "answer": 1,
+        "explain": "The relative minor starts on the 6th degree. Eb F G Ab Bb C — the 6th is C, so C minor."
+      },
+      {
+        "question": "On the circle, what is the key immediately counter-clockwise from G?",
+        "options": [
+          "C — the IV of G",
+          "D — the V of G",
+          "E — the vi of G"
+        ],
+        "answer": 0,
+        "explain": "Counter-clockwise is down a fifth (up a fourth): from G that is C, the IV chord."
+      },
+      {
+        "question": "Why does the same fret on the next string give the next key counter-clockwise?",
+        "options": [
+          "Adjacent strings are tuned a perfect fourth apart (except G–B)",
+          "Adjacent strings are tuned a fifth apart",
+          "Because of the frets' spacing"
+        ],
+        "answer": 0,
+        "explain": "E–A–D–G are fourths, so moving straight across goes up a fourth = one step counter-clockwise. G–B is a major third, so add a fret there."
+      }
+    ]
+  },
+  {
+    "stage": 27,
+    "slug": "triads-across-the-neck",
+    "title": "Triads Across the Neck",
+    "focus": "Harmony",
+    "tagline": "Three-note chords that unlock the whole fretboard and make your rhythm playing sound like a record.",
+    "estimatedTime": "2 weeks",
+    "dailyMinutes": 25,
+    "goals": [
+      "Play C major in all three inversions on strings 1–3 and G major in all three inversions on strings 2–4.",
+      "Convert any major triad shape to minor by lowering the third one fret.",
+      "Play C–G–Am–F as triads in one area of the neck (frets 3–8) at 80 BPM.",
+      "Name which chord tone (R, 3, 5) is under each finger in every shape."
+    ],
+    "theory": [
+      {
+        "heading": "Why three notes are enough",
+        "body": [
+          "A major or minor chord only has three different notes: root, third and fifth. Your open and barre chords just double some of them across six strings. A **triad** strips the chord back to those three notes on three adjacent strings — lighter, clearer, and movable anywhere.",
+          "This is how session players fit around a band: the bass already plays the root down low, so a small triad on the top strings adds colour without mud. It is also how you start to see chords and scales as one picture on the neck."
+        ]
+      },
+      {
+        "heading": "Inversions: same notes, different order",
+        "body": [
+          "With three notes on three strings there are three possible orders. **Root position** has the root lowest (R–3–5). **First inversion** has the third lowest (3–5–R). **Second inversion** has the fifth lowest (5–R–3). Each inversion is a different shape, and they chain together up the neck: as you move from one to the next, every note climbs to the next chord tone.",
+          "On strings 1–3, C major sits as a 2nd inversion in the open position (G string open, B string fret 1, e string open), root position at fret 5/5/3, first inversion at fret 9/8/8, then the open shape again an octave up at 12/13/12. Learn those, and you can play C almost anywhere."
+        ],
+        "diagrams": [
+          {
+            "type": "fretboard",
+            "title": "C major, root position — strings 1–3",
+            "startFret": 3,
+            "fretCount": 3,
+            "notes": [
+              {
+                "s": 3,
+                "f": 5,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 2,
+                "f": 5,
+                "l": "3"
+              },
+              {
+                "s": 1,
+                "f": 3,
+                "l": "5"
+              }
+            ]
+          },
+          {
+            "type": "fretboard",
+            "title": "C major, 1st inversion — strings 1–3",
+            "startFret": 8,
+            "fretCount": 2,
+            "notes": [
+              {
+                "s": 3,
+                "f": 9,
+                "l": "3"
+              },
+              {
+                "s": 2,
+                "f": 8,
+                "l": "5"
+              },
+              {
+                "s": 1,
+                "f": 8,
+                "l": "R",
+                "root": true
+              }
+            ]
+          },
+          {
+            "type": "fretboard",
+            "title": "C major, 2nd inversion — strings 1–3",
+            "startFret": 12,
+            "fretCount": 2,
+            "notes": [
+              {
+                "s": 3,
+                "f": 12,
+                "l": "5"
+              },
+              {
+                "s": 2,
+                "f": 13,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 1,
+                "f": 12,
+                "l": "3"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Moving to strings 2–4 and making minors",
+        "body": [
+          "On strings 2–4 the shapes change because of the B string. G major: root position at D5/G4/B3, first inversion at D9/G7/B8, second inversion with all three strings open (D–G–B) or at fret 12. The principle is identical — only the geometry shifts.",
+          "To turn any major triad minor, find the 3rd and lower it one fret. C root position (G5–B5–e3) becomes C minor (G5–B4–e3). That single-finger difference is the whole sound of major vs minor — worth hearing on its own."
+        ],
+        "diagrams": [
+          {
+            "type": "fretboard",
+            "title": "G major, root position — strings 2–4",
+            "startFret": 3,
+            "fretCount": 3,
+            "notes": [
+              {
+                "s": 4,
+                "f": 5,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 3,
+                "f": 4,
+                "l": "3"
+              },
+              {
+                "s": 2,
+                "f": 3,
+                "l": "5"
+              }
+            ]
+          },
+          {
+            "type": "fretboard",
+            "title": "G major, 1st inversion — strings 2–4",
+            "startFret": 7,
+            "fretCount": 3,
+            "notes": [
+              {
+                "s": 4,
+                "f": 9,
+                "l": "3"
+              },
+              {
+                "s": 3,
+                "f": 7,
+                "l": "5"
+              },
+              {
+                "s": 2,
+                "f": 8,
+                "l": "R",
+                "root": true
+              }
+            ]
+          },
+          {
+            "type": "fretboard",
+            "title": "A minor, 1st inversion — strings 1–3",
+            "startFret": 5,
+            "fretCount": 1,
+            "notes": [
+              {
+                "s": 3,
+                "f": 5,
+                "l": "b3"
+              },
+              {
+                "s": 2,
+                "f": 5,
+                "l": "5"
+              },
+              {
+                "s": 1,
+                "f": 5,
+                "l": "R",
+                "root": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Voice leading",
+        "body": [
+          "When you change chords, pick the triad that is closest to where your hand already is. C (G5–B5–e3) to F (G5–B6–e5) moves only two notes, one fret or two each. Smooth movement like that is called **voice leading**, and it is the difference between chords that clunk and chords that flow."
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "Inversion ladder",
+        "description": "Play C major on strings 1–3 from the open shape up to fret 12 and back, saying \"five-root-three\", \"root-three-five\", \"three-five-root\" as you go. Repeat for G on strings 2–4. Done when both ladders are clean at 70 BPM, two beats per shape.",
+        "startBpm": 50,
+        "targetBpm": 70,
+        "minutes": 7
+      },
+      {
+        "title": "Major ↔ minor switch",
+        "description": "Hold each C and G triad shape and lower only the 3rd to make it minor, then back. Done when you can do it for all six shapes without looking up the 3rd.",
+        "minutes": 4
+      },
+      {
+        "title": "C–G–Am–F in one area",
+        "description": "Play this original exercise as short, choppy offbeat stabs (rest on the beat, chord on the \"&\"). Done when it loops four times cleanly at 80 BPM.",
+        "startBpm": 60,
+        "targetBpm": 80,
+        "minutes": 7,
+        "diagram": {
+          "type": "tab",
+          "title": "C – G – Am – F triads, frets 3–8",
+          "lines": [
+            "e|-3-3-|-7-7-|-5-5-|-5-5-|",
+            "B|-5-5-|-8-8-|-5-5-|-6-6-|",
+            "G|-5-5-|-7-7-|-5-5-|-5-5-|",
+            "D|-----|-----|-----|-----|",
+            "A|-----|-----|-----|-----|",
+            "E|-----|-----|-----|-----|"
+          ]
+        }
+      }
+    ],
+    "routine": [
+      {
+        "label": "Warm-up",
+        "minutes": 3,
+        "task": "Arpeggiate the open C, G and Am chords slowly, naming the root, 3rd and 5th."
+      },
+      {
+        "label": "Shapes",
+        "minutes": 8,
+        "task": "Inversion ladders for C (strings 1–3) and G (strings 2–4)."
+      },
+      {
+        "label": "Application",
+        "minutes": 6,
+        "task": "Major ↔ minor switch, then the C–G–Am–F triad loop."
+      },
+      {
+        "label": "Song",
+        "minutes": 5,
+        "task": "No Woman, No Cry with offbeat triad chops."
+      },
+      {
+        "label": "Review",
+        "minutes": 3,
+        "task": "Stage 14: name every note on the 3rd string from fret 0 to 12."
+      }
+    ],
+    "song": {
+      "title": "No Woman, No Cry",
+      "artist": "Bob Marley & The Wailers",
+      "why": "The C – G – Am – F loop is classic reggae: short triad chops on the top strings on the offbeats, exactly the voicings from this stage.",
+      "chords": [
+        "C",
+        "G",
+        "Am",
+        "F"
+      ],
+      "tip": "Release fretting pressure right after each chop so the chord stops dead — the silence is half the groove."
+    },
+    "mistakes": [
+      {
+        "mistake": "Learning shapes without knowing which note is the root.",
+        "fix": "Always say the intervals out loud; if you cannot point to the root, you do not know the shape yet."
+      },
+      {
+        "mistake": "Letting open strings ring into triads.",
+        "fix": "Lay the underside of your fretting fingers lightly on unused strings and aim the pick at only three strings."
+      },
+      {
+        "mistake": "Jumping up the neck between chords instead of using the nearest inversion.",
+        "fix": "Before each change, find the shape within two frets of your hand — that is the voice-led choice."
+      }
+    ],
+    "review": "Play F major in all three inversions on strings 1–3, naming the root, 3rd and 5th of each.",
+    "quiz": [
+      {
+        "question": "In a first-inversion triad, which chord tone is lowest?",
+        "options": [
+          "Root",
+          "Fifth",
+          "Third"
+        ],
+        "answer": 2,
+        "explain": "First inversion puts the 3rd on the bottom (3–5–R)."
+      },
+      {
+        "question": "You play C major at G string fret 5, B string fret 5, e string fret 3. Which fret change makes it C minor?",
+        "options": [
+          "B string to fret 4",
+          "G string to fret 4",
+          "e string to fret 2",
+          "B string to fret 6"
+        ],
+        "answer": 0,
+        "explain": "The B string fret 5 is E, the 3rd. Lowering it to Eb (fret 4) makes the triad minor."
+      },
+      {
+        "question": "Why do triad shapes on strings 2–4 differ from those on strings 1–3?",
+        "options": [
+          "Different chords are allowed there",
+          "The B string is tuned a major third above G, not a fourth",
+          "The strings are thicker"
+        ],
+        "answer": 1,
+        "explain": "Every set containing the G–B pair has a one-fret offset compared with the set that does not."
+      },
+      {
+        "question": "What is the main musical advantage of triads over full six-string chords in a band?",
+        "options": [
+          "They are louder",
+          "They leave room for bass and other instruments",
+          "They use more notes"
+        ],
+        "answer": 1,
+        "explain": "Small voicings stay out of the bass register, so the mix stays clear."
+      }
+    ]
+  },
+  {
+    "stage": 28,
+    "slug": "caged-system",
+    "title": "The CAGED System",
+    "focus": "Harmony",
+    "tagline": "Five open-chord shapes that tile the entire fretboard — the map that ties chords, triads and scales together.",
+    "estimatedTime": "2 weeks",
+    "dailyMinutes": 25,
+    "goals": [
+      "Play C major in all five CAGED shapes in order up the neck (C, A, G, E, D).",
+      "Play G major in all five shapes starting from the E shape at fret 3.",
+      "Point to the root notes inside every shape without hesitation.",
+      "Play a three-chord song in three different areas of the neck using CAGED shapes."
+    ],
+    "theory": [
+      {
+        "heading": "The big idea",
+        "body": [
+          "You already know five open major chords: C, A, G, E and D. Barre chords taught you that the E and A shapes are movable. **CAGED** says all five are movable — and that, for any chord, the five shapes link up the neck in the order C → A → G → E → D, then repeat.",
+          "Each shape shares its highest-fret notes with the next shape's lowest. So once you can find one shape, the neighbouring shape is already half under your fingers. The whole neck becomes five overlapping zones instead of 132 random frets."
+        ]
+      },
+      {
+        "heading": "C major in five places",
+        "body": [
+          "Start with open C (C shape). Slide up: the A-shape C is a barre at fret 3. The G-shape C reaches from fret 5 to fret 8 — the root is on the 6th string fret 8. The E-shape C is the barre chord at fret 8. The D-shape C sits at frets 10–13 with its root on the 4th string fret 10. After that, the C shape returns at fret 12.",
+          "You will rarely strum the full G-shape or D-shape — they are awkward. Their real value is as a map: the notes inside each shape are the chord tones of that area, and the triads from stage 27 live inside them."
+        ],
+        "diagrams": [
+          {
+            "type": "chord",
+            "chord": "C"
+          },
+          {
+            "type": "chord",
+            "name": "C (A shape)",
+            "frets": [
+              -1,
+              3,
+              5,
+              5,
+              5,
+              3
+            ],
+            "fingers": [
+              0,
+              1,
+              3,
+              3,
+              3,
+              1
+            ],
+            "barre": {
+              "fret": 3,
+              "from": 5,
+              "to": 1
+            }
+          },
+          {
+            "type": "chord",
+            "name": "C (G shape)",
+            "frets": [
+              8,
+              7,
+              5,
+              5,
+              5,
+              8
+            ],
+            "fingers": [
+              3,
+              2,
+              1,
+              1,
+              1,
+              4
+            ],
+            "barre": {
+              "fret": 5,
+              "from": 4,
+              "to": 2
+            }
+          },
+          {
+            "type": "chord",
+            "name": "C (E shape)",
+            "frets": [
+              8,
+              10,
+              10,
+              9,
+              8,
+              8
+            ],
+            "fingers": [
+              1,
+              3,
+              4,
+              2,
+              1,
+              1
+            ],
+            "barre": {
+              "fret": 8,
+              "from": 6,
+              "to": 1
+            }
+          },
+          {
+            "type": "chord",
+            "name": "C (D shape)",
+            "frets": [
+              -1,
+              -1,
+              10,
+              12,
+              13,
+              12
+            ],
+            "fingers": [
+              0,
+              0,
+              1,
+              2,
+              4,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Inside a shape: intervals",
+        "body": [
+          "Label every note of a shape as R, 3 or 5 and patterns jump out. In the A-shape C at fret 3, roots sit on the 5th string fret 3 and the 3rd string fret 5; the 3rd (E) is on the 2nd string fret 5; fifths (G) are on the 4th string fret 5 and 1st string fret 3.",
+          "This matters for lead playing. The minor pentatonic shapes from stage 23 line up with these chord shapes, so when you solo you can aim for the root or 3rd that is already in the chord grip you know. Scales stop being boxes and become decorations around a chord."
+        ],
+        "diagrams": [
+          {
+            "type": "fretboard",
+            "title": "C major, A shape — chord tones",
+            "startFret": 3,
+            "fretCount": 3,
+            "notes": [
+              {
+                "s": 5,
+                "f": 3,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 4,
+                "f": 5,
+                "l": "5"
+              },
+              {
+                "s": 3,
+                "f": 5,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 2,
+                "f": 5,
+                "l": "3"
+              },
+              {
+                "s": 1,
+                "f": 3,
+                "l": "5"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Same order, any key",
+        "body": [
+          "The order never changes; only the starting point does. For G, the open chord is the G shape, so the sequence runs G shape (open) → E shape (fret 3) → D shape (frets 5–8) → C shape (frets 7–10) → A shape (fret 10). Start from whatever shape you find first and keep going C-A-G-E-D."
+        ],
+        "diagrams": [
+          {
+            "type": "chord",
+            "chord": "G"
+          },
+          {
+            "type": "chord",
+            "chord": "Gbarre"
+          },
+          {
+            "type": "chord",
+            "name": "G (D shape)",
+            "frets": [
+              -1,
+              -1,
+              5,
+              7,
+              8,
+              7
+            ],
+            "fingers": [
+              0,
+              0,
+              1,
+              2,
+              4,
+              3
+            ]
+          },
+          {
+            "type": "chord",
+            "name": "G (C shape)",
+            "frets": [
+              -1,
+              10,
+              9,
+              7,
+              8,
+              7
+            ],
+            "fingers": [
+              0,
+              4,
+              3,
+              1,
+              2,
+              1
+            ],
+            "barre": {
+              "fret": 7,
+              "from": 3,
+              "to": 1
+            }
+          },
+          {
+            "type": "chord",
+            "name": "G (A shape)",
+            "frets": [
+              -1,
+              10,
+              12,
+              12,
+              12,
+              10
+            ],
+            "fingers": [
+              0,
+              1,
+              3,
+              3,
+              3,
+              1
+            ],
+            "barre": {
+              "fret": 10,
+              "from": 5,
+              "to": 1
+            }
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "CAGED climb in C",
+        "description": "Play C in all five shapes from open to fret 12 and back. Strum each, then pick just the root notes. Done when the climb is continuous at 60 BPM, one bar per shape, with no wrong roots.",
+        "startBpm": 50,
+        "targetBpm": 60,
+        "minutes": 7
+      },
+      {
+        "title": "Root finder",
+        "description": "Pick any key (A, D, F, Bb). Find one shape, then name the next shape up and play it. Done when you can play all five shapes in three new keys in under 60 seconds each.",
+        "minutes": 6
+      },
+      {
+        "title": "Three-zone song",
+        "description": "Play G–D–Am–C (Knockin' on Heaven's Door) three times: open chords, then around frets 3–5 (E/A shapes), then around frets 7–10 (C/A shapes and triads). Done when each zone loops twice without a stop at 70 BPM.",
+        "startBpm": 60,
+        "targetBpm": 70,
+        "minutes": 7
+      }
+    ],
+    "routine": [
+      {
+        "label": "Warm-up",
+        "minutes": 3,
+        "task": "Open C, A, G, E, D chords, one bar each — the raw material of CAGED."
+      },
+      {
+        "label": "Shapes",
+        "minutes": 8,
+        "task": "CAGED climb in C, then G."
+      },
+      {
+        "label": "Application",
+        "minutes": 6,
+        "task": "Root finder in a new key each day."
+      },
+      {
+        "label": "Song",
+        "minutes": 5,
+        "task": "Knockin' on Heaven's Door in three zones."
+      },
+      {
+        "label": "Review",
+        "minutes": 3,
+        "task": "Stage 23: play minor pentatonic shapes 1 and 2 in A, connecting them on every string."
+      }
+    ],
+    "song": {
+      "title": "Knockin' on Heaven's Door",
+      "artist": "Bob Dylan",
+      "why": "A slow four-chord loop (G, D, Am, C) — perfect for moving the same progression through three CAGED zones and hearing how each voicing changes the colour.",
+      "chords": [
+        "G",
+        "D",
+        "Am",
+        "C"
+      ],
+      "tip": "In the higher zones, trim the big shapes down to the stage 27 triads inside them; they sound sweeter and change faster."
+    },
+    "mistakes": [
+      {
+        "mistake": "Trying to strum the full G and D shapes as barre chords.",
+        "fix": "Use them as maps — play partial voicings or the triads inside them."
+      },
+      {
+        "mistake": "Learning the shapes but not their order.",
+        "fix": "Say \"C-A-G-E-D\" out loud while you climb; the next shape is always the next letter."
+      },
+      {
+        "mistake": "Losing track of where the root is.",
+        "fix": "Before strumming any shape, pick the root note on its string first."
+      }
+    ],
+    "review": "Play D major in all five CAGED shapes, starting from the open D shape.",
+    "quiz": [
+      {
+        "question": "After the E shape, which CAGED shape comes next as you move up the neck?",
+        "options": [
+          "C shape",
+          "D shape",
+          "A shape",
+          "G shape"
+        ],
+        "answer": 1,
+        "explain": "The order is C-A-G-E-D, so D follows E (and then C again)."
+      },
+      {
+        "question": "Where is the E-shape C major barre chord?",
+        "options": [
+          "Fret 3",
+          "Fret 5",
+          "Fret 8",
+          "Fret 10"
+        ],
+        "answer": 2,
+        "explain": "The E-shape root is on the 6th string. C on the 6th string is fret 8."
+      },
+      {
+        "question": "What is the main use of the G and D shapes higher up the neck?",
+        "options": [
+          "Strumming loud full chords",
+          "Mapping chord tones and triads in that area",
+          "Playing power chords"
+        ],
+        "answer": 1,
+        "explain": "They are awkward to strum whole, but they show where the chord tones live — very useful for triads and solos."
+      }
+    ]
+  },
+  {
+    "stage": 29,
+    "slug": "12-bar-blues-rhythm",
+    "title": "12-Bar Blues Rhythm",
+    "focus": "Rhythm",
+    "tagline": "The most played form in popular music — and the shuffle groove that makes it swing.",
+    "estimatedTime": "1–2 weeks",
+    "dailyMinutes": 20,
+    "goals": [
+      "Play the 12-bar form in A from memory (I–IV–V with dominant 7ths), including the quick-change variant.",
+      "Play a swung shuffle pattern on A, D and E at 90 BPM with consistent triplet feel.",
+      "Transpose the 12-bar to E and G using numerals.",
+      "Play a full chorus without losing your place, counting bars out loud."
+    ],
+    "theory": [
+      {
+        "heading": "The form",
+        "body": [
+          "A 12-bar blues uses only the I, IV and V chords of a key — usually all as **dominant 7ths** (stage 12). In A, that means A7, D7 and E7. The bars fall like this: four bars of I, two of IV, two of I, one of V, one of IV, one of I, one of V. The last bar (the **turnaround**) on the V pulls you back to the top.",
+          "A common variant is the **quick change**: bar 2 goes to the IV and straight back to the I. You will hear both constantly, so learn both and listen for which one a song uses."
+        ],
+        "list": [
+          "Standard: | A7 | A7 | A7 | A7 | D7 | D7 | A7 | A7 | E7 | D7 | A7 | E7 |",
+          "Quick change: | A7 | D7 | A7 | A7 | D7 | D7 | A7 | A7 | E7 | D7 | A7 | E7 |"
+        ],
+        "diagrams": [
+          {
+            "type": "chord",
+            "chord": "A7"
+          },
+          {
+            "type": "chord",
+            "chord": "D7"
+          },
+          {
+            "type": "chord",
+            "chord": "E7"
+          }
+        ]
+      },
+      {
+        "heading": "Why dominant 7ths?",
+        "body": [
+          "In stage 25 you learned that only the V chord is naturally a dominant 7th in a major key. Blues breaks that rule on purpose: making the I and IV dominant too adds the bluesy b7 to every chord. That tension is the sound of the style — nothing fully resolves, so the music keeps rolling."
+        ]
+      },
+      {
+        "heading": "The shuffle feel",
+        "body": [
+          "Count triplets: \"1-trip-let, 2-trip-let\". A **shuffle** plays only the first and third of each triplet — a long note then a short one, \"daaa-da, daaa-da\". It is the same idea as swung eighths. Straight eighths sound stiff in blues; swung eighths sound right.",
+          "The classic boogie pattern alternates a root–fifth power chord with a root–sixth: on the A string, play the open A with the D string at fret 2, then fret 4. Use downstrokes only and palm-mute lightly (stage 13). Move the same pattern to the D string for D7 and to the low E string for E7."
+        ],
+        "diagrams": [
+          {
+            "type": "tab",
+            "title": "Boogie shuffle — one bar each of A, D and E (swing the eighths)",
+            "lines": [
+              "e|-----------------|-----------------|-----------------|",
+              "B|-----------------|-----------------|-----------------|",
+              "G|-----------------|-2-2-4-4-2-2-4-4-|-----------------|",
+              "D|-2-2-4-4-2-2-4-4-|-0-0-0-0-0-0-0-0-|-----------------|",
+              "A|-0-0-0-0-0-0-0-0-|-----------------|-2-2-4-4-2-2-4-4-|",
+              "E|-----------------|-----------------|-0-0-0-0-0-0-0-0-|"
+            ]
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "Count the form",
+        "description": "Strum A7, D7, E7 (one downstroke per beat) through the standard 12-bar, counting bar numbers out loud. Then do the quick-change version. Done when you can play three choruses of each from memory at 80 BPM without losing your place.",
+        "startBpm": 70,
+        "targetBpm": 80,
+        "minutes": 5
+      },
+      {
+        "title": "Boogie shuffle in A",
+        "description": "Play the boogie pattern through the whole form, downstrokes only, light palm mute. Use the metronome on beats 2 and 4 if you can. Done when the swing feel is even and every chord change lands on time at 90 BPM for three choruses.",
+        "startBpm": 70,
+        "targetBpm": 90,
+        "minutes": 7
+      },
+      {
+        "title": "Transpose by numerals",
+        "description": "Play the shuffle 12-bar in E (E–A–B) using the pattern on the 6th, 5th strings and a barred B5/B6 at fret 2 of the 5th string (fret 4 then 6 on the 4th). Done when one full chorus in E is clean at 80 BPM.",
+        "startBpm": 60,
+        "targetBpm": 80,
+        "minutes": 4
+      }
+    ],
+    "routine": [
+      {
+        "label": "Warm-up",
+        "minutes": 3,
+        "task": "Clap and say \"daaa-da\" shuffle triplets with the metronome at 80 BPM."
+      },
+      {
+        "label": "Form",
+        "minutes": 4,
+        "task": "Count-the-form drill with A7, D7, E7."
+      },
+      {
+        "label": "Groove",
+        "minutes": 6,
+        "task": "Boogie shuffle in A, then one chorus in E."
+      },
+      {
+        "label": "Song",
+        "minutes": 4,
+        "task": "Pride and Joy: shuffle along with the recording."
+      },
+      {
+        "label": "Review",
+        "minutes": 3,
+        "task": "Stage 13: palm-muted power chords, eighth notes, A5–D5–E5 at 100 BPM."
+      }
+    ],
+    "song": {
+      "title": "Pride and Joy",
+      "artist": "Stevie Ray Vaughan & Double Trouble",
+      "why": "A driving 12-bar shuffle in E built on I, IV and V (E, A, B). The rhythm part is the boogie shuffle idea, played with power and swing.",
+      "chords": [
+        "E7",
+        "A7",
+        "B7"
+      ],
+      "tip": "Keep your strumming hand swinging in triplets even when you skip strokes — the motion is the groove."
+    },
+    "mistakes": [
+      {
+        "mistake": "Playing straight eighths instead of a shuffle.",
+        "fix": "Say \"daaa-da\" aloud while you play, and practise against a recorded shuffle drum loop."
+      },
+      {
+        "mistake": "Getting lost after bar 8.",
+        "fix": "Count bars out loud; bars 9–12 always go V–IV–I–V (or V–IV–I–I at the very end)."
+      },
+      {
+        "mistake": "Squeezing the fret-4 stretch with a tense hand.",
+        "fix": "Use finger 1 on fret 2 and finger 3 on fret 4, keeping finger 1 down — let the wrist drop slightly."
+      }
+    ],
+    "review": "Play one chorus of a 12-bar shuffle in A with the quick change, counting the bars out loud.",
+    "quiz": [
+      {
+        "question": "In a standard 12-bar blues, which chord is in bar 10?",
+        "options": [
+          "I",
+          "IV",
+          "V"
+        ],
+        "answer": 1,
+        "explain": "Bars 9–12 go V–IV–I–V, so bar 10 is the IV."
+      },
+      {
+        "question": "What makes a shuffle different from straight eighths?",
+        "options": [
+          "The first note of each pair is longer, like the first and third notes of a triplet",
+          "Every note is accented",
+          "It uses sixteenth notes"
+        ],
+        "answer": 0,
+        "explain": "A shuffle swings the eighths: long–short, triplet-based."
+      },
+      {
+        "question": "In a 12-bar blues in G, which three chords do you need?",
+        "options": [
+          "G7, Am7, D7",
+          "G7, C7, D7",
+          "G7, C7, E7",
+          "G7, D7, Em"
+        ],
+        "answer": 1,
+        "explain": "I, IV, V in G are G, C and D — all played as dominant 7ths."
+      },
+      {
+        "question": "Why are all three chords dominant 7ths in blues?",
+        "options": [
+          "It is the only theoretically correct option",
+          "The b7 on every chord creates the bluesy tension the style is built on",
+          "Because 7th chords are easier to play"
+        ],
+        "answer": 1,
+        "explain": "Blues deliberately bends the diatonic rules; the b7 everywhere is its signature sound."
+      }
+    ]
+  },
+  {
+    "stage": 30,
+    "slug": "blues-scale-licks",
+    "title": "Blues Lead: The Blues Scale & Licks",
+    "focus": "Lead",
+    "tagline": "Add one note to the pentatonic, learn to speak in licks, and play a real solo over a 12-bar.",
+    "estimatedTime": "2 weeks",
+    "dailyMinutes": 25,
+    "goals": [
+      "Play the A blues scale at the 5th position, up and down, with alternate picking at 80 BPM (eighth notes).",
+      "Play three original licks from memory, each ending on a chord tone.",
+      "Improvise one full 12-bar chorus over a backing track using call and response.",
+      "Land on the root of each chord (A, D, E) at the start of each change."
+    ],
+    "theory": [
+      {
+        "heading": "One extra note",
+        "body": [
+          "The **blues scale** is the minor pentatonic from stage 19 plus the **b5** (flattened fifth), often called the \"blue note\". In A: A–C–D–Eb–E–G. At the 5th position you find the b5 at the 5th string fret 6 and the 3rd string fret 8 — right between the 4th and 5th you already know.",
+          "The b5 is a passing note, not a home. It sounds great sliding or hammering into the 5th or dropping down to the 4th; it sounds sour if you sit on it over the beat. Think of it as spice."
+        ],
+        "diagrams": [
+          {
+            "type": "fretboard",
+            "title": "A blues scale, 5th position",
+            "startFret": 5,
+            "fretCount": 4,
+            "notes": [
+              {
+                "s": 6,
+                "f": 5,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 6,
+                "f": 8,
+                "l": "b3"
+              },
+              {
+                "s": 5,
+                "f": 5,
+                "l": "4"
+              },
+              {
+                "s": 5,
+                "f": 6,
+                "l": "b5"
+              },
+              {
+                "s": 5,
+                "f": 7,
+                "l": "5"
+              },
+              {
+                "s": 4,
+                "f": 5,
+                "l": "b7"
+              },
+              {
+                "s": 4,
+                "f": 7,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 3,
+                "f": 5,
+                "l": "b3"
+              },
+              {
+                "s": 3,
+                "f": 7,
+                "l": "4"
+              },
+              {
+                "s": 3,
+                "f": 8,
+                "l": "b5"
+              },
+              {
+                "s": 2,
+                "f": 5,
+                "l": "5"
+              },
+              {
+                "s": 2,
+                "f": 8,
+                "l": "b7"
+              },
+              {
+                "s": 1,
+                "f": 5,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 1,
+                "f": 8,
+                "l": "b3"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Licks are vocabulary",
+        "body": [
+          "Players do not improvise one note at a time — they combine short phrases, or **licks**, the way you speak in phrases rather than letters. Learn a handful, then vary them: change the rhythm, start on a different beat, end on a different note.",
+          "Use the techniques you already own: bends (stage 21), vibrato (stage 22), hammer-ons and pull-offs (stage 20). In the tabs, \"b\" means bend up to the fret shown, \"r\" means release, \"h\" hammer-on, \"p\" pull-off, \"/\" slide."
+        ],
+        "diagrams": [
+          {
+            "type": "tab",
+            "title": "Lick 1 — bend and resolve to the root",
+            "lines": [
+              "e|-------5-----------------|",
+              "B|-----5-----8-5-----------|",
+              "G|-7b9-----------7-8-7-5---|",
+              "D|-----------------------7-|",
+              "A|-------------------------|",
+              "E|-------------------------|"
+            ]
+          },
+          {
+            "type": "tab",
+            "title": "Lick 2 — climbing through the blue note",
+            "lines": [
+              "e|---------------------|",
+              "B|---------------------|",
+              "G|---------------------|",
+              "D|-----------5-7---5-7-|",
+              "A|-----5-6-7-----------|",
+              "E|-5-8-----------------|"
+            ]
+          },
+          {
+            "type": "tab",
+            "title": "Lick 3 — high call, low answer",
+            "lines": [
+              "e|-8-5---------------|-----------|",
+              "B|-----8b10-10r8-5---|-----------|",
+              "G|-------------------|-----------|",
+              "D|-------------------|-------7---|",
+              "A|-------------------|-5h6-7-----|",
+              "E|-------------------|-----------|"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Making it fit the changes",
+        "body": [
+          "The A blues scale works over the whole 12-bar in A, but you will sound far more musical if you notice the chord changes. When the band moves to D7, target D (5th string fret 5, 3rd string fret 7). When it moves to E7, target E (5th string fret 7, 2nd string fret 5). Landing on these at the change makes the solo \"follow\" the song.",
+          "Structure each chorus as **call and response**: a phrase in bars 1–2, an answer in bars 3–4, repeat the idea over the IV, and save your strongest lick for the turnaround. Leaving space is not a failure; it is what makes the next phrase land."
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "Blues scale with alternate picking",
+        "description": "Play the A blues scale up and down in eighth notes, strict alternate picking. Done when it is clean and even at 80 BPM, three times in a row.",
+        "startBpm": 60,
+        "targetBpm": 80,
+        "minutes": 5
+      },
+      {
+        "title": "Lick drill",
+        "description": "Loop each lick four times, then play it over the first four bars of an A blues backing track. Check bends against the target fret by ear. Done when all three licks are memorised and the bend in Lick 1 is in tune every time at 70 BPM.",
+        "startBpm": 55,
+        "targetBpm": 70,
+        "minutes": 8
+      },
+      {
+        "title": "One-chorus solo",
+        "description": "Over a 12-bar A shuffle backing track, play one chorus using call and response, landing on A, D and E at each change. Record it. Done when you can play three choruses in a row without stopping and every change is marked by a target note.",
+        "minutes": 6
+      }
+    ],
+    "routine": [
+      {
+        "label": "Warm-up",
+        "minutes": 3,
+        "task": "A minor pentatonic shape 1, then add the b5 notes."
+      },
+      {
+        "label": "Technique",
+        "minutes": 5,
+        "task": "Blues scale with alternate picking on the metronome."
+      },
+      {
+        "label": "Vocabulary",
+        "minutes": 8,
+        "task": "Lick drill — one lick focus per day, others as review."
+      },
+      {
+        "label": "Song",
+        "minutes": 6,
+        "task": "Crossroads: rhythm one chorus, improvise one chorus."
+      },
+      {
+        "label": "Review",
+        "minutes": 3,
+        "task": "Stage 22: wide, even vibrato on the 2nd string fret 8 and 3rd string fret 7."
+      }
+    ],
+    "song": {
+      "title": "Crossroads",
+      "artist": "Cream",
+      "why": "A fast blues in A — the famous solos live in the A minor pentatonic / blues scale at the 5th position, over A, D and E.",
+      "chords": [
+        "A7",
+        "D7",
+        "E7"
+      ],
+      "tip": "Before chasing the original solo, improvise over the form at a slower tempo using only your three licks."
+    },
+    "mistakes": [
+      {
+        "mistake": "Holding the b5 on a strong beat.",
+        "fix": "Treat it as a passing tone — move through it to the 4th or 5th within the same beat."
+      },
+      {
+        "mistake": "Running scales up and down instead of phrasing.",
+        "fix": "Limit yourself to three or four notes per phrase and rest for one bar between phrases."
+      },
+      {
+        "mistake": "Out-of-tune bends.",
+        "fix": "Fret the target note first, listen, then bend to match it; use three fingers to push."
+      },
+      {
+        "mistake": "Ignoring the chord changes.",
+        "fix": "Count the bars and land on the new chord's root on beat 1 of bars 5, 9 and 10."
+      }
+    ],
+    "review": "Improvise one 12-bar chorus in A using the blues scale, and land on D at bar 5 and E at bar 9.",
+    "quiz": [
+      {
+        "question": "What note does the blues scale add to the minor pentatonic?",
+        "options": [
+          "The major 3rd",
+          "The b5",
+          "The 6th",
+          "The 2nd"
+        ],
+        "answer": 1,
+        "explain": "Blues scale = 1 b3 4 b5 5 b7. The b5 is the blue note."
+      },
+      {
+        "question": "In the A blues scale at the 5th position, where is the b5 on the 5th string?",
+        "options": [
+          "Fret 5",
+          "Fret 7",
+          "Fret 6",
+          "Fret 8"
+        ],
+        "answer": 2,
+        "explain": "The 5th string fret 6 is Eb (D# enharmonically), the b5 of A."
+      },
+      {
+        "question": "Over the D7 bar of a blues in A, which target note makes the solo follow the change?",
+        "options": [
+          "D",
+          "Eb",
+          "G#"
+        ],
+        "answer": 0,
+        "explain": "Landing on the new chord's root (D) clearly outlines the change. (C, the b7 of D7, is a great second choice.)"
+      },
+      {
+        "question": "How should the b5 usually be used?",
+        "options": [
+          "As the final note of a solo",
+          "Held over the I chord",
+          "As a passing note between the 4th and 5th"
+        ],
+        "answer": 2,
+        "explain": "Its tension resolves best when it moves to a neighbouring scale tone."
+      }
+    ]
+  },
+  {
+    "stage": 31,
+    "slug": "ear-training-transcribing",
+    "title": "Ear Training & Transcribing",
+    "focus": "Artistry",
+    "tagline": "Learn songs from the recording, not the internet — and hear what you want to play before you play it.",
+    "estimatedTime": "2–3 weeks",
+    "dailyMinutes": 20,
+    "goals": [
+      "Identify major vs minor chords by ear with 9 out of 10 correct.",
+      "Name intervals from minor 2nd to octave by ear with 8 out of 10 correct.",
+      "Find the key (tonic note) of a recorded song within 60 seconds.",
+      "Transcribe a short melody or riff (4–8 bars) from a recording and write it as tab."
+    ],
+    "theory": [
+      {
+        "heading": "Why your ear is the real teacher",
+        "body": [
+          "Every great guitarist learned by copying records. Ear training is not a talent you have or lack — it is a skill built in small, daily doses, like scales. The payoff: you learn songs faster, you stop relying on wrong tabs, and in improvisation you play what you hear instead of what your fingers habitually do.",
+          "Start by **singing**. If you can hum a note, you can find it on the guitar. Singing connects your ear to your hands better than any app."
+        ]
+      },
+      {
+        "heading": "Intervals: the distances between notes",
+        "body": [
+          "Each interval has a recognisable flavour. Use well-known tunes as anchors: a perfect 4th is the start of \"Here Comes the Bride\", a perfect 5th starts \"Twinkle Twinkle Little Star\", an octave starts \"Somewhere Over the Rainbow\", a minor 3rd opens \"Smoke on the Water\", a major 3rd starts \"When the Saints Go Marching In\", a minor 2nd is the \"Jaws\" theme.",
+          "On the fretboard, each interval has a shape. Practise by playing a root, singing the interval you expect, then checking it on the guitar."
+        ],
+        "diagrams": [
+          {
+            "type": "fretboard",
+            "title": "Intervals from C (5th string, fret 3)",
+            "startFret": 2,
+            "fretCount": 9,
+            "notes": [
+              {
+                "s": 5,
+                "f": 3,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 5,
+                "f": 4,
+                "l": "m2"
+              },
+              {
+                "s": 5,
+                "f": 5,
+                "l": "M2"
+              },
+              {
+                "s": 5,
+                "f": 6,
+                "l": "m3"
+              },
+              {
+                "s": 4,
+                "f": 2,
+                "l": "M3"
+              },
+              {
+                "s": 4,
+                "f": 3,
+                "l": "P4"
+              },
+              {
+                "s": 4,
+                "f": 4,
+                "l": "b5"
+              },
+              {
+                "s": 4,
+                "f": 5,
+                "l": "P5"
+              },
+              {
+                "s": 4,
+                "f": 6,
+                "l": "m6"
+              },
+              {
+                "s": 4,
+                "f": 7,
+                "l": "M6"
+              },
+              {
+                "s": 4,
+                "f": 8,
+                "l": "m7"
+              },
+              {
+                "s": 4,
+                "f": 9,
+                "l": "M7"
+              },
+              {
+                "s": 4,
+                "f": 10,
+                "l": "8ve"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "A transcription method that works",
+        "body": [
+          "Use a tool that slows audio without changing pitch and loops short sections. Then work in this order, so each step makes the next easier:"
+        ],
+        "list": [
+          "Find the tonic: hum the note that feels like \"home\" at the end of a phrase, and find it on the 6th or 5th string.",
+          "Find the bass notes: they usually reveal the chord roots.",
+          "Decide each chord's quality: major (bright), minor (dark), dominant 7 (bluesy, wants to move).",
+          "Use what you know: the key (stage 25) tells you the likely chords; the pentatonic shapes (stage 23) tell you where a melody probably sits.",
+          "Loop two seconds at a time for melodies. Sing it, find the first note, then each next note by interval.",
+          "Write it down as tab immediately — memory fades fast."
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "Major or minor?",
+        "description": "Have a friend or an ear-training app play random major and minor chords. Say \"bright\" or \"dark\" before checking. Done when you score 9 out of 10 on three separate days.",
+        "minutes": 4
+      },
+      {
+        "title": "Sing and find",
+        "description": "Play a random note on the 5th string, sing a named interval above it (start with P4, P5, octave), then find that note on the guitar. Add one new interval each day. Done when all intervals in the diagram are 8 out of 10 correct.",
+        "minutes": 5
+      },
+      {
+        "title": "Transcribe a riff",
+        "description": "Pick a single-note riff you have never looked up. Find the tonic, then each note, and write the tab. Only then compare with a trusted source or a video of the artist. Done when your tab is correct (or you can name exactly where it differed) for two riffs.",
+        "minutes": 8
+      }
+    ],
+    "routine": [
+      {
+        "label": "Warm-up",
+        "minutes": 3,
+        "task": "Sing and play the major scale from C on the 5th string, matching each note with your voice."
+      },
+      {
+        "label": "Ear drills",
+        "minutes": 6,
+        "task": "Major-or-minor test, then sing-and-find with today's new interval."
+      },
+      {
+        "label": "Transcription",
+        "minutes": 8,
+        "task": "Loop and transcribe two to four bars of your current riff."
+      },
+      {
+        "label": "Review",
+        "minutes": 3,
+        "task": "Stage 30: play your three blues licks, then improvise one 12-bar chorus."
+      }
+    ],
+    "song": {
+      "title": "Seven Nation Army",
+      "artist": "The White Stripes",
+      "why": "A short single-note riff that repeats — ideal first transcription. It sits low on the neck and uses only a handful of notes.",
+      "chords": [
+        "E5",
+        "G5"
+      ],
+      "tip": "Do not look it up. Hint: the first jump is a minor 3rd up, and the riff starts on the low E."
+    },
+    "mistakes": [
+      {
+        "mistake": "Looking at a tab \"just to check\" after ten seconds.",
+        "fix": "Give yourself a fixed time (e.g. 10 minutes) before allowing any reference."
+      },
+      {
+        "mistake": "Trying to transcribe at full speed.",
+        "fix": "Slow the recording to 50–75% and loop two seconds at a time."
+      },
+      {
+        "mistake": "Not singing.",
+        "fix": "Sing each note before searching for it; if you cannot sing it you have not heard it yet."
+      }
+    ],
+    "review": "Have someone play five random intervals; name each by ear, then check on the fretboard.",
+    "quiz": [
+      {
+        "question": "What is usually the best first step when transcribing a song?",
+        "options": [
+          "Find the fastest lick",
+          "Find the tonic (home note)",
+          "Look up the chords"
+        ],
+        "answer": 1,
+        "explain": "The tonic gives you the key, which tells you the likely chords and scale."
+      },
+      {
+        "question": "From C on the 5th string fret 3, where is the perfect 5th on the 4th string?",
+        "options": [
+          "Fret 3",
+          "Fret 4",
+          "Fret 5",
+          "Fret 7"
+        ],
+        "answer": 2,
+        "explain": "The 4th string fret 5 is G, a perfect 5th above C — the power-chord shape."
+      },
+      {
+        "question": "Which chord quality is usually described as bright?",
+        "options": [
+          "Minor",
+          "Major",
+          "Diminished"
+        ],
+        "answer": 1,
+        "explain": "The major 3rd gives major chords their bright, settled sound."
+      },
+      {
+        "question": "Why sing before finding notes on the guitar?",
+        "options": [
+          "It warms up your voice for performing",
+          "It proves you have actually heard the pitch and connects ear to hands",
+          "It is faster than playing"
+        ],
+        "answer": 1,
+        "explain": "If you can sing it, you have internalised it; finding it on the neck is then a short step."
+      }
+    ]
+  },
+  {
+    "stage": 32,
+    "slug": "sixteenth-note-funk",
+    "title": "16th-Note Rhythm & Funk Strumming",
+    "focus": "Rhythm",
+    "tagline": "Keep your hand moving in sixteenths, choose which strokes speak, and lock in like a funk player.",
+    "estimatedTime": "2 weeks",
+    "dailyMinutes": 25,
+    "goals": [
+      "Count and clap 16th notes (\"1 e & a\") steadily at 80 BPM.",
+      "Keep a constant down-up 16th motion with the strumming hand for two minutes at 90 BPM.",
+      "Play the funk pattern in this stage with clean muted ghost strokes and clear accents at 100 BPM.",
+      "Switch between a sounding chord and a muted scratch using only fretting-hand pressure."
+    ],
+    "theory": [
+      {
+        "heading": "Dividing the beat into four",
+        "body": [
+          "In stage 11 you split beats into eighth notes (\"1 &\"). Split each half again and you get sixteenth notes: \"1 e & a, 2 e & a…\". Four strokes per beat. At 90 BPM that is six strokes per second — so the motion has to be small and relaxed.",
+          "The golden rule of funk rhythm: **the hand never stops**. Downstrokes fall on the numbers and \"&\"s, upstrokes on the \"e\"s and \"a\"s. You choose which strokes hit the strings and which ones miss or are muted — but the arm keeps swinging like a pendulum, so your timing is locked to the grid."
+        ]
+      },
+      {
+        "heading": "Ghost strokes and the fretting-hand mute",
+        "body": [
+          "A **ghost stroke** (written \"x\") is a strum on strings that are muted: the fretting hand keeps touching the strings but releases pressure, so you hear a percussive \"chk\". Lift just enough that the notes stop — fingers stay in the chord shape so you can press back down instantly.",
+          "Accents come from pressing the chord down for exactly the strokes you want to sound. Everything else is scratch. That contrast — a few sharp chord stabs surrounded by rhythmic scratching — is the funk sound."
+        ],
+        "diagrams": [
+          {
+            "type": "chord",
+            "chord": "Bm7"
+          }
+        ]
+      },
+      {
+        "heading": "Small voicings, big groove",
+        "body": [
+          "Funk players avoid big six-string chords. They use four or fewer strings, often the top strings, so the guitar sits above the bass. The A-shape Bm7 on strings 5–2 works well; so do the triads from stage 27. Keep the strum short and aimed at those strings only."
+        ],
+        "diagrams": [
+          {
+            "type": "tab",
+            "title": "Funk pattern on Bm7 (strings 5–2) — 1 e & a 2 e & a 3 e & a 4 e & a",
+            "lines": [
+              "e|---------------------------------|",
+              "B|-3-x-x-3-x-x-3-x-x-3-x-3-x-x-3-x-|",
+              "G|-2-x-x-2-x-x-2-x-x-2-x-2-x-x-2-x-|",
+              "D|-4-x-x-4-x-x-4-x-x-4-x-4-x-x-4-x-|",
+              "A|-2-x-x-2-x-x-2-x-x-2-x-2-x-x-2-x-|",
+              "E|---------------------------------|"
+            ]
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "16th pendulum",
+        "description": "Mute all strings with the fretting hand and strum continuous sixteenths: down on 1 & 2 & …, up on e and a. Accent beat 1 only. Done when you can keep it even for two minutes at 90 BPM without speeding up.",
+        "startBpm": 60,
+        "targetBpm": 90,
+        "minutes": 5
+      },
+      {
+        "title": "The funk pattern",
+        "description": "Play the tab pattern: chord on 1, the \"a\" of 1, the \"&\" of 2, the \"e\" of 3, the \"a\" of 3 and the \"&\" of 4; ghost strokes everywhere else. Done when the accents pop and the ghosts stay quiet at 100 BPM, eight bars in a row.",
+        "startBpm": 70,
+        "targetBpm": 100,
+        "minutes": 8
+      },
+      {
+        "title": "Two-chord funk vamp",
+        "description": "Alternate one bar of the pattern on Bm7 with one bar on an A-shape E barre at fret 7 (strings 4–2 only: frets 9, 9, 9). Done when the change between bars is seamless and on time at 95 BPM.",
+        "startBpm": 70,
+        "targetBpm": 95,
+        "minutes": 5
+      }
+    ],
+    "routine": [
+      {
+        "label": "Warm-up",
+        "minutes": 3,
+        "task": "Clap and count \"1 e & a\" with the metronome, accenting a different syllable each round."
+      },
+      {
+        "label": "Technique",
+        "minutes": 5,
+        "task": "16th pendulum with muted strings."
+      },
+      {
+        "label": "Groove",
+        "minutes": 8,
+        "task": "The funk pattern, then the two-chord vamp."
+      },
+      {
+        "label": "Song",
+        "minutes": 6,
+        "task": "Get Lucky: play along with the recording using the pendulum motion."
+      },
+      {
+        "label": "Review",
+        "minutes": 3,
+        "task": "Stage 29: one chorus of the A boogie shuffle — notice how different triplet swing feels from straight sixteenths."
+      }
+    ],
+    "song": {
+      "title": "Get Lucky",
+      "artist": "Daft Punk feat. Pharrell Williams & Nile Rodgers",
+      "why": "Nile Rodgers' part is the definition of 16th-note funk strumming: constant hand motion, crisp accents and muted scratches over a four-chord loop (Bm7, D, F#m7, E).",
+      "chords": [
+        "Bm7",
+        "D",
+        "E"
+      ],
+      "tip": "F#m7 is the E-shape minor 7 barre at fret 2. Keep the strokes tiny and listen for the hi-hat — lock to it."
+    },
+    "mistakes": [
+      {
+        "mistake": "Stopping the strumming hand on rests.",
+        "fix": "Keep the pendulum going and simply miss the strings — the motion is your clock."
+      },
+      {
+        "mistake": "Ghost strokes that ring with pitch.",
+        "fix": "Keep fingers touching the strings but release pressure fully; add a spare finger lightly across the strings if needed."
+      },
+      {
+        "mistake": "Big, loud arm movements.",
+        "fix": "Strum from the wrist with a loose grip; at fast tempos the motion should be no wider than the strings you hit."
+      },
+      {
+        "mistake": "Rushing the 16ths.",
+        "fix": "Practise at 60 BPM with the click on every 16th, then on every beat, then only on 2 and 4."
+      }
+    ],
+    "review": "Play the 16th-note funk pattern on Bm7 for one minute at 90 BPM, keeping the hand moving through every ghost stroke.",
+    "quiz": [
+      {
+        "question": "In 16th-note strumming, which syllables are usually played with upstrokes?",
+        "options": [
+          "1 and &",
+          "e and a",
+          "Only the &"
+        ],
+        "answer": 1,
+        "explain": "Down on the numbers and \"&\"s, up on \"e\" and \"a\" — so the hand moves down-up-down-up for every beat."
+      },
+      {
+        "question": "How do you produce a ghost stroke?",
+        "options": [
+          "Strum harder",
+          "Release fretting pressure so the strings are muted and strum anyway",
+          "Lift the fretting hand completely off the neck",
+          "Use only open strings"
+        ],
+        "answer": 1,
+        "explain": "Fingers stay on the strings with no pressure, giving a percussive scratch with no pitch."
+      },
+      {
+        "question": "Why keep the strumming hand moving even when no chord sounds?",
+        "options": [
+          "It looks better",
+          "It keeps every stroke locked to the 16th grid so timing stays tight",
+          "It makes the guitar louder"
+        ],
+        "answer": 1,
+        "explain": "The pendulum is the timekeeper; stopping and restarting causes rushing and dragging."
+      },
+      {
+        "question": "How many 16th notes are in one bar of 4/4?",
+        "options": [
+          "8",
+          "12",
+          "16",
+          "4"
+        ],
+        "answer": 2,
+        "explain": "Four per beat × four beats = 16."
+      }
+    ]
+  },
+  {
+    "stage": 33,
+    "slug": "extended-chords",
+    "title": "Extended Chords: 7ths, 9ths, Sus & Add",
+    "focus": "Chords",
+    "tagline": "Understand the names, not just the shapes — and add colour to any progression.",
+    "estimatedTime": "2 weeks",
+    "dailyMinutes": 25,
+    "goals": [
+      "Spell maj7, 7, m7 and m7b5 chords from their interval formulas.",
+      "Play the seven diatonic 7th chords of C major in order.",
+      "Explain the difference between add9 and 9, and between sus2 and sus4.",
+      "Replace plain triads in a progression with 7th, sus or add chords and play it at 80 BPM."
+    ],
+    "theory": [
+      {
+        "heading": "Four kinds of 7th chord",
+        "body": [
+          "Stack one more third on a triad and you get a **7th chord**. Which 7th you get depends on the triad and on the scale. Four types cover almost everything:",
+          "Stack thirds on every degree of C major (stage 25 again, one note further) and you get Cmaj7, Dm7, Em7, Fmaj7, G7, Am7, Bm7b5. The pattern — maj7, m7, m7, maj7, 7, m7, m7b5 — is the same in every key. Notice only the V is a plain dominant 7th; that is why G7 pulls so hard back to C."
+        ],
+        "list": [
+          "Major 7 (maj7): 1 3 5 7 — dreamy, smooth. Cmaj7 = C E G B.",
+          "Dominant 7 (7): 1 3 5 b7 — bluesy, wants to resolve. G7 = G B D F.",
+          "Minor 7 (m7): 1 b3 5 b7 — mellow minor. Am7 = A C E G.",
+          "Half-diminished (m7b5): 1 b3 b5 b7 — tense, dark. Bm7b5 = B D F A."
+        ],
+        "diagrams": [
+          {
+            "type": "chord",
+            "chord": "Cmaj7"
+          },
+          {
+            "type": "chord",
+            "chord": "Dm7"
+          },
+          {
+            "type": "chord",
+            "chord": "Em7"
+          },
+          {
+            "type": "chord",
+            "chord": "Fmaj7"
+          },
+          {
+            "type": "chord",
+            "chord": "G7"
+          },
+          {
+            "type": "chord",
+            "chord": "Am7"
+          },
+          {
+            "type": "chord",
+            "chord": "Bm7b5"
+          }
+        ]
+      },
+      {
+        "heading": "9ths and add chords",
+        "body": [
+          "Keep stacking: the next third up is the **9th** — the same letter as the 2nd, an octave higher. A **9 chord** includes the 7th too: E9 = E G# B D F#. An **add9** chord is a plain triad plus the 9th with no 7th: Cadd9 = C E G D. The name tells you whether the 7th is there.",
+          "On guitar we often leave out the 5th to keep voicings playable — the root, 3rd and 7th define the chord, and the 9th adds the colour. In the E9 shape below, notice there is no 5th at all."
+        ],
+        "diagrams": [
+          {
+            "type": "fretboard",
+            "title": "E9 — intervals",
+            "startFret": 6,
+            "fretCount": 2,
+            "notes": [
+              {
+                "s": 5,
+                "f": 7,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 4,
+                "f": 6,
+                "l": "3"
+              },
+              {
+                "s": 3,
+                "f": 7,
+                "l": "b7"
+              },
+              {
+                "s": 2,
+                "f": 7,
+                "l": "9"
+              }
+            ]
+          },
+          {
+            "type": "chord",
+            "chord": "E9"
+          },
+          {
+            "type": "chord",
+            "chord": "Cadd9"
+          },
+          {
+            "type": "chord",
+            "chord": "Cmaj9"
+          }
+        ]
+      },
+      {
+        "heading": "Suspended chords",
+        "body": [
+          "A **sus** chord replaces the 3rd with the 2nd (sus2) or the 4th (sus4). With no 3rd it is neither major nor minor — it sounds open and unresolved, which is why sus chords so often resolve back to the plain chord: Dsus4 → D, Asus2 → A.",
+          "Compare your open D, Dsus4 and Dsus2: only the note on the 1st string moves (fret 2 → 3 → 0). That tiny motion is a melody inside the chord — a trick used in countless acoustic songs."
+        ],
+        "diagrams": [
+          {
+            "type": "chord",
+            "chord": "Dsus2"
+          },
+          {
+            "type": "chord",
+            "chord": "D"
+          },
+          {
+            "type": "chord",
+            "chord": "Dsus4"
+          },
+          {
+            "type": "chord",
+            "chord": "Asus2"
+          },
+          {
+            "type": "chord",
+            "chord": "Asus4"
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "Diatonic 7ths in C",
+        "description": "Play Cmaj7–Dm7–Em7–Fmaj7–G7–Am7–Bm7b5–Cmaj7, naming each type out loud. Done when the whole cycle is clean at 70 BPM, two beats per chord.",
+        "startBpm": 50,
+        "targetBpm": 70,
+        "minutes": 6
+      },
+      {
+        "title": "Sus melodies",
+        "description": "On D and A, cycle plain – sus4 – plain – sus2 – plain, one beat each, letting the moving note sing. Done when the changes are in time at 80 BPM with no buzzing.",
+        "startBpm": 60,
+        "targetBpm": 80,
+        "minutes": 4
+      },
+      {
+        "title": "Colour a progression",
+        "description": "Take C–Am–F–G. Play it plain, then as Cmaj7–Am7–Fmaj7–G7, then as Cadd9–Am7–Fmaj7–Dsus4/G (choose your own). Done when you have written and can play two coloured versions at 80 BPM and can name every note you added.",
+        "startBpm": 60,
+        "targetBpm": 80,
+        "minutes": 7
+      }
+    ],
+    "routine": [
+      {
+        "label": "Warm-up",
+        "minutes": 3,
+        "task": "Arpeggiate Cmaj7, G7 and Am7 slowly, naming each interval."
+      },
+      {
+        "label": "Shapes",
+        "minutes": 6,
+        "task": "Diatonic 7ths in C."
+      },
+      {
+        "label": "Colour",
+        "minutes": 7,
+        "task": "Sus melodies, then colour a progression."
+      },
+      {
+        "label": "Song",
+        "minutes": 6,
+        "task": "Wonderwall with its Em7, Dsus4 and Cadd9 shapes."
+      },
+      {
+        "label": "Review",
+        "minutes": 3,
+        "task": "Stage 32: the 16th-note funk pattern, now using the E9 shape at fret 7."
+      }
+    ],
+    "song": {
+      "title": "Wonderwall",
+      "artist": "Oasis",
+      "why": "Built almost entirely on coloured chords — Em7, G, Dsus4, A7sus4 and Cadd9 — with the top two strings held throughout so the extensions ring as a drone.",
+      "chords": [
+        "Em7",
+        "G",
+        "Dsus4",
+        "Cadd9"
+      ],
+      "tip": "Keep fingers 3 and 4 anchored on the 2nd and 1st strings at fret 3 for every chord; only the bass fingers move."
+    },
+    "mistakes": [
+      {
+        "mistake": "Calling every chord with a 7 in it a \"major 7\".",
+        "fix": "Plain \"7\" means dominant (b7). Only \"maj7\" has the major 7th."
+      },
+      {
+        "mistake": "Confusing add9 and 9.",
+        "fix": "Ask: is the 7th there? If not, it is add9."
+      },
+      {
+        "mistake": "Leaving sus chords hanging without resolving.",
+        "fix": "At first, always resolve sus chords to their parent triad so you hear their function."
+      }
+    ],
+    "review": "Spell Dmaj7, D7, Dm7 and Dsus4, then play each one.",
+    "quiz": [
+      {
+        "question": "Which chord is spelled 1 3 5 b7?",
+        "options": [
+          "Major 7",
+          "Dominant 7",
+          "Minor 7",
+          "Half-diminished"
+        ],
+        "answer": 1,
+        "explain": "Major triad plus a flat 7th = dominant 7th, written simply as \"7\"."
+      },
+      {
+        "question": "What is the difference between Cadd9 and C9?",
+        "options": [
+          "C9 includes the b7; Cadd9 does not",
+          "Cadd9 has no 3rd",
+          "They are identical"
+        ],
+        "answer": 0,
+        "explain": "A 9 chord stacks R–3–5–b7–9; add9 is just the triad plus the 9th."
+      },
+      {
+        "question": "In C major, which diatonic 7th chord is built on the 5th degree?",
+        "options": [
+          "Gmaj7",
+          "Gm7",
+          "G7",
+          "Gm7b5"
+        ],
+        "answer": 2,
+        "explain": "G–B–D–F: major triad with a b7, the only dominant 7th in the key."
+      },
+      {
+        "question": "Why does a sus4 chord sound unresolved?",
+        "options": [
+          "It has two roots",
+          "It replaces the 3rd with the 4th, which wants to fall back to the 3rd",
+          "It uses a flat 5th"
+        ],
+        "answer": 1,
+        "explain": "With no 3rd the chord is ambiguous, and the 4th is a step above the 3rd, naturally pulling down to it."
+      }
+    ]
+  },
+  {
+    "stage": 34,
+    "slug": "arpeggios",
+    "title": "Arpeggios",
+    "focus": "Lead",
+    "tagline": "Play the chord one note at a time — and make your solos describe the harmony instead of guessing at it.",
+    "estimatedTime": "2 weeks",
+    "dailyMinutes": 25,
+    "goals": [
+      "Play A major, A minor and A7 arpeggios at the 5th position with intervals named, at 80 BPM in eighth notes.",
+      "Play arpeggios of A, D and E in one area of the neck (frets 4–9), switching with the chords.",
+      "Improvise over A–D–E using only arpeggio notes, landing on a chord tone at every change.",
+      "Find the 3rd of any chord shape you know in under 3 seconds."
+    ],
+    "theory": [
+      {
+        "heading": "What an arpeggio is",
+        "body": [
+          "An **arpeggio** is a chord played one note at a time. Where a scale gives you all the notes of a key, an arpeggio gives you only the chord tones — the notes guaranteed to sound right over that chord. Your fingerpicking (stage 17) already used arpeggios; now we use them as lead tools.",
+          "Why bother when the pentatonic works? Because the pentatonic does not change when the chord does. Arpeggios do. Landing on the 3rd of each new chord is the quickest way to make a solo sound like it knows the song."
+        ]
+      },
+      {
+        "heading": "Major, minor and dominant shapes",
+        "body": [
+          "These shapes sit around the E-shape barre chord at the 5th fret (CAGED, stage 28), so you can see the chord inside them. Major has a major 3rd (C#); minor lowers it to C. A7 adds the b7 (G) to the major shape.",
+          "Notice the A minor arpeggio fits entirely inside A minor pentatonic shape 1 — you have been playing chord tones all along. The difference now is choosing them on purpose."
+        ],
+        "diagrams": [
+          {
+            "type": "fretboard",
+            "title": "A major arpeggio (E shape)",
+            "startFret": 4,
+            "fretCount": 4,
+            "notes": [
+              {
+                "s": 6,
+                "f": 5,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 5,
+                "f": 4,
+                "l": "3"
+              },
+              {
+                "s": 5,
+                "f": 7,
+                "l": "5"
+              },
+              {
+                "s": 4,
+                "f": 7,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 3,
+                "f": 6,
+                "l": "3"
+              },
+              {
+                "s": 2,
+                "f": 5,
+                "l": "5"
+              },
+              {
+                "s": 1,
+                "f": 5,
+                "l": "R",
+                "root": true
+              }
+            ]
+          },
+          {
+            "type": "fretboard",
+            "title": "A minor arpeggio",
+            "startFret": 5,
+            "fretCount": 4,
+            "notes": [
+              {
+                "s": 6,
+                "f": 5,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 6,
+                "f": 8,
+                "l": "b3"
+              },
+              {
+                "s": 5,
+                "f": 7,
+                "l": "5"
+              },
+              {
+                "s": 4,
+                "f": 7,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 3,
+                "f": 5,
+                "l": "b3"
+              },
+              {
+                "s": 2,
+                "f": 5,
+                "l": "5"
+              },
+              {
+                "s": 1,
+                "f": 5,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 1,
+                "f": 8,
+                "l": "b3"
+              }
+            ]
+          },
+          {
+            "type": "fretboard",
+            "title": "A7 arpeggio",
+            "startFret": 4,
+            "fretCount": 5,
+            "notes": [
+              {
+                "s": 6,
+                "f": 5,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 5,
+                "f": 4,
+                "l": "3"
+              },
+              {
+                "s": 5,
+                "f": 7,
+                "l": "5"
+              },
+              {
+                "s": 4,
+                "f": 5,
+                "l": "b7"
+              },
+              {
+                "s": 4,
+                "f": 7,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 3,
+                "f": 6,
+                "l": "3"
+              },
+              {
+                "s": 2,
+                "f": 5,
+                "l": "5"
+              },
+              {
+                "s": 2,
+                "f": 8,
+                "l": "b7"
+              },
+              {
+                "s": 1,
+                "f": 5,
+                "l": "R",
+                "root": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Staying in one area",
+        "body": [
+          "Real songs change chords, so you need arpeggios for different roots without jumping around. Around frets 4–9, A major uses the 6th-string-root shape, D uses an A-shape arpeggio from the 5th string fret 5, and E uses an A-shape arpeggio from the 5th string fret 7. Three chords, one hand position.",
+          "Pick each note separately with alternate picking (stage 19) for now; sweep picking comes much later. Mute each note as you move on so the arpeggio does not blur into a strummed chord."
+        ],
+        "diagrams": [
+          {
+            "type": "tab",
+            "title": "A – D – E arpeggios in one area (original exercise)",
+            "lines": [
+              "e|-------------5---|-----------5-----|-----------7-----|",
+              "B|-----------5-----|---------7-------|---------9-------|",
+              "G|---------6-------|-------7---------|-------9---------|",
+              "D|-------7---------|---4-7-----------|---6-9-----------|",
+              "A|---4-7-----------|-5---------------|-7---------------|",
+              "E|-5---------------|-----------------|-----------------|"
+            ]
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "Three A arpeggios",
+        "description": "Play A major, A minor and A7 up and down in eighth notes, saying the interval of the first note of each string. Done when all three are clean at 80 BPM.",
+        "startBpm": 60,
+        "targetBpm": 80,
+        "minutes": 7
+      },
+      {
+        "title": "Follow the changes",
+        "description": "Play the A–D–E tab exercise in a loop, one bar per chord, then reverse each arpeggio (descending). Done when it loops four times at 80 BPM without hesitating at the changes.",
+        "startBpm": 60,
+        "targetBpm": 80,
+        "minutes": 7
+      },
+      {
+        "title": "Chord-tone solo",
+        "description": "Over an A–D–E backing track (two bars each), improvise using only arpeggio notes. Rule: the first note of every new chord must be its 3rd (C#, F#, G#). Done when you can do it for two minutes without a miss.",
+        "minutes": 5
+      }
+    ],
+    "routine": [
+      {
+        "label": "Warm-up",
+        "minutes": 3,
+        "task": "Play the E-shape A barre, then pick its notes one by one, low to high."
+      },
+      {
+        "label": "Shapes",
+        "minutes": 7,
+        "task": "Three A arpeggios on the metronome."
+      },
+      {
+        "label": "Application",
+        "minutes": 6,
+        "task": "A–D–E in one area, then the chord-tone solo."
+      },
+      {
+        "label": "Song",
+        "minutes": 6,
+        "task": "Sweet Child O' Mine: work on the intro pattern slowly, then improvise over D–C–G with arpeggios."
+      },
+      {
+        "label": "Review",
+        "minutes": 3,
+        "task": "Stage 27: C and G triad inversion ladders — note how each triad is a mini arpeggio."
+      }
+    ],
+    "song": {
+      "title": "Sweet Child O' Mine",
+      "artist": "Guns N' Roses",
+      "why": "The famous intro is a picked arpeggio pattern over D, C and G, crossing strings one note at a time — exactly the picking and chord-tone thinking of this stage.",
+      "chords": [
+        "D",
+        "C",
+        "G"
+      ],
+      "tip": "Hold each chord shape where possible and let notes ring; learn the pattern at half speed with strict alternate picking."
+    },
+    "mistakes": [
+      {
+        "mistake": "Letting arpeggio notes ring together like a strummed chord.",
+        "fix": "Lift each fretting finger just after the next note sounds, unless you deliberately want a ringing effect."
+      },
+      {
+        "mistake": "Learning shapes without knowing the intervals.",
+        "fix": "Always say which notes are the R, 3, 5 and b7 — that is what you will target in solos."
+      },
+      {
+        "mistake": "Running arpeggios up and down in solos.",
+        "fix": "Use arpeggios as target notes inside phrases; mix them with scale notes and rests."
+      }
+    ],
+    "review": "Play A major, A minor and A7 arpeggios at the 5th position, naming the 3rd of each.",
+    "quiz": [
+      {
+        "question": "What notes make up an A7 arpeggio?",
+        "options": [
+          "A C# E G",
+          "A C E G",
+          "A C# E G#",
+          "A B C# E"
+        ],
+        "answer": 0,
+        "explain": "A7 = root, major 3rd, 5th, b7: A, C#, E, G."
+      },
+      {
+        "question": "Why do arpeggios help solos follow chord changes?",
+        "options": [
+          "They are faster than scales",
+          "They contain only the tones of the current chord, which change when the chord changes",
+          "They avoid the root"
+        ],
+        "answer": 1,
+        "explain": "Chord tones shift with each chord, so targeting them outlines the progression."
+      },
+      {
+        "question": "Which single note changes an A major arpeggio into A minor?",
+        "options": [
+          "The 5th, from E to Eb",
+          "The 3rd, from C# to C",
+          "The root, from A to G#"
+        ],
+        "answer": 1,
+        "explain": "Major and minor differ only in the 3rd."
+      }
+    ]
+  },
+  {
+    "stage": 35,
+    "slug": "modes-dorian-mixolydian",
+    "title": "Modes I: Dorian & Mixolydian",
+    "focus": "Theory",
+    "tagline": "The two modes behind half of rock, funk, blues and Latin music — and how to hear their signature notes.",
+    "estimatedTime": "2 weeks",
+    "dailyMinutes": 25,
+    "goals": [
+      "Explain a mode as the major scale played over a different home note, and state the Dorian and Mixolydian formulas.",
+      "Play A Dorian and A Mixolydian (3 notes per string, 5th position) at 80 BPM in eighth notes.",
+      "Improvise over an Am7–D9 vamp highlighting the natural 6th (F#), and over an A–G vamp highlighting the b7 (G).",
+      "Identify by ear whether a vamp is Dorian or Mixolydian with 8 out of 10 correct."
+    ],
+    "theory": [
+      {
+        "heading": "What a mode really is",
+        "body": [
+          "Play the G major scale but treat A as home: A B C D E F# G. Same seven notes, different centre of gravity — and a different mood. That is **A Dorian**, the second mode of G major. A **mode** is the major scale heard from one of its other notes.",
+          "The practical way to think: compare each mode with the major or minor scale you already know. Dorian is natural minor with a raised 6th: **1 2 b3 4 5 6 b7**. Mixolydian is major with a lowered 7th: **1 2 3 4 5 6 b7**. That one altered note — the **characteristic note** — is what you need to feature."
+        ]
+      },
+      {
+        "heading": "Dorian: minor with a lift",
+        "body": [
+          "Over a minor chord, the natural 6th gives Dorian its hopeful, soulful colour — think Santana, funk and much of jazz-rock. The classic Dorian vamp is i–IV: Am7 to D (or D9). D major contains F#, which is exactly A Dorian's natural 6th. In natural minor you would get Dm instead.",
+          "Your A minor pentatonic already fits; Dorian adds B (2) and F# (6). Lean on F# over the D chord and you will hear the mode instantly."
+        ],
+        "diagrams": [
+          {
+            "type": "fretboard",
+            "title": "A Dorian, 3 notes per string",
+            "startFret": 5,
+            "fretCount": 6,
+            "notes": [
+              {
+                "s": 6,
+                "f": 5,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 6,
+                "f": 7,
+                "l": "2"
+              },
+              {
+                "s": 6,
+                "f": 8,
+                "l": "b3"
+              },
+              {
+                "s": 5,
+                "f": 5,
+                "l": "4"
+              },
+              {
+                "s": 5,
+                "f": 7,
+                "l": "5"
+              },
+              {
+                "s": 5,
+                "f": 9,
+                "l": "6"
+              },
+              {
+                "s": 4,
+                "f": 5,
+                "l": "b7"
+              },
+              {
+                "s": 4,
+                "f": 7,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 4,
+                "f": 9,
+                "l": "2"
+              },
+              {
+                "s": 3,
+                "f": 5,
+                "l": "b3"
+              },
+              {
+                "s": 3,
+                "f": 7,
+                "l": "4"
+              },
+              {
+                "s": 3,
+                "f": 9,
+                "l": "5"
+              },
+              {
+                "s": 2,
+                "f": 7,
+                "l": "6"
+              },
+              {
+                "s": 2,
+                "f": 8,
+                "l": "b7"
+              },
+              {
+                "s": 2,
+                "f": 10,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 1,
+                "f": 7,
+                "l": "2"
+              },
+              {
+                "s": 1,
+                "f": 8,
+                "l": "b3"
+              },
+              {
+                "s": 1,
+                "f": 10,
+                "l": "4"
+              }
+            ]
+          },
+          {
+            "type": "chord",
+            "chord": "Am7"
+          },
+          {
+            "type": "chord",
+            "name": "D9",
+            "frets": [
+              -1,
+              5,
+              4,
+              5,
+              5,
+              -1
+            ],
+            "fingers": [
+              0,
+              2,
+              1,
+              3,
+              4,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Mixolydian: major with a bluesy edge",
+        "body": [
+          "Mixolydian is the sound of a dominant 7th chord turned into a scale — the b7 makes a major chord sound rootsy rather than sweet. It is everywhere in rock and country: the I–bVII move (A to G, D to C) is pure Mixolydian. \"Sweet Home Alabama\" (D–C–G) lives here.",
+          "A Mixolydian = A B C# D E F# G, the notes of D major. Over an A–G vamp, aim for G (b7) and C# (3) — together they define the mode."
+        ],
+        "diagrams": [
+          {
+            "type": "fretboard",
+            "title": "A Mixolydian, 3 notes per string",
+            "startFret": 5,
+            "fretCount": 6,
+            "notes": [
+              {
+                "s": 6,
+                "f": 5,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 6,
+                "f": 7,
+                "l": "2"
+              },
+              {
+                "s": 6,
+                "f": 9,
+                "l": "3"
+              },
+              {
+                "s": 5,
+                "f": 5,
+                "l": "4"
+              },
+              {
+                "s": 5,
+                "f": 7,
+                "l": "5"
+              },
+              {
+                "s": 5,
+                "f": 9,
+                "l": "6"
+              },
+              {
+                "s": 4,
+                "f": 5,
+                "l": "b7"
+              },
+              {
+                "s": 4,
+                "f": 7,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 4,
+                "f": 9,
+                "l": "2"
+              },
+              {
+                "s": 3,
+                "f": 6,
+                "l": "3"
+              },
+              {
+                "s": 3,
+                "f": 7,
+                "l": "4"
+              },
+              {
+                "s": 3,
+                "f": 9,
+                "l": "5"
+              },
+              {
+                "s": 2,
+                "f": 7,
+                "l": "6"
+              },
+              {
+                "s": 2,
+                "f": 8,
+                "l": "b7"
+              },
+              {
+                "s": 2,
+                "f": 10,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 1,
+                "f": 7,
+                "l": "2"
+              },
+              {
+                "s": 1,
+                "f": 9,
+                "l": "3"
+              },
+              {
+                "s": 1,
+                "f": 10,
+                "l": "4"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Using modes without overthinking",
+        "body": [
+          "A mode only sounds like itself when the harmony supports it — usually a vamp of one or two chords that keeps the tonic in charge. Over a normal song that moves through a key, you are just playing the key; there is no need to \"change modes\" every chord.",
+          "So the recipe: identify the home chord, ask which note makes this mode different, and play phrases that land on that note against the chord that shows it off."
+        ],
+        "diagrams": [
+          {
+            "type": "tab",
+            "title": "Dorian phrase over Am7 – D9 (lands on F#, the 6th)",
+            "lines": [
+              "e|-----------------|-----------------|",
+              "B|---------7---5---|-7-----8-7-------|",
+              "G|-----5-7-------7-|-----------7-----|",
+              "D|-7-9-------------|-------------7---|",
+              "A|-----------------|-----------------|",
+              "E|-----------------|-----------------|"
+            ]
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "Two 3-note-per-string patterns",
+        "description": "Play A Dorian then A Mixolydian, up and down, alternate picking. Say the characteristic note (6 or b7) each time you hit it. Done when both are clean at 80 BPM, eighth notes.",
+        "startBpm": 60,
+        "targetBpm": 80,
+        "minutes": 6
+      },
+      {
+        "title": "Dorian vamp",
+        "description": "Over an Am7–D9 backing track (one bar each), improvise and land on F# whenever D9 arrives. Done when you can play two minutes and every D9 bar contains an F# on a strong beat.",
+        "minutes": 6
+      },
+      {
+        "title": "Mixolydian vamp",
+        "description": "Over an A–G backing track, improvise around A Mixolydian, landing on G over the G chord and C# over the A chord. Done when you can do two minutes of phrases with rests between them, no wrong landings.",
+        "minutes": 5
+      }
+    ],
+    "routine": [
+      {
+        "label": "Warm-up",
+        "minutes": 3,
+        "task": "G major scale from the 6th string fret 3, then the same notes starting from A."
+      },
+      {
+        "label": "Scales",
+        "minutes": 6,
+        "task": "A Dorian and A Mixolydian patterns on the metronome."
+      },
+      {
+        "label": "Improvisation",
+        "minutes": 7,
+        "task": "Dorian vamp one day, Mixolydian vamp the next; ear test with a friend or app twice a week."
+      },
+      {
+        "label": "Song",
+        "minutes": 6,
+        "task": "Oye Como Va: comp Am7–D9, then improvise in A Dorian."
+      },
+      {
+        "label": "Review",
+        "minutes": 3,
+        "task": "Stage 34: A–D–E arpeggios in one area; notice that the A7 arpeggio is the skeleton of A Mixolydian."
+      }
+    ],
+    "song": {
+      "title": "Oye Como Va",
+      "artist": "Santana",
+      "why": "An Am7 to D9 vamp — the textbook Dorian progression — with solos built on A Dorian and the minor pentatonic.",
+      "chords": [
+        "Am7"
+      ],
+      "tip": "Comp with the D9 shape from this stage (5th string fret 5). Over it, F# is your money note."
+    },
+    "mistakes": [
+      {
+        "mistake": "Thinking Dorian is \"the G major scale starting on A\".",
+        "fix": "Same notes, but the music must centre on A. Hear the A as home and the formula 1 2 b3 4 5 6 b7."
+      },
+      {
+        "mistake": "Running the scale without featuring the characteristic note.",
+        "fix": "Build every phrase to land on the 6 (Dorian) or b7 (Mixolydian) at least once."
+      },
+      {
+        "mistake": "Trying to change mode over every chord in a normal progression.",
+        "fix": "Use modes over vamps; over a regular song, just play the key."
+      }
+    ],
+    "review": "Play A Dorian and improvise four bars over Am7–D, landing on F# over the D.",
+    "quiz": [
+      {
+        "question": "Which note distinguishes A Dorian from A natural minor?",
+        "options": [
+          "B",
+          "F#",
+          "G#",
+          "C#"
+        ],
+        "answer": 1,
+        "explain": "Natural minor has F; Dorian raises it to F#, the natural 6th."
+      },
+      {
+        "question": "Which major scale has the same notes as A Mixolydian?",
+        "options": [
+          "A major",
+          "E major",
+          "D major",
+          "G major"
+        ],
+        "answer": 2,
+        "explain": "A Mixolydian is the 5th mode; A is the 5th degree of D major (D E F# G A B C#)."
+      },
+      {
+        "question": "What is the formula for Mixolydian?",
+        "options": [
+          "1 2 3 4 5 6 b7",
+          "1 2 b3 4 5 6 b7",
+          "1 2 3 #4 5 6 7",
+          "1 b2 b3 4 5 b6 b7"
+        ],
+        "answer": 0,
+        "explain": "Major scale with a flattened 7th."
+      },
+      {
+        "question": "Why does Am7 to D suggest Dorian rather than natural minor?",
+        "options": [
+          "Because D is the IV in A natural minor",
+          "D major contains F#, the natural 6th of A",
+          "Because Am7 has a 7th"
+        ],
+        "answer": 1,
+        "explain": "In A natural minor the iv chord would be Dm (with F). D major brings in F#, the Dorian note."
+      }
+    ]
+  },
+  {
+    "stage": 36,
+    "slug": "modes-lydian-phrygian",
+    "title": "Modes II: Lydian, Phrygian & Beyond",
+    "focus": "Theory",
+    "tagline": "From the dreamy #4 of Lydian to the dark b2 of Phrygian — complete the modal family and learn to rank their moods.",
+    "estimatedTime": "2 weeks",
+    "dailyMinutes": 25,
+    "goals": [
+      "State the formula and characteristic note of all seven modes.",
+      "Rank the seven modes from brightest to darkest from memory.",
+      "Play F Lydian and E Phrygian patterns cleanly at 80 BPM in eighth notes.",
+      "Write and play one original 4-bar riff or phrase in Lydian and one in Phrygian."
+    ],
+    "theory": [
+      {
+        "heading": "The whole family",
+        "body": [
+          "Each note of the major scale can be home, giving seven modes. Using C major's notes: C Ionian (the major scale), D Dorian, E Phrygian, F Lydian, G Mixolydian, A Aeolian (natural minor) and B Locrian. You already know Ionian, Aeolian, Dorian and Mixolydian.",
+          "A useful ranking is by brightness — each step darker lowers one more note:"
+        ],
+        "list": [
+          "Lydian: 1 2 3 #4 5 6 7 — brightest, floating (characteristic: #4)",
+          "Ionian: 1 2 3 4 5 6 7 — the major scale",
+          "Mixolydian: 1 2 3 4 5 6 b7 — major and bluesy",
+          "Dorian: 1 2 b3 4 5 6 b7 — soulful minor",
+          "Aeolian: 1 2 b3 4 5 b6 b7 — natural minor",
+          "Phrygian: 1 b2 b3 4 5 b6 b7 — dark, Spanish/metal (characteristic: b2)",
+          "Locrian: 1 b2 b3 4 b5 b6 b7 — darkest, unstable; its tonic chord is diminished"
+        ]
+      },
+      {
+        "heading": "Lydian: the raised fourth",
+        "body": [
+          "Lydian is major with a #4. That raised fourth removes the slight pull of the ordinary 4th towards the 3rd, so the scale sounds weightless — the sound of film scores and dreamy pop. F Lydian uses the notes of C major with F as home; the characteristic note is B.",
+          "The tell-tale harmony is I–II, two major chords a whole step apart, with the I kept as home: F to G (ideally with F still in the bass). Fmaj7#11 is the Lydian chord itself — open B and E strings over F and A."
+        ],
+        "diagrams": [
+          {
+            "type": "fretboard",
+            "title": "F Lydian, 3 notes per string",
+            "startFret": 1,
+            "fretCount": 7,
+            "notes": [
+              {
+                "s": 6,
+                "f": 1,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 6,
+                "f": 3,
+                "l": "2"
+              },
+              {
+                "s": 6,
+                "f": 5,
+                "l": "3"
+              },
+              {
+                "s": 5,
+                "f": 2,
+                "l": "#4"
+              },
+              {
+                "s": 5,
+                "f": 3,
+                "l": "5"
+              },
+              {
+                "s": 5,
+                "f": 5,
+                "l": "6"
+              },
+              {
+                "s": 4,
+                "f": 2,
+                "l": "7"
+              },
+              {
+                "s": 4,
+                "f": 3,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 4,
+                "f": 5,
+                "l": "2"
+              },
+              {
+                "s": 3,
+                "f": 2,
+                "l": "3"
+              },
+              {
+                "s": 3,
+                "f": 4,
+                "l": "#4"
+              },
+              {
+                "s": 3,
+                "f": 5,
+                "l": "5"
+              },
+              {
+                "s": 2,
+                "f": 3,
+                "l": "6"
+              },
+              {
+                "s": 2,
+                "f": 5,
+                "l": "7"
+              },
+              {
+                "s": 2,
+                "f": 6,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 1,
+                "f": 3,
+                "l": "2"
+              },
+              {
+                "s": 1,
+                "f": 5,
+                "l": "3"
+              },
+              {
+                "s": 1,
+                "f": 7,
+                "l": "#4"
+              }
+            ]
+          },
+          {
+            "type": "chord",
+            "chord": "Fmaj7#11"
+          },
+          {
+            "type": "chord",
+            "chord": "Fmaj7"
+          }
+        ]
+      },
+      {
+        "heading": "Phrygian: the flat second",
+        "body": [
+          "Phrygian is natural minor with a b2. That half step right above the root is heavy and exotic — flamenco and metal both live here. E Phrygian is the white notes from E, and it falls under your fingers in open position: the low E string open, then F at fret 1.",
+          "The signature harmony is i–bII: Em to F. Riffs that hammer the open E and keep stepping up to F are pure Phrygian."
+        ],
+        "diagrams": [
+          {
+            "type": "fretboard",
+            "title": "E Phrygian, open position",
+            "startFret": 0,
+            "fretCount": 4,
+            "notes": [
+              {
+                "s": 6,
+                "f": 0,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 6,
+                "f": 1,
+                "l": "b2"
+              },
+              {
+                "s": 6,
+                "f": 3,
+                "l": "b3"
+              },
+              {
+                "s": 5,
+                "f": 0,
+                "l": "4"
+              },
+              {
+                "s": 5,
+                "f": 2,
+                "l": "5"
+              },
+              {
+                "s": 5,
+                "f": 3,
+                "l": "b6"
+              },
+              {
+                "s": 4,
+                "f": 0,
+                "l": "b7"
+              },
+              {
+                "s": 4,
+                "f": 2,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 4,
+                "f": 3,
+                "l": "b2"
+              },
+              {
+                "s": 3,
+                "f": 0,
+                "l": "b3"
+              },
+              {
+                "s": 3,
+                "f": 2,
+                "l": "4"
+              },
+              {
+                "s": 2,
+                "f": 0,
+                "l": "5"
+              },
+              {
+                "s": 2,
+                "f": 1,
+                "l": "b6"
+              },
+              {
+                "s": 2,
+                "f": 3,
+                "l": "b7"
+              },
+              {
+                "s": 1,
+                "f": 0,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 1,
+                "f": 1,
+                "l": "b2"
+              },
+              {
+                "s": 1,
+                "f": 3,
+                "l": "b3"
+              }
+            ]
+          },
+          {
+            "type": "tab",
+            "title": "Phrygian riff on the low E (original)",
+            "lines": [
+              "e|-----------------|-----------------|",
+              "B|-----------------|-----------------|",
+              "G|-----------------|-----------------|",
+              "D|-----------------|-----------------|",
+              "A|-----------------|---------0-------|",
+              "E|-0-0-1-0-3-1-0---|-0-0-1-3---3-1-0-|"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Beyond the seven",
+        "body": [
+          "Locrian is mostly theoretical in pop and rock because its home chord is diminished and refuses to settle; you will meet it mainly over m7b5 chords. Beyond the major-scale family lie modes of other scales — for example **Phrygian dominant** (1 b2 3 4 5 b6 b7), Phrygian with a major 3rd, which gives the classic Spanish and Middle-Eastern flavour over an E major chord.",
+          "You do not need them all at once. The skill to take away is the method: compare any scale with major or minor, find the altered note, and put that note where the listener can hear it."
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "Lydian and Phrygian patterns",
+        "description": "Play F Lydian (3 notes per string) and E Phrygian (open) up and down, naming the characteristic note when you hit it. Done when both are clean at 80 BPM in eighth notes.",
+        "startBpm": 60,
+        "targetBpm": 80,
+        "minutes": 6
+      },
+      {
+        "title": "Brightness ladder",
+        "description": "Play all seven modes from the same root (A) — Lydian through Locrian — one octave up from the open 5th string, changing only the altered notes. Done when you can play the whole ladder from memory, naming the note that changes at each step.",
+        "minutes": 6
+      },
+      {
+        "title": "Compose a modal phrase",
+        "description": "Write one 4-bar phrase over an F–G vamp (F Lydian) that lands on B over the F chord, and one 4-bar riff in E Phrygian that features F against open E. Record both. Done when both are written as tab and played at a steady 80 BPM.",
+        "startBpm": 60,
+        "targetBpm": 80,
+        "minutes": 6
+      }
+    ],
+    "routine": [
+      {
+        "label": "Warm-up",
+        "minutes": 3,
+        "task": "C major scale, then the same notes from E and from F, hearing the new home note."
+      },
+      {
+        "label": "Scales",
+        "minutes": 6,
+        "task": "F Lydian and E Phrygian patterns on the metronome."
+      },
+      {
+        "label": "Ear & theory",
+        "minutes": 5,
+        "task": "Brightness ladder from A."
+      },
+      {
+        "label": "Creative",
+        "minutes": 4,
+        "task": "Work on your Lydian or Phrygian phrase (alternate days)."
+      },
+      {
+        "label": "Song",
+        "minutes": 4,
+        "task": "Dreams: comp the F–G vamp and improvise with F Lydian, featuring B."
+      },
+      {
+        "label": "Review",
+        "minutes": 3,
+        "task": "Stage 35: improvise over Am7–D9 in A Dorian, landing on F#."
+      }
+    ],
+    "song": {
+      "title": "Dreams",
+      "artist": "Fleetwood Mac",
+      "why": "The song floats on an F to G vamp that never resolves to C — a classic example of the Lydian colour, with the #4 (B) shimmering over F.",
+      "chords": [
+        "Fmaj7",
+        "G"
+      ],
+      "tip": "Use Fmaj7 and a G with a light touch; play B (open 2nd string) over the F chord and listen for the lift."
+    },
+    "mistakes": [
+      {
+        "mistake": "Playing Lydian over a progression that resolves to C, so it just sounds like C major.",
+        "fix": "Keep F as the bass note or home chord — use an F–G vamp with F in the bass."
+      },
+      {
+        "mistake": "Avoiding the characteristic note because it sounds \"wrong\" at first.",
+        "fix": "Put it on a strong beat and let it ring — the strangeness is the colour you are after."
+      },
+      {
+        "mistake": "Learning seven mode shapes as separate boxes.",
+        "fix": "Learn the formulas relative to major/minor; the shapes are just the major-scale patterns you know, centred on a new root."
+      }
+    ],
+    "review": "From memory, rank the seven modes from brightest to darkest and play the characteristic note of Lydian and Phrygian from an A root.",
+    "quiz": [
+      {
+        "question": "Which note gives Lydian its character?",
+        "options": [
+          "b7",
+          "#4",
+          "b2",
+          "b3"
+        ],
+        "answer": 1,
+        "explain": "Lydian is major with a raised 4th."
+      },
+      {
+        "question": "E Phrygian contains the same notes as which major scale?",
+        "options": [
+          "E major",
+          "G major",
+          "C major",
+          "A major"
+        ],
+        "answer": 2,
+        "explain": "E is the 3rd degree of C major; Phrygian is the 3rd mode."
+      },
+      {
+        "question": "Which mode is darkest?",
+        "options": [
+          "Aeolian",
+          "Phrygian",
+          "Dorian",
+          "Locrian"
+        ],
+        "answer": 3,
+        "explain": "Locrian has b2, b3, b5, b6 and b7 — even its tonic chord is diminished."
+      },
+      {
+        "question": "What chord move best suggests F Lydian?",
+        "options": [
+          "F to G, keeping F as home",
+          "F to C",
+          "Fm to Bbm",
+          "F to Dm"
+        ],
+        "answer": 0,
+        "explain": "I–II (two major chords a whole step apart) brings in B, the #4, while F stays the centre."
+      }
+    ]
+  }
+]

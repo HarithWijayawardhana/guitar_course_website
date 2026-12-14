@@ -1,0 +1,3435 @@
+[
+  {
+    "stage": 13,
+    "slug": "power-chords-palm-muting",
+    "title": "Power Chords & Palm Muting",
+    "focus": "Chords",
+    "tagline": "One movable two-finger shape and a muted chug: the engine behind decades of rock.",
+    "estimatedTime": "1–2 weeks",
+    "dailyMinutes": 20,
+    "goals": [
+      "Play a clean two-note power chord with the root on the 6th string and on the 5th string",
+      "Shift a power chord between the open position, 3rd and 5th frets in time at 80 BPM without extra string noise",
+      "Palm-mute steady eighth notes on the open low E with an even, tight \"chug\" at 90 BPM",
+      "Switch between palm-muted and open (ringing) power chords inside one bar",
+      "Play the verse and chorus progression of a power-chord song along with the recording"
+    ],
+    "theory": [
+      {
+        "heading": "What a power chord actually is",
+        "body": [
+          "A power chord is just two notes: a **root** and the note a **fifth** above it, often with the root doubled an octave higher. Because it leaves out the third — the note that makes a chord major or minor — it is neither happy nor sad. That neutrality is exactly why it works over almost anything and why it sounds huge through distortion: two simple, consonant notes stay clear when the amp is pushed, whereas a full open chord turns to mush.",
+          "Power chords are written with a 5: G5, A5, C5. You already played the open version without knowing it — the bottom two strings of an open E chord (6th string open, 5th string fret 2) are E5."
+        ],
+        "diagrams": [
+          {
+            "type": "chord",
+            "chord": "E5"
+          },
+          {
+            "type": "chord",
+            "chord": "A5"
+          }
+        ]
+      },
+      {
+        "heading": "One shape, every chord",
+        "body": [
+          "Put your 1st finger on the root on the 6th string and your 3rd finger two frets higher on the 5th string. That shape is movable: wherever your 1st finger sits, the chord takes that note's name. At the 3rd fret it is G5, at the 5th fret A5. Add your 4th finger on the 4th string at the same fret as your 3rd finger to double the root an octave up — fuller, but optional.",
+          "The identical shape moved one string set over puts the root on the 5th string: 1st finger on 5th string fret 3, 3rd and 4th fingers on the 4th and 3rd strings at fret 5 gives C5. Notice that G5 (root-6, 3rd fret) and C5 (root-5, 3rd fret) sit at the same fret — moving between string sets is often easier than sliding along the neck. Next stage you will learn the note names along these two strings so you can find any power chord on demand."
+        ],
+        "diagrams": [
+          {
+            "type": "chord",
+            "chord": "G5"
+          },
+          {
+            "type": "chord",
+            "chord": "C5"
+          },
+          {
+            "type": "chord",
+            "chord": "D5"
+          }
+        ]
+      },
+      {
+        "heading": "Muting: the half of power-chord playing nobody sees",
+        "body": [
+          "A power chord only uses two or three strings, but you strum with energy, so the other strings must be silenced. The underside of your 1st finger lightly touches the strings below the chord (toward the floor), and the tip of that finger leans against the string above when the root is on the 5th string. Pressure on the fretted notes, a feather-light touch everywhere else.",
+          "**Palm muting** is different: it is done by the picking hand. Rest the fleshy edge of your palm (below the little finger) on the strings right where they leave the bridge saddles. Too far forward on the strings and the notes become dead thuds; too far back, on the bridge itself, and they barely change. Find the spot where you still hear pitch but the sustain is cut to a tight, percussive chug. Palm muting is usually played with all downstrokes for punch."
+        ],
+        "list": [
+          "Open: power chord rings out — choruses, big accents",
+          "Palm-muted: short, chunky, driving — verses, building tension",
+          "Fretting-hand release: relax pressure (don't lift) to cut a chord short and create a gap"
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "Three-fret shift",
+        "description": "Two bars of eighth-note downstrokes: E5 for a full bar, then G5 and A5 for half a bar each. Keep your fingers locked in the shape and move from the elbow; lift pressure (not contact) as you slide. Done: four clean repeats at 80 BPM with no open strings ringing between chords.",
+        "startBpm": 60,
+        "targetBpm": 80,
+        "minutes": 5,
+        "diagram": {
+          "type": "tab",
+          "title": "Root-6 power chords, eighth-note downstrokes",
+          "lines": [
+            "e|-----------------|-----------------|",
+            "B|-----------------|-----------------|",
+            "G|-----------------|-----------------|",
+            "D|-----------------|-----------------|",
+            "A|-2-2-2-2-2-2-2-2-|-5-5-5-5-7-7-7-7-|",
+            "E|-0-0-0-0-0-0-0-0-|-3-3-3-3-5-5-5-5-|"
+          ]
+        }
+      },
+      {
+        "title": "Palm-mute chug with accents",
+        "description": "Palm-mute the open low E in steady downstroke eighths, then lift the palm for the two ringing power chords at the end of each bar. Done: one minute at 90 BPM where every muted note is the same volume and the two open chords jump out clearly.",
+        "startBpm": 70,
+        "targetBpm": 90,
+        "minutes": 5,
+        "diagram": {
+          "type": "tab",
+          "title": "PM on the six open-E notes, let G5 and A5 ring",
+          "lines": [
+            "e|-----------------|-----------------|",
+            "B|-----------------|-----------------|",
+            "G|-----------------|-----------------|",
+            "D|-----------------|-----------------|",
+            "A|-------------5-7-|-------------7-5-|",
+            "E|-0-0-0-0-0-0-3-5-|-0-0-0-0-0-0-5-3-|"
+          ]
+        }
+      },
+      {
+        "title": "String-set switch",
+        "description": "Three-note power chords: G5 (root on 6), C5 and D5 (root on 5). Use the tip of the 1st finger to mute the 6th string when the root moves to the 5th string. Done: 20 clean changes G5–C5 in one minute, then the full pattern at 80 BPM.",
+        "startBpm": 60,
+        "targetBpm": 80,
+        "minutes": 4,
+        "diagram": {
+          "type": "tab",
+          "title": "G5 – C5 – D5 – C5, three-note shapes",
+          "lines": [
+            "e|-----------------|-----------------|",
+            "B|-----------------|-----------------|",
+            "G|---------5-5-5-5-|-7-7-7-7-5-5-5-5-|",
+            "D|-5-5-5-5-5-5-5-5-|-7-7-7-7-5-5-5-5-|",
+            "A|-5-5-5-5-3-3-3-3-|-5-5-5-5-3-3-3-3-|",
+            "E|-3-3-3-3---------|-----------------|"
+          ]
+        }
+      }
+    ],
+    "routine": [
+      {
+        "label": "Warm-up",
+        "minutes": 3,
+        "task": "Fret each power chord shape slowly at frets 3, 5 and 7 and pick the notes one at a time to check they all sound."
+      },
+      {
+        "label": "Technique",
+        "minutes": 7,
+        "task": "Three-fret shift and palm-mute chug with the metronome; nudge the BPM up by 4 when a minute feels easy."
+      },
+      {
+        "label": "Song",
+        "minutes": 6,
+        "task": "Play the song's progression with palm-muted verses and open choruses."
+      },
+      {
+        "label": "Review",
+        "minutes": 4,
+        "task": "From Stage 10: strum G–C–D–Em with the down-down-up-up-down-up pattern for two minutes, keeping the hand swinging."
+      }
+    ],
+    "song": {
+      "title": "All the Small Things",
+      "artist": "blink-182",
+      "why": "The whole song lives on a handful of power chords, with palm-muted eighth notes in the verses and open, ringing chords in the choruses — a direct workout of this stage.",
+      "chords": [
+        "C5",
+        "G5",
+        "F5"
+      ],
+      "tip": "Play the verse entirely with downstrokes and palm muting; release the palm for the chorus and you will hear the song \"open up\" exactly as the record does."
+    },
+    "mistakes": [
+      {
+        "mistake": "Unused strings ringing, especially the open strings around a root-5 chord.",
+        "fix": "Let the tip of the 1st finger touch the 6th string and the underside of the fingers rest across the thinner strings. Strum with energy into the muted strings — they should just click."
+      },
+      {
+        "mistake": "Palm placed too far up the strings, so the chug becomes a dull thud with no pitch.",
+        "fix": "Slide the palm back until it sits on the saddles, then move it forward a few millimetres at a time until you still hear the note clearly."
+      },
+      {
+        "mistake": "Squeezing hard and losing time on every shift.",
+        "fix": "Keep the shape rigid but the pressure light during the move; press only when you land. Practise the slide silently first."
+      },
+      {
+        "mistake": "Rushing the palm-muted eighths.",
+        "fix": "Use the metronome and count \"1 & 2 &\" out loud; muted parts expose timing because there is no sustain to hide behind."
+      }
+    ],
+    "review": "Play E5–G5–A5–G5 in palm-muted downstroke eighths for one minute at 90 BPM.",
+    "quiz": [
+      {
+        "question": "Why is a power chord neither major nor minor?",
+        "options": [
+          "It is always played with distortion",
+          "It contains no third, only the root and fifth",
+          "It uses only two fingers"
+        ],
+        "answer": 1,
+        "explain": "The third decides major or minor. A power chord has only root and fifth (plus octave), so it fits either quality."
+      },
+      {
+        "question": "Your 1st finger is on the 6th string, 5th fret, with the power chord shape. What chord is it?",
+        "options": [
+          "G5",
+          "E5",
+          "A5",
+          "C5"
+        ],
+        "answer": 2,
+        "explain": "The 6th string at the 5th fret is A, and a power chord is named after its root."
+      },
+      {
+        "question": "Where should your picking-hand palm rest for a good palm mute?",
+        "options": [
+          "Over the soundhole or neck pickup",
+          "On the strings right at the bridge saddles",
+          "Lightly on the 12th fret"
+        ],
+        "answer": 1,
+        "explain": "At the saddles the strings still sound with pitch but their sustain is shortened. Further forward kills the pitch."
+      },
+      {
+        "question": "G5 (root on 6th string, fret 3) and C5 (root on 5th string, fret 3) share the same fret. What does that let you do?",
+        "options": [
+          "Change chords by moving across strings instead of along the neck",
+          "Play both chords at once",
+          "Avoid muting"
+        ],
+        "answer": 0,
+        "explain": "Shifting the same shape one string set over moves the root up a fourth without any slide — a smooth, efficient change."
+      }
+    ]
+  },
+  {
+    "stage": 14,
+    "slug": "fretboard-notes",
+    "title": "Notes on the Fretboard",
+    "focus": "Theory",
+    "tagline": "Stop counting frets: know where every note lives on the two strings that matter most.",
+    "estimatedTime": "2 weeks",
+    "dailyMinutes": 15,
+    "goals": [
+      "Say the musical alphabet with sharps and flats and name the two natural half steps (B–C and E–F)",
+      "Name any natural note on the 6th and 5th strings within 3 seconds",
+      "Find every C (or any named note) on all six strings within one minute",
+      "Use octave shapes to find the same note on the 4th, 3rd, 2nd and 1st strings",
+      "Play any requested power chord by locating its root on the 6th or 5th string"
+    ],
+    "theory": [
+      {
+        "heading": "The musical alphabet and the two missing sharps",
+        "body": [
+          "Music uses only seven letter names: A B C D E F G, then back to A. Between most neighbouring letters there is a note in the gap, called a sharp (#, one fret up) or a flat (b, one fret down) — so the note between F and G is F#, which is also Gb. Two pairs have **no** note between them: B–C and E–F. Those are one fret apart; every other pair is two frets apart.",
+          "That gives 12 different notes in total. On a guitar each fret is one of those steps, so after 12 frets everything repeats: the 12th fret is the same note as the open string, one octave higher. That is why the 12th fret usually has a double dot — it is the \"reset\" point of the neck."
+        ],
+        "list": [
+          "A — A#/Bb — B — C — C#/Db — D — D#/Eb — E — F — F#/Gb — G — G#/Ab — A",
+          "One fret = a half step. Two frets = a whole step."
+        ]
+      },
+      {
+        "heading": "Learn two strings first: the 6th and 5th",
+        "body": [
+          "You do not need the whole neck at once. Almost every chord shape you play — power chords, and the barre chords coming next — is named by its root on the 6th or 5th string. Learn those two strings cold and the rest follows.",
+          "On the 6th string (E): F at fret 1, G at 3, A at 5, B at 7, C at 8, D at 10, E at 12. On the 5th string (A): B at 2, C at 3, D at 5, E at 7, F at 8, G at 10, A at 12. Use the fret markers as anchors: on the 6th string the 3rd, 5th and 7th fret dots are G, A and B; on the 5th string the same dots are C, D and E. Sharps and flats are then just one fret either side of a natural note."
+        ],
+        "diagrams": [
+          {
+            "type": "fretboard",
+            "title": "Natural notes on the 6th and 5th strings",
+            "startFret": 0,
+            "fretCount": 12,
+            "notes": [
+              {
+                "s": 6,
+                "f": 0,
+                "l": "E"
+              },
+              {
+                "s": 6,
+                "f": 1,
+                "l": "F"
+              },
+              {
+                "s": 6,
+                "f": 3,
+                "l": "G"
+              },
+              {
+                "s": 6,
+                "f": 5,
+                "l": "A"
+              },
+              {
+                "s": 6,
+                "f": 7,
+                "l": "B"
+              },
+              {
+                "s": 6,
+                "f": 8,
+                "l": "C"
+              },
+              {
+                "s": 6,
+                "f": 10,
+                "l": "D"
+              },
+              {
+                "s": 6,
+                "f": 12,
+                "l": "E"
+              },
+              {
+                "s": 5,
+                "f": 0,
+                "l": "A"
+              },
+              {
+                "s": 5,
+                "f": 2,
+                "l": "B"
+              },
+              {
+                "s": 5,
+                "f": 3,
+                "l": "C"
+              },
+              {
+                "s": 5,
+                "f": 5,
+                "l": "D"
+              },
+              {
+                "s": 5,
+                "f": 7,
+                "l": "E"
+              },
+              {
+                "s": 5,
+                "f": 8,
+                "l": "F"
+              },
+              {
+                "s": 5,
+                "f": 10,
+                "l": "G"
+              },
+              {
+                "s": 5,
+                "f": 12,
+                "l": "A"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Octave shapes: one note, everywhere",
+        "body": [
+          "Once you know a note on the 6th or 5th string, octave shapes carry it across the neck. From the 6th string, go two strings over and two frets up: G at 6th string fret 3 is also G at 4th string fret 5. The same \"two over, two up\" works from the 5th string to the 3rd string.",
+          "The B string is tuned a little differently from the others (a major third above the G string instead of a fourth), so any shape that crosses from the 3rd string to the 2nd shifts up by one extra fret. From the 4th string to the 2nd string, and from the 3rd to the 1st, the octave is two strings over and **three** frets up: G at 4th string fret 5 is G again at 2nd string fret 8. And the 1st string has the same notes as the 6th — two octaves higher."
+        ],
+        "diagrams": [
+          {
+            "type": "fretboard",
+            "title": "Every G from the 1st to the 12th fret",
+            "startFret": 1,
+            "fretCount": 12,
+            "notes": [
+              {
+                "s": 6,
+                "f": 3,
+                "l": "G",
+                "root": true
+              },
+              {
+                "s": 4,
+                "f": 5,
+                "l": "G",
+                "root": true
+              },
+              {
+                "s": 2,
+                "f": 8,
+                "l": "G",
+                "root": true
+              },
+              {
+                "s": 1,
+                "f": 3,
+                "l": "G",
+                "root": true
+              },
+              {
+                "s": 5,
+                "f": 10,
+                "l": "G",
+                "root": true
+              },
+              {
+                "s": 3,
+                "f": 12,
+                "l": "G",
+                "root": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "Name-and-play, 6th and 5th strings",
+        "description": "Metronome at 40 BPM. On each click, say a natural note name out loud and play it on the 6th string, walking E–F–G–A–B–C–D–E up to the 12th fret and back; then repeat on the 5th string. Done: both strings up and down at 60 BPM with no hesitation and no wrong notes.",
+        "startBpm": 40,
+        "targetBpm": 60,
+        "minutes": 4
+      },
+      {
+        "title": "One note, six strings",
+        "description": "Pick a note (start with C). Find it on every string between the open position and the 12th fret, low to high, using the 6th/5th string notes and octave shapes. Done: all six strings in under one minute for C, G, D and F.",
+        "minutes": 4
+      },
+      {
+        "title": "Power chord call-out",
+        "description": "Write ten power chord names on a card (e.g. B5, F#5, D5, C5, Ab5). Play each one twice, choosing root-6 or root-5 — whichever keeps you closest to the previous chord. Done: all ten in under 40 seconds.",
+        "minutes": 3
+      }
+    ],
+    "routine": [
+      {
+        "label": "Warm-up",
+        "minutes": 2,
+        "task": "Recite the musical alphabet with sharps up and flats down, pointing out B–C and E–F."
+      },
+      {
+        "label": "Fretboard",
+        "minutes": 6,
+        "task": "Name-and-play on the 6th and 5th strings, then \"one note, six strings\" for today's note."
+      },
+      {
+        "label": "Application",
+        "minutes": 4,
+        "task": "Power chord call-out, then play the song's riff chords by finding each root."
+      },
+      {
+        "label": "Review",
+        "minutes": 3,
+        "task": "From Stage 13: palm-muted E5–G5–A5 chug at 90 BPM, saying each chord name as you land on it."
+      }
+    ],
+    "song": {
+      "title": "Iron Man",
+      "artist": "Black Sabbath",
+      "why": "The main riff is a slow, heavy line of root-6 power chords (B5, D5, E5, G5, F#5) moving up and down the 6th string — you can only play it fluently if you know where those roots are.",
+      "chords": [
+        "E5",
+        "G5",
+        "D5"
+      ],
+      "tip": "Before playing, say the root sequence and point to each fret on the 6th string. Every chord in the riff is the same two-finger shape."
+    },
+    "mistakes": [
+      {
+        "mistake": "Counting up from the open string every time.",
+        "fix": "Memorise the anchors (G, A, B at the 3rd, 5th, 7th dots on the 6th string; C, D, E on the 5th) and count one or two frets from the nearest anchor instead."
+      },
+      {
+        "mistake": "Putting a sharp between B and C or E and F.",
+        "fix": "Remember B to C and E to F are one fret apart — there is no note in between. Check against the 6th string: E open, F at fret 1."
+      },
+      {
+        "mistake": "Using the \"two over, two up\" octave shape across the B string.",
+        "fix": "Any octave that lands on the 2nd or 1st string from two strings below needs three frets up, not two."
+      },
+      {
+        "mistake": "Studying in silence without playing.",
+        "fix": "Always say the note out loud and play it. Connecting the name, the location and the sound is what makes it stick."
+      }
+    ],
+    "review": "Name the notes at the 3rd, 5th, 7th, 8th and 10th frets of the 5th string, then play a power chord on each.",
+    "quiz": [
+      {
+        "question": "Which pairs of natural notes are only one fret apart?",
+        "options": [
+          "A–B and D–E",
+          "B–C and E–F",
+          "C–D and G–A"
+        ],
+        "answer": 1,
+        "explain": "B–C and E–F are natural half steps; every other pair of letters has a sharp/flat between them."
+      },
+      {
+        "question": "What note is at the 8th fret of the 6th string?",
+        "options": [
+          "B",
+          "D",
+          "C",
+          "A"
+        ],
+        "answer": 2,
+        "explain": "E open, F 1, G 3, A 5, B 7, C 8."
+      },
+      {
+        "question": "You play D at the 5th fret of the 5th string. Where is the same D an octave higher using the octave shape?",
+        "options": [
+          "3rd string, 7th fret",
+          "4th string, 7th fret",
+          "3rd string, 8th fret"
+        ],
+        "answer": 0,
+        "explain": "From the 5th string, the octave is two strings over (3rd string) and two frets up (fret 7)."
+      },
+      {
+        "question": "Why does the octave shape from the 4th string to the 2nd string need three frets instead of two?",
+        "options": [
+          "Because the 2nd string is thinner",
+          "Because the B string is tuned a major third above G, one fret less than the other string pairs",
+          "Because octaves get bigger higher up the neck"
+        ],
+        "answer": 1,
+        "explain": "Every other adjacent pair is a fourth apart; G to B is a major third. Any shape crossing that pair shifts up one fret."
+      }
+    ]
+  },
+  {
+    "stage": 15,
+    "slug": "barre-chords-e-shape",
+    "title": "Barre Chords I: The E Shape",
+    "focus": "Chords",
+    "tagline": "Turn your open E and Em into every major and minor chord on the neck.",
+    "estimatedTime": "2–3 weeks",
+    "dailyMinutes": 25,
+    "goals": [
+      "Play an E-shape major barre chord at the 5th fret with all six strings ringing",
+      "Play E-shape minor and dominant-7 barre chords and name them from the 6th-string root",
+      "Play the full F barre chord at the 1st fret with at least five clean strings",
+      "Make 20 clean changes between C and F (barre) in one minute",
+      "Play a song containing an F barre chord at tempo"
+    ],
+    "theory": [
+      {
+        "heading": "The idea: your 1st finger becomes the nut",
+        "body": [
+          "An open E major chord uses fingers 1, 2 and 3 and lets three strings ring open. If you refinger it with fingers 2, 3 and 4, your 1st finger is free. Slide the shape up one fret and lay that 1st finger flat across all six strings: it now does the job the nut was doing, and E major has become F major.",
+          "Because the root is on the 6th string — under your 1st finger — the chord takes the name of whatever note that is. Thanks to Stage 14, you know them: 3rd fret is G, 5th is A, 7th is B, 8th is C, 10th is D. One shape, twelve chords."
+        ],
+        "diagrams": [
+          {
+            "type": "chord",
+            "chord": "F"
+          },
+          {
+            "type": "chord",
+            "chord": "Gbarre"
+          },
+          {
+            "type": "chord",
+            "name": "A (E-shape barre)",
+            "frets": [
+              5,
+              7,
+              7,
+              6,
+              5,
+              5
+            ],
+            "fingers": [
+              1,
+              3,
+              4,
+              2,
+              1,
+              1
+            ],
+            "barre": {
+              "fret": 5,
+              "from": 6,
+              "to": 1
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Making the barre ring: technique, not strength",
+        "body": [
+          "Most failing barres are a positioning problem. Put the 1st finger just behind the fret, and roll it slightly onto its bony, thumb-facing edge — the soft underside has creases that leave gaps. Your thumb sits behind the neck roughly opposite your 1st or 2nd finger, low enough that your hand is not clamping like a vice.",
+          "The pressure should come mostly from the weight of your arm pulling back gently toward your body, not from squeezing between thumb and finger. Only three strings actually need the barre in the major shape (6, 2 and 1) — the other fingers cover the rest. Learn it at the 5th fret first, where the string tension is lower, and then work down to F at the 1st fret, the hardest spot on the neck."
+        ],
+        "list": [
+          "Index flat and just behind the fret, rolled slightly onto its edge",
+          "Thumb behind the neck, not wrapped over the top",
+          "Elbow relaxed and slightly in; pull with the arm, don't squeeze",
+          "Check each string one at a time and adjust only the dead one"
+        ]
+      },
+      {
+        "heading": "Minor and seventh versions",
+        "body": [
+          "Every open E-family chord has a barre version. Lift the 2nd finger off the 3rd string in the major shape and you have the minor shape (from Em): the barre now covers the 3rd string too. At the 2nd fret that is F#m, at the 5th Am, at the 3rd Gm.",
+          "Lift the 4th finger off the 4th string and you get the dominant seventh shape (from E7), with the barre sounding the b7 on the 4th string. G7 at the 3rd fret is a standard blues and rock sound. These three shapes — major, minor, 7 — give you a usable version of almost any chord you will meet in a song."
+        ],
+        "diagrams": [
+          {
+            "type": "chord",
+            "chord": "F#m"
+          },
+          {
+            "type": "chord",
+            "chord": "Ambarre"
+          },
+          {
+            "type": "chord",
+            "chord": "G7barre"
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "String-by-string check",
+        "description": "Form the A major barre at the 5th fret. Pick each string from 6 to 1, listening for buzz or thuds; adjust only the finger causing the problem, then strum. Repeat at the 3rd fret (G) and 1st fret (F). Done: all six strings clear at the 5th and 3rd frets, and at least five at the 1st.",
+        "minutes": 6,
+        "diagram": {
+          "type": "chord",
+          "name": "A (E-shape barre)",
+          "frets": [
+            5,
+            7,
+            7,
+            6,
+            5,
+            5
+          ],
+          "fingers": [
+            1,
+            3,
+            4,
+            2,
+            1,
+            1
+          ],
+          "barre": {
+            "fret": 5,
+            "from": 6,
+            "to": 1
+          }
+        }
+      },
+      {
+        "title": "Major–minor flip",
+        "description": "At the 5th fret, strum A major four times, lift your 2nd finger and strum A minor four times, and repeat. Then do it at the 3rd fret (G/Gm). Done: one minute at 70 BPM without the barre dying when the 2nd finger lifts.",
+        "startBpm": 50,
+        "targetBpm": 70,
+        "minutes": 4
+      },
+      {
+        "title": "C to F one-minute changes",
+        "description": "Alternate between open C and F barre, one strum each, for one minute; count clean changes. Use the 3rd finger as your anchor — it sits on the 5th string, 3rd fret in both chords, so leave it there and build the rest of the shape around it. Done: 20 changes in one minute.",
+        "minutes": 5,
+        "diagram": {
+          "type": "chord",
+          "chord": "F"
+        }
+      }
+    ],
+    "routine": [
+      {
+        "label": "Warm-up",
+        "minutes": 3,
+        "task": "Hold the barre at the 5th fret for 10 seconds, release, shake out the hand. Five times."
+      },
+      {
+        "label": "Technique",
+        "minutes": 10,
+        "task": "String-by-string check at frets 5, 3 and 1, then the major–minor flip."
+      },
+      {
+        "label": "Changes",
+        "minutes": 4,
+        "task": "One-minute C–F changes; write down your count."
+      },
+      {
+        "label": "Song",
+        "minutes": 5,
+        "task": "Play through the song's progression slowly, giving each chord two bars."
+      },
+      {
+        "label": "Review",
+        "minutes": 3,
+        "task": "From Stage 12: strum Cmaj7–Fmaj7 and Am7–Dm7 with an eighth-note pattern, noticing how Fmaj7 compares with the full F."
+      }
+    ],
+    "song": {
+      "title": "The House of the Rising Sun",
+      "artist": "The Animals",
+      "why": "A slow 6/8 progression of open chords with a single F barre chord that comes round every few bars — perfect for building the F into real music without a fast change.",
+      "chords": [
+        "Am",
+        "C",
+        "D",
+        "F",
+        "E"
+      ],
+      "tip": "Start forming the F during the last beat of the D chord. If the 1st fret is still too hard, use Fmaj7 for a week and swap the full barre in as it improves."
+    },
+    "mistakes": [
+      {
+        "mistake": "Squeezing so hard the hand cramps within a minute.",
+        "fix": "Practise with the thumb off the neck for a few strums: if the chord still rings using arm weight alone, you know you were over-squeezing."
+      },
+      {
+        "mistake": "The 2nd or 3rd string muted under the 1st finger's crease.",
+        "fix": "Slide the barre finger slightly up or down so the crease falls between strings, and roll it toward its edge."
+      },
+      {
+        "mistake": "Barre too far from the fret wire.",
+        "fix": "Keep it right behind the fret, like any single note. The farther back, the more pressure you need."
+      },
+      {
+        "mistake": "Starting at the 1st fret and getting discouraged.",
+        "fix": "Build the shape at the 5th or 7th fret where tension is low, then move down one fret per day."
+      }
+    ],
+    "review": "Play F, Gm and G7 as E-shape barre chords with every string ringing, then name and play the major barre chords at the 8th and 10th frets.",
+    "quiz": [
+      {
+        "question": "An E-shape major barre chord with the barre at the 7th fret is…",
+        "options": [
+          "A major",
+          "C major",
+          "B major",
+          "D major"
+        ],
+        "answer": 2,
+        "explain": "The root is on the 6th string at the 7th fret, which is B."
+      },
+      {
+        "question": "What turns the E-shape major barre into a minor chord?",
+        "options": [
+          "Lifting the 2nd finger off the 3rd string",
+          "Lifting the 4th finger off the 4th string",
+          "Moving the barre up one fret"
+        ],
+        "answer": 0,
+        "explain": "The 2nd finger frets the major third on the 3rd string. Lift it and the barre plays the minor third instead."
+      },
+      {
+        "question": "Your barre rings at the 5th fret but buzzes on the 2nd string at the 1st fret. What is the best first fix?",
+        "options": [
+          "Squeeze harder with the thumb",
+          "Roll the index slightly and shift it so a crease isn't on the 2nd string",
+          "Switch to a heavier pick"
+        ],
+        "answer": 1,
+        "explain": "Buzzes on single strings under the barre are almost always a crease or placement issue, not a strength issue."
+      },
+      {
+        "question": "Where should most of the pressure for a barre chord come from?",
+        "options": [
+          "Pinching between thumb and index",
+          "Pressing the guitar body into your chest",
+          "The weight of the arm pulling gently back"
+        ],
+        "answer": 2,
+        "explain": "Arm weight spreads the load and lets you hold barres for whole songs without fatigue."
+      }
+    ]
+  },
+  {
+    "stage": 16,
+    "slug": "barre-chords-a-shape",
+    "title": "Barre Chords II: The A Shape",
+    "focus": "Chords",
+    "tagline": "Add the 5th-string root and play whole songs without ever leaving one area of the neck.",
+    "estimatedTime": "2–3 weeks",
+    "dailyMinutes": 25,
+    "goals": [
+      "Play A-shape major, minor and minor-7 barre chords with clean strings",
+      "Name an A-shape chord from its root on the 5th string",
+      "Play I–IV–V in G (G, C, D) using one E-shape and two A-shape barre chords",
+      "Make 25 clean changes between Bm and G in one minute",
+      "Play a full song mixing E-shape and A-shape barres"
+    ],
+    "theory": [
+      {
+        "heading": "The A shape and its 5th-string root",
+        "body": [
+          "This shape comes from the open A family. Barre your 1st finger across strings 5 to 1, and the root is under that finger on the 5th string — the 6th string is not played, so let the tip of the 1st finger touch and mute it. At the 1st fret the chord is Bb, at the 2nd B, at the 3rd C, at the 5th D.",
+          "For the major shape, strings 4, 3 and 2 are fretted two frets above the barre. Many players flatten the 3rd finger across all three (and let it lightly mute the 1st string); others use fingers 2, 3 and 4. Either is correct — the ring-finger barre is faster, the three-finger version lets the 1st string ring."
+        ],
+        "diagrams": [
+          {
+            "type": "chord",
+            "chord": "Bb"
+          },
+          {
+            "type": "chord",
+            "chord": "B"
+          },
+          {
+            "type": "chord",
+            "name": "C (A-shape barre)",
+            "frets": [
+              -1,
+              3,
+              5,
+              5,
+              5,
+              3
+            ],
+            "fingers": [
+              0,
+              1,
+              3,
+              3,
+              3,
+              1
+            ],
+            "barre": {
+              "fret": 3,
+              "from": 5,
+              "to": 1
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Minor and minor 7 shapes",
+        "body": [
+          "The minor shape is the open Am moved up with a barre: fingers 3 and 4 on the 4th and 3rd strings two frets above the barre, 2nd finger on the 2nd string one fret above. Bm at the 2nd fret is the most famous of all — you'll find it in countless songs in D and G.",
+          "Lift your 4th finger off the 3rd string and the barre sounds the b7 there: that is the minor 7 shape (Bm7, Cm7). It is easier to hold and has a softer, more open colour — a great substitute when a minor chord feels heavy."
+        ],
+        "diagrams": [
+          {
+            "type": "chord",
+            "chord": "Bm"
+          },
+          {
+            "type": "chord",
+            "chord": "Cm"
+          },
+          {
+            "type": "chord",
+            "chord": "Bm7"
+          }
+        ]
+      },
+      {
+        "heading": "Two shapes, one position",
+        "body": [
+          "The real power arrives when you combine both shapes. Put an E-shape barre at the 3rd fret: G. Without moving your hand, the A-shape at the same 3rd fret is C — four notes up from G. The A-shape two frets higher, at the 5th, is D. That is I–IV–V in G, the backbone of thousands of songs, played within three frets.",
+          "This works anywhere: E-shape at fret n gives you the I chord, A-shape at the same fret the IV, A-shape at n+2 the V. Move the whole pattern to the 5th fret and you are in A (A, D, E). You will learn why this is so in the keys stage later; for now, use it — every three-chord song is now transposable in seconds."
+        ],
+        "diagrams": [
+          {
+            "type": "chord",
+            "chord": "Gbarre"
+          },
+          {
+            "type": "chord",
+            "name": "C (A-shape barre)",
+            "frets": [
+              -1,
+              3,
+              5,
+              5,
+              5,
+              3
+            ],
+            "fingers": [
+              0,
+              1,
+              3,
+              3,
+              3,
+              1
+            ],
+            "barre": {
+              "fret": 3,
+              "from": 5,
+              "to": 1
+            }
+          },
+          {
+            "type": "chord",
+            "name": "D (A-shape barre)",
+            "frets": [
+              -1,
+              5,
+              7,
+              7,
+              7,
+              5
+            ],
+            "fingers": [
+              0,
+              1,
+              3,
+              3,
+              3,
+              1
+            ],
+            "barre": {
+              "fret": 5,
+              "from": 5,
+              "to": 1
+            }
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "A-shape check at the 5th fret",
+        "description": "Build D major (A-shape, 5th fret) and D minor at the same fret. Pick strings 5 to 1 individually, then strum and confirm the 6th string is silent. Move to Cm and Bm. Done: all five strings clean on D, Dm, Cm and Bm.",
+        "minutes": 5,
+        "diagram": {
+          "type": "chord",
+          "name": "Dm (A-shape barre)",
+          "frets": [
+            -1,
+            5,
+            7,
+            7,
+            6,
+            5
+          ],
+          "fingers": [
+            0,
+            1,
+            3,
+            4,
+            2,
+            1
+          ],
+          "barre": {
+            "fret": 5,
+            "from": 5,
+            "to": 1
+          }
+        }
+      },
+      {
+        "title": "I–IV–V in one position",
+        "description": "G (E-shape, 3rd fret) – C (A-shape, 3rd fret) – D (A-shape, 5th fret) – C, four downstrums each, then eighth-note strumming. Done: the loop at 80 BPM with no gaps, then the same loop at the 5th fret (A–D–E).",
+        "startBpm": 60,
+        "targetBpm": 80,
+        "minutes": 6
+      },
+      {
+        "title": "Bm one-minute changes",
+        "description": "Alternate open G and Bm (2nd fret) for one minute, one strum each. Then D–Bm. Done: 25 clean changes in one minute for each pair.",
+        "minutes": 4,
+        "diagram": {
+          "type": "chord",
+          "chord": "Bm"
+        }
+      }
+    ],
+    "routine": [
+      {
+        "label": "Warm-up",
+        "minutes": 3,
+        "task": "A-shape major at the 5th fret, pick each string; then minor and minor 7 at the same fret."
+      },
+      {
+        "label": "Technique",
+        "minutes": 8,
+        "task": "I–IV–V in one position in G and in A with the metronome."
+      },
+      {
+        "label": "Changes",
+        "minutes": 4,
+        "task": "One-minute changes G–Bm and D–Bm; log your counts."
+      },
+      {
+        "label": "Song",
+        "minutes": 6,
+        "task": "Play the song's four-chord loop at a slow tempo, eight downstrums each, then with its strumming pattern."
+      },
+      {
+        "label": "Review",
+        "minutes": 4,
+        "task": "From Stage 15: C–F one-minute changes, aiming to beat last week's count."
+      }
+    ],
+    "song": {
+      "title": "Creep",
+      "artist": "Radiohead",
+      "why": "The four-chord loop G–B–C–Cm moves between an E-shape barre (G at the 3rd fret) and A-shape barres (B at the 2nd, C and Cm at the 3rd) — the exact combination from this stage, and the C to Cm change is a major-to-minor flip.",
+      "chords": [
+        "Gbarre",
+        "B",
+        "C",
+        "Cm"
+      ],
+      "tip": "Play C as an A-shape barre at the 3rd fret (x35553); then reaching Cm (x35543) is just a one-finger change on the 2nd string."
+    },
+    "mistakes": [
+      {
+        "mistake": "The 6th string ringing under A-shape chords.",
+        "fix": "Let the tip of the barre finger poke past the 5th string just enough to touch the 6th and mute it — or rest your thumb over the top if your hand allows."
+      },
+      {
+        "mistake": "Ring-finger mini-barre collapsing the 2nd string.",
+        "fix": "Arch the 3rd finger's middle joint backward slightly so the pad presses strings 4–2 evenly; let it mute the 1st string rather than fighting it."
+      },
+      {
+        "mistake": "Lifting the whole hand off the neck between E- and A-shape chords at the same fret.",
+        "fix": "Keep the barre finger in contact and just move the other fingers across. Practise the G-to-C change silently first."
+      },
+      {
+        "mistake": "Avoiding Bm by always replacing it with a simplified shape.",
+        "fix": "Use Bm7 as a stepping stone, but do one-minute changes with the full Bm every day — two weeks is usually enough."
+      }
+    ],
+    "review": "Play I–IV–V with barre chords in G (3rd fret) and in A (5th fret), naming each chord as you play it.",
+    "quiz": [
+      {
+        "question": "An A-shape major barre chord with the barre at the 5th fret is…",
+        "options": [
+          "A",
+          "E",
+          "D",
+          "G"
+        ],
+        "answer": 2,
+        "explain": "The root is on the 5th string at the 5th fret, which is D."
+      },
+      {
+        "question": "You play G as an E-shape barre at the 3rd fret. Which chord is the A-shape barre at the same fret?",
+        "options": [
+          "C",
+          "D",
+          "B",
+          "F"
+        ],
+        "answer": 0,
+        "explain": "The 5th string at the 3rd fret is C, the IV chord in G."
+      },
+      {
+        "question": "How do you turn A-shape minor into A-shape minor 7?",
+        "options": [
+          "Lift the 2nd finger off the 2nd string",
+          "Lift the 4th finger off the 3rd string so the barre sounds there",
+          "Add the 6th string"
+        ],
+        "answer": 1,
+        "explain": "The barre at the 3rd string sounds the b7 of the chord once the 4th finger is lifted."
+      },
+      {
+        "question": "Which string should be silent in every A-shape barre chord?",
+        "options": [
+          "The 1st string",
+          "The 4th string",
+          "The 6th string"
+        ],
+        "answer": 2,
+        "explain": "The root is on the 5th string; the 6th string would put a non-root note in the bass, so it is muted."
+      }
+    ]
+  },
+  {
+    "stage": 17,
+    "slug": "fingerpicking-foundations",
+    "title": "Fingerpicking Foundations",
+    "focus": "Technique",
+    "tagline": "Put the pick down: thumb and three fingers turn simple chords into flowing accompaniment.",
+    "estimatedTime": "2 weeks",
+    "dailyMinutes": 20,
+    "goals": [
+      "Assign p-i-m-a correctly: thumb on strings 6–4, fingers on strings 3, 2 and 1",
+      "Play a p-i-m-a-m-i arpeggio through C–Am–G–Em evenly at 70 BPM (eighth notes)",
+      "Play a thumb-and-ring pinch cleanly on every beat 1",
+      "Change chords while fingerpicking without breaking the pattern",
+      "Play a full song with a fingerpicked arpeggio accompaniment"
+    ],
+    "theory": [
+      {
+        "heading": "Who plays what: p, i, m, a",
+        "body": [
+          "Fingerstyle uses letters from Spanish: **p** (pulgar) is the thumb, **i** (índice) the index, **m** (medio) the middle and **a** (anular) the ring finger. The little finger usually rests or stays out of the way.",
+          "Start with a fixed \"home\" assignment: the thumb plays the bass — whichever of strings 6, 5 or 4 holds the chord's root — while i, m and a sit on strings 3, 2 and 1. Fixing the fingers to strings means your picking hand barely moves, and you can put all your attention on the chords. Later you will break this rule freely, but it is the right foundation."
+        ],
+        "list": [
+          "Thumb: root of the chord (C = 5th string fret 3, G = 6th string fret 3, Am = open 5th, Em = open 6th)",
+          "i = 3rd string, m = 2nd string, a = 1st string"
+        ]
+      },
+      {
+        "heading": "Tone and motion",
+        "body": [
+          "The thumb pushes down and slightly forward through the string, moving from its base joint; it should stay a little ahead (toward the neck) of the fingers so they don't collide. The fingers pluck by flexing toward the palm, moving from the big knuckle, not by pulling the string outward — a string snapped away from the guitar slaps against the frets.",
+          "Rest your forearm on the guitar's upper edge so the hand hangs naturally over the strings near the soundhole. Keep the wrist slightly arched and still. Whether you use nails or flesh is personal; flesh gives a warm sound, short nails a brighter, louder one. What matters is that each finger plays at the same volume."
+        ]
+      },
+      {
+        "heading": "Patterns are just strumming spread out",
+        "body": [
+          "An arpeggio plays the notes of a chord one at a time. The pattern p-i-m-a-m-i gives six even notes — perfect for songs in 6/8 or 12/8 — and repeating p-i-m-a twice gives eight eighth notes for a bar of 4/4. A **pinch** plays the thumb and a finger together (usually p with a) on the downbeat, adding a melody-like top note to the bass.",
+          "Just as with strumming, the hand keeps going while the chords change. Your fretting hand should move on the last one or two notes of the bar, which are usually higher open-ish strings, so the next bass note lands on time."
+        ],
+        "diagrams": [
+          {
+            "type": "tab",
+            "title": "p-i-m-a-m-i over C, Am, G and Em",
+            "lines": [
+              "e|-------0-----|-------0-----|-------3-----|-------0-----|",
+              "B|-----1---1---|-----1---1---|-----0---0---|-----0---0---|",
+              "G|---0-------0-|---2-------2-|---0-------0-|---0-------0-|",
+              "D|-------------|-------------|-------------|-------------|",
+              "A|-3-----------|-0-----------|-------------|-------------|",
+              "E|-------------|-------------|-3-----------|-0-----------|"
+            ]
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "Open-string p-i-m-a",
+        "description": "No chords: thumb on the open 5th string, then i, m, a on the open 3rd, 2nd and 1st, as eighth notes. Then p-i-m-a-m-i. Done: one minute at 80 BPM where every note is the same volume and the thumb never brushes a neighbouring string.",
+        "startBpm": 60,
+        "targetBpm": 80,
+        "minutes": 4
+      },
+      {
+        "title": "Arpeggio through four chords",
+        "description": "Play the p-i-m-a-m-i pattern from the theory section over C, Am, G and Em, one bar each. Change chords during the last two notes. Done: the loop four times at 70 BPM without a gap between bars.",
+        "startBpm": 50,
+        "targetBpm": 70,
+        "minutes": 6
+      },
+      {
+        "title": "Pinch pattern",
+        "description": "Beat 1 is a pinch (thumb + ring finger), followed by i, m, i. Count \"1 & 2 &\". Done: three loops at 70 BPM with the pinched notes perfectly together.",
+        "startBpm": 50,
+        "targetBpm": 70,
+        "minutes": 4,
+        "diagram": {
+          "type": "tab",
+          "title": "Pinch on 1: p+a, then i m i",
+          "lines": [
+            "e|-0-------0-------|-0-------0-------|",
+            "B|-----1-------1---|-----1-------1---|",
+            "G|---0---0---0---0-|---2---2---2---2-|",
+            "D|-----------------|-----------------|",
+            "A|-3-------3-------|-0-------0-------|",
+            "E|-----------------|-----------------|"
+          ]
+        }
+      }
+    ],
+    "routine": [
+      {
+        "label": "Warm-up",
+        "minutes": 3,
+        "task": "Open-string p-i-m-a and p-i-m-a-m-i, checking finger-to-string assignment."
+      },
+      {
+        "label": "Technique",
+        "minutes": 7,
+        "task": "Arpeggio through C–Am–G–Em, then the pinch pattern, with the metronome."
+      },
+      {
+        "label": "Song",
+        "minutes": 6,
+        "task": "Fingerpick the song's verse progression with p-i-m-a-m-i, one pattern per chord."
+      },
+      {
+        "label": "Review",
+        "minutes": 4,
+        "task": "From Stage 16: G–Bm one-minute changes, then fingerpick the Bm with the thumb on the 5th string."
+      }
+    ],
+    "song": {
+      "title": "Hallelujah",
+      "artist": "Leonard Cohen (popularised by Jeff Buckley)",
+      "why": "It moves in a slow, swaying 12/8 feel that fits the six-note p-i-m-a-m-i arpeggio perfectly, and its chords (C, Am, F, G, E7) let you practise changes and an F barre under a fingerpicked pattern.",
+      "chords": [
+        "C",
+        "Am",
+        "F",
+        "G",
+        "E7"
+      ],
+      "tip": "Play one p-i-m-a-m-i per beat group; if the F barre breaks the flow, use Fmaj7 with the thumb on the 4th string until the barre is reliable."
+    },
+    "mistakes": [
+      {
+        "mistake": "The thumb and index colliding.",
+        "fix": "Keep the thumb pointed toward the neck, ahead of the fingers, so it moves in its own lane."
+      },
+      {
+        "mistake": "Plucking upward and outward so strings snap against the frets.",
+        "fix": "Flex the fingers into the palm from the big knuckle; the follow-through should end near the palm, not in the air."
+      },
+      {
+        "mistake": "Whole hand bouncing to play each note.",
+        "fix": "Anchor the forearm on the body edge and let only the fingers and thumb move. Watch the back of your hand — it should be nearly still."
+      },
+      {
+        "mistake": "Wrong bass note for the chord.",
+        "fix": "Before each chord, say where its root is: C and Am on the 5th string, G and Em on the 6th, D and Dm on the 4th."
+      }
+    ],
+    "review": "Fingerpick C–Am–F–G with p-i-m-a-m-i at 70 BPM, landing the correct bass note for every chord.",
+    "quiz": [
+      {
+        "question": "In standard fingerpicking notation, what does \"m\" stand for?",
+        "options": [
+          "The thumb",
+          "The middle finger",
+          "The little finger"
+        ],
+        "answer": 1,
+        "explain": "p = thumb, i = index, m = middle, a = ring."
+      },
+      {
+        "question": "In the basic home position, which fingers play strings 3, 2 and 1?",
+        "options": [
+          "i, m, a",
+          "p, i, m",
+          "a, m, i"
+        ],
+        "answer": 0,
+        "explain": "Index on 3, middle on 2, ring on 1; the thumb handles the bass strings."
+      },
+      {
+        "question": "Which string should the thumb play first when fingerpicking a C chord?",
+        "options": [
+          "6th string",
+          "4th string",
+          "5th string"
+        ],
+        "answer": 2,
+        "explain": "The root of C is on the 5th string at the 3rd fret."
+      },
+      {
+        "question": "Why is p-i-m-a-m-i a good fit for songs in 6/8 or 12/8?",
+        "options": [
+          "It uses six notes, matching a group of six eighth notes",
+          "It is the fastest pattern",
+          "It avoids the bass strings"
+        ],
+        "answer": 0,
+        "explain": "Six even notes fill one group of 6/8 exactly."
+      }
+    ]
+  },
+  {
+    "stage": 18,
+    "slug": "travis-picking",
+    "title": "Travis Picking & Fingerstyle Songs",
+    "focus": "Technique",
+    "tagline": "An independent, steady thumb under moving fingers — the sound of folk, country and fingerstyle pop.",
+    "estimatedTime": "2–3 weeks",
+    "dailyMinutes": 25,
+    "goals": [
+      "Keep an alternating thumb bass steady on every beat for one minute at 80 BPM",
+      "Play the basic Travis pattern on C, G and Am without the fingers disturbing the thumb",
+      "Use an alternate bass note (6th string fret 3 on C) to vary the pattern",
+      "Play a complete fingerstyle song with a Travis-style accompaniment"
+    ],
+    "theory": [
+      {
+        "heading": "The thumb is the drummer",
+        "body": [
+          "Travis picking — named after country guitarist Merle Travis — is built on a thumb that alternates between two bass strings on every beat: 1, 2, 3, 4. Usually it plays the chord's root on beats 1 and 3 and a different string (often the 4th) on beats 2 and 4. That steady \"boom-chick\" is the rhythm section; the fingers add notes between and on top of it.",
+          "The thumb must become automatic. Practise it on its own until you can talk, look away, or tap your foot without it wavering. Only then add the fingers, one at a time. If the thumb stops or stumbles when a finger joins, slow down — this independence is the whole skill."
+        ],
+        "diagrams": [
+          {
+            "type": "tab",
+            "title": "Thumb alone: alternating bass on C, G and Am (quarter notes)",
+            "lines": [
+              "e|-----------------|-----------------|-----------------|",
+              "B|-----------------|-----------------|-----------------|",
+              "G|-----------------|-----------------|-----------------|",
+              "D|-----2-------2---|-----0-------0---|-----2-------2---|",
+              "A|-3-------3-------|-----------------|-0-------0-------|",
+              "E|-----------------|-3-------3-------|-----------------|"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The basic pattern",
+        "body": [
+          "Over the thumb, the fingers play on the \"&\"s: middle on the 2nd string, index on the 3rd. In the most common version, beat 1 is a pinch (thumb plus middle finger together), and the fingers then alternate i, m, i, m on the off-beats. Count it: \"1 & 2 & 3 & 4 &\" — thumb on every number, a finger on every \"&\".",
+          "For extra movement, move the thumb on beat 3 to an alternate bass note: on C, shift your 3rd finger from the 5th string to the 6th string, 3rd fret (a G). This \"walking\" between root and fifth is what makes the bass line sound like a second instrument."
+        ],
+        "diagrams": [
+          {
+            "type": "tab",
+            "title": "Travis pattern: pinch on 1, thumb on every beat",
+            "lines": [
+              "e|-----------------|-----------------|-----------------|",
+              "B|-1-----1-------1-|-0-----0-------0-|-1-----1-------1-|",
+              "G|---0-------0-----|---0-------0-----|---2-------2-----|",
+              "D|-----2-------2---|-----0-------0---|-----2-------2---|",
+              "A|-3-------3-------|-----------------|-0-------0-------|",
+              "E|-----------------|-3-------3-------|-----------------|"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "From pattern to song",
+        "body": [
+          "A song is the pattern repeated, adapted to each chord's bass strings: root on beats 1 and 3, a neighbouring bass string on 2 and 4. When a chord lasts half a bar, play half the pattern. Learn the chord changes first, strummed, so your fretting hand knows the road.",
+          "Small fretting-hand moves — adding or lifting a finger, like C to Cmaj7 to Cadd9, or Am to Asus2 to Asus4 — sound like a melody when played over a steady Travis pattern. That is the secret behind many famous fingerstyle intros: one hand keeps the groove, the other makes tiny changes."
+        ],
+        "diagrams": [
+          {
+            "type": "chord",
+            "chord": "Cmaj7"
+          },
+          {
+            "type": "chord",
+            "chord": "Cadd9"
+          },
+          {
+            "type": "chord",
+            "chord": "Asus2"
+          },
+          {
+            "type": "chord",
+            "chord": "Asus4"
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "Thumb independence",
+        "description": "Thumb alone in quarter notes on C, G and Am (see the first tab). Then keep the thumb going while you say the alphabet out loud. Done: one minute at 80 BPM with no hesitation in the bass.",
+        "startBpm": 60,
+        "targetBpm": 80,
+        "minutes": 5
+      },
+      {
+        "title": "Add the fingers",
+        "description": "Play the basic pattern on C until it is even, then G, then Am. Set the metronome so each click is a thumb note. Done: each chord for one minute at 70 BPM, then the C–G–Am–C loop without stopping.",
+        "startBpm": 50,
+        "targetBpm": 70,
+        "minutes": 7
+      },
+      {
+        "title": "Alternate bass and chord colours",
+        "description": "On C, move the thumb's beat-3 note to the 6th string, 3rd fret. Then hold the pattern while changing C – Cmaj7 – Cadd9 – C, one bar each. Done: four clean loops at 70 BPM.",
+        "startBpm": 50,
+        "targetBpm": 70,
+        "minutes": 5,
+        "diagram": {
+          "type": "tab",
+          "title": "C with alternate bass on beat 3",
+          "lines": [
+            "e|-----------------|",
+            "B|-1-----1-------1-|",
+            "G|---0-------0-----|",
+            "D|-----2-------2---|",
+            "A|-3---------------|",
+            "E|---------3-------|"
+          ]
+        }
+      }
+    ],
+    "routine": [
+      {
+        "label": "Warm-up",
+        "minutes": 3,
+        "task": "Thumb-only alternating bass on C, G and Am at 70 BPM."
+      },
+      {
+        "label": "Technique",
+        "minutes": 9,
+        "task": "Basic Travis pattern on each chord, then the alternate bass and chord-colour exercise."
+      },
+      {
+        "label": "Song",
+        "minutes": 9,
+        "task": "Work through the song's intro progression slowly, one chord change at a time, keeping the thumb going."
+      },
+      {
+        "label": "Review",
+        "minutes": 4,
+        "task": "From Stage 14: name and play every natural note on the 6th and 5th strings with the metronome at 60 BPM."
+      }
+    ],
+    "song": {
+      "title": "Dust in the Wind",
+      "artist": "Kansas",
+      "why": "Its intro and verses ride on a Travis-style pattern with a constant alternating thumb under the fingers, and the \"melody\" comes from adding and lifting single fingers on C and Am shapes — exactly the colour changes from this stage.",
+      "chords": [
+        "C",
+        "Cmaj7",
+        "Cadd9",
+        "Asus2",
+        "Asus4",
+        "Am",
+        "G",
+        "Dm"
+      ],
+      "tip": "Get the thumb steady on C and Am first; the finger additions (Cmaj7, Cadd9, Asus2, Asus4) go on top one bar at a time."
+    },
+    "mistakes": [
+      {
+        "mistake": "The thumb follows the fingers' rhythm and stops being steady.",
+        "fix": "Go back to thumb-alone for a minute, then add just one finger note per bar until the thumb no longer reacts."
+      },
+      {
+        "mistake": "Accenting the fingers so the bass disappears.",
+        "fix": "The thumb should be slightly louder than the fingers. Palm-mute the bass lightly with the heel of the hand if it rings into mush — that also gives the classic Travis thump."
+      },
+      {
+        "mistake": "Thumb playing the wrong string after a chord change.",
+        "fix": "Learn each chord's two bass strings by name before playing (C: 5 and 4; G: 6 and 4; Am: 5 and 4; D: 4 and 3)."
+      },
+      {
+        "mistake": "Trying the whole song at full speed.",
+        "fix": "Loop two bars at a time at 60 BPM. Speed comes only after the thumb is automatic."
+      }
+    ],
+    "review": "Play the Travis pattern on C–G–Am–C for one minute at 70 BPM with the thumb on every beat.",
+    "quiz": [
+      {
+        "question": "In Travis picking, what does the thumb do?",
+        "options": [
+          "Plays only on beat 1",
+          "Alternates between two bass strings on every beat",
+          "Plays the melody on the 1st string"
+        ],
+        "answer": 1,
+        "explain": "The steady, alternating thumb on every beat is the defining feature."
+      },
+      {
+        "question": "On a C chord, which two strings does the thumb normally alternate between?",
+        "options": [
+          "6th and 5th",
+          "4th and 3rd",
+          "5th and 4th"
+        ],
+        "answer": 2,
+        "explain": "Root on the 5th string (fret 3), then the 4th string (fret 2, an E)."
+      },
+      {
+        "question": "If the thumb loses its rhythm when the fingers come in, what should you do?",
+        "options": [
+          "Play faster so it feels smoother",
+          "Practise the thumb alone, then add one finger note at a time slowly",
+          "Switch to strumming"
+        ],
+        "answer": 1,
+        "explain": "Independence is built by layering one element at a time on a solid thumb."
+      },
+      {
+        "question": "Moving the thumb to the 6th string, 3rd fret on beat 3 of a C chord plays which note?",
+        "options": [
+          "G, the fifth of C",
+          "A, the sixth of C",
+          "F, the fourth of C"
+        ],
+        "answer": 0,
+        "explain": "The 6th string at the 3rd fret is G, the fifth of the C chord — a classic alternate bass note."
+      }
+    ]
+  },
+  {
+    "stage": 19,
+    "slug": "minor-pentatonic",
+    "title": "Minor Pentatonic: Shape 1",
+    "focus": "Lead",
+    "tagline": "The five-note scale behind rock, blues and pop solos — and the picking to play it cleanly.",
+    "estimatedTime": "2–3 weeks",
+    "dailyMinutes": 20,
+    "goals": [
+      "Play A minor pentatonic shape 1 at the 5th fret ascending and descending from memory",
+      "Use strict alternate picking (down-up) through the shape at 90 BPM in eighth notes",
+      "Name the root notes in the shape and the interval of every note",
+      "Move shape 1 to another key (E minor at the 12th fret, G minor at the 3rd) by finding the root",
+      "Improvise a 30-second solo over an Am backing track using only shape 1"
+    ],
+    "theory": [
+      {
+        "heading": "Five notes that always sound good",
+        "body": [
+          "A pentatonic scale has five notes. A minor pentatonic is A, C, D, E and G. Measured from the root (A), those are the **root**, **b3** (minor third), **4**, **5** and **b7**. Because it leaves out the two notes that most easily clash with chords, it sounds \"right\" over almost anything in A minor — and over many blues and rock songs in A, even major-sounding ones.",
+          "Shape 1 is the box at the 5th fret, two notes per string. Your 1st finger covers fret 5 on every string; your 3rd finger plays fret 7; your 4th (or 3rd, if you prefer) plays fret 8. The roots — the notes the scale \"resolves\" to — are on the 6th string fret 5, the 4th string fret 7 and the 1st string fret 5. Always know where those three As are; they are your safe landing spots."
+        ],
+        "diagrams": [
+          {
+            "type": "fretboard",
+            "title": "A minor pentatonic, shape 1 (intervals)",
+            "startFret": 5,
+            "fretCount": 4,
+            "notes": [
+              {
+                "s": 6,
+                "f": 5,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 6,
+                "f": 8,
+                "l": "b3"
+              },
+              {
+                "s": 5,
+                "f": 5,
+                "l": "4"
+              },
+              {
+                "s": 5,
+                "f": 7,
+                "l": "5"
+              },
+              {
+                "s": 4,
+                "f": 5,
+                "l": "b7"
+              },
+              {
+                "s": 4,
+                "f": 7,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 3,
+                "f": 5,
+                "l": "b3"
+              },
+              {
+                "s": 3,
+                "f": 7,
+                "l": "4"
+              },
+              {
+                "s": 2,
+                "f": 5,
+                "l": "5"
+              },
+              {
+                "s": 2,
+                "f": 8,
+                "l": "b7"
+              },
+              {
+                "s": 1,
+                "f": 5,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 1,
+                "f": 8,
+                "l": "b3"
+              }
+            ]
+          },
+          {
+            "type": "fretboard",
+            "title": "Same shape, note names",
+            "startFret": 5,
+            "fretCount": 4,
+            "notes": [
+              {
+                "s": 6,
+                "f": 5,
+                "l": "A",
+                "root": true
+              },
+              {
+                "s": 6,
+                "f": 8,
+                "l": "C"
+              },
+              {
+                "s": 5,
+                "f": 5,
+                "l": "D"
+              },
+              {
+                "s": 5,
+                "f": 7,
+                "l": "E"
+              },
+              {
+                "s": 4,
+                "f": 5,
+                "l": "G"
+              },
+              {
+                "s": 4,
+                "f": 7,
+                "l": "A",
+                "root": true
+              },
+              {
+                "s": 3,
+                "f": 5,
+                "l": "C"
+              },
+              {
+                "s": 3,
+                "f": 7,
+                "l": "D"
+              },
+              {
+                "s": 2,
+                "f": 5,
+                "l": "E"
+              },
+              {
+                "s": 2,
+                "f": 8,
+                "l": "G"
+              },
+              {
+                "s": 1,
+                "f": 5,
+                "l": "A",
+                "root": true
+              },
+              {
+                "s": 1,
+                "f": 8,
+                "l": "C"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Alternate picking: down, up, down, up",
+        "body": [
+          "Alternate picking means strictly alternating downstrokes and upstrokes, regardless of string changes. Down on the beat, up on the \"&\". It halves the work for each motion and keeps the hand in time like a strumming hand that never stops.",
+          "Keep the motion small — the pick should travel just past the string. Hold the pick with only a few millimetres of tip showing, and move mostly from the wrist, not the elbow. When you cross strings, the pattern still continues: on this shape the two notes per string mean every string starts with a downstroke, which makes shape 1 the ideal place to learn it."
+        ],
+        "diagrams": [
+          {
+            "type": "tab",
+            "title": "Shape 1 up and down: alternate picking, eighth notes (D U D U…)",
+            "lines": [
+              "e|---------------------5-8-|-8-5---------------------|",
+              "B|-----------------5-8-----|-----8-5-----------------|",
+              "G|-------------5-7---------|---------7-5-------------|",
+              "D|---------5-7-------------|-------------7-5---------|",
+              "A|-----5-7-----------------|-----------------7-5-----|",
+              "E|-5-8---------------------|---------------------8-5-|"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "One shape, every minor key",
+        "body": [
+          "Like a barre chord, the shape is movable. Its name comes from the root under your 1st finger on the 6th string. Put that finger at the 3rd fret and you have G minor pentatonic; at the 12th fret (or with open strings at fret 0) E minor pentatonic; at the 10th fret D minor pentatonic. Your Stage 14 work on the 6th string pays off directly here.",
+          "When soloing, think of the roots as home. Phrases that end on a root sound finished; phrases that end on the b3 or b7 sound like they are asking a question. Start every improvisation by making up short phrases that land on one of the three roots."
+        ],
+        "diagrams": [
+          {
+            "type": "tab",
+            "title": "Original lick: descending and landing on the root",
+            "lines": [
+              "e|-8-5---------------------|",
+              "B|-----8-5-----------------|",
+              "G|---------7---5-----------|",
+              "D|-----------------7-------|",
+              "A|-------------------------|",
+              "E|-------------------------|"
+            ]
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "Shape 1 with alternate picking",
+        "description": "Ascend and descend the shape in eighth notes, strictly down-up. Say the interval of each note silently. Done: four clean, even passes at 90 BPM with no stray string noise.",
+        "startBpm": 60,
+        "targetBpm": 90,
+        "minutes": 6
+      },
+      {
+        "title": "Groups of three",
+        "description": "Sequence the scale: notes 1-2-3, 2-3-4, 3-4-5 and so on up the shape, alternate picked. This forces the picking to start with an upstroke on some strings. Done: up and down the shape at 80 BPM.",
+        "startBpm": 50,
+        "targetBpm": 80,
+        "minutes": 5,
+        "diagram": {
+          "type": "tab",
+          "title": "Sequence in threes (first eight groups)",
+          "lines": [
+            "e|-------------------------|-------------------------|",
+            "B|-------------------------|-----------------5---5-8-|",
+            "G|-------------------------|-----5---5-7-5-7---7-----|",
+            "D|-----------------5---5-7-|-5-7---7-----------------|",
+            "A|-----5---5-7-5-7---7-----|-------------------------|",
+            "E|-5-8---8-----------------|-------------------------|"
+          ]
+        }
+      },
+      {
+        "title": "Transpose and improvise",
+        "description": "Play the shape at the 3rd fret (G minor) and 12th fret (E minor), naming the root first. Then improvise over an A minor backing track at the 5th fret, ending every phrase on a root. Done: a 30-second improvisation where every phrase ends on an A.",
+        "minutes": 5
+      }
+    ],
+    "routine": [
+      {
+        "label": "Warm-up",
+        "minutes": 3,
+        "task": "Alternate-pick each open string four times (D U D U) at 80 BPM, keeping the motion small."
+      },
+      {
+        "label": "Technique",
+        "minutes": 8,
+        "task": "Shape 1 up and down, then the groups-of-three sequence, with the metronome."
+      },
+      {
+        "label": "Improvise",
+        "minutes": 5,
+        "task": "Improvise over an Am (or Am–G–F) backing track, landing phrases on the three roots."
+      },
+      {
+        "label": "Review",
+        "minutes": 4,
+        "task": "From Stage 18: Travis pattern on C–G–Am–C at 70 BPM, two loops."
+      }
+    ],
+    "song": {
+      "title": "Stairway to Heaven (guitar solo)",
+      "artist": "Led Zeppelin",
+      "why": "The famous solo is built almost entirely on A minor pentatonic shape 1 at the 5th fret over an Am–G–F progression — the clearest demonstration of how much music this one box holds.",
+      "chords": [
+        "Am",
+        "G",
+        "F"
+      ],
+      "tip": "Don't try to learn the solo note for note yet. Loop Am–G–F and improvise in shape 1, ending phrases on the 5th-fret A to capture its feel."
+    },
+    "mistakes": [
+      {
+        "mistake": "Playing the shape in the wrong position (e.g. starting on fret 7).",
+        "fix": "Find the root on the 6th string first, put your 1st finger there, and build the whole box from that fret."
+      },
+      {
+        "mistake": "Using all downstrokes or random picking.",
+        "fix": "Slow the metronome to 60 BPM and say \"down-up\" out loud. Consistency beats speed."
+      },
+      {
+        "mistake": "Big, flailing pick motion.",
+        "fix": "Pick close to the strings and anchor lightly with the side of the palm or a finger on the body. The pick should barely clear each string."
+      },
+      {
+        "mistake": "Only running the scale up and down.",
+        "fix": "Spend at least a third of practice making up short phrases. Scales are vocabulary, not music."
+      }
+    ],
+    "review": "Play A minor pentatonic shape 1 up and down with alternate picking at 90 BPM, then repeat it at the 3rd fret as G minor.",
+    "quiz": [
+      {
+        "question": "Which notes make up A minor pentatonic?",
+        "options": [
+          "A B C D E",
+          "A C D E G",
+          "A C# E F# G",
+          "A C D# E G"
+        ],
+        "answer": 1,
+        "explain": "Root A, b3 C, 4 D, 5 E, b7 G."
+      },
+      {
+        "question": "In shape 1 at the 5th fret, where are the roots?",
+        "options": [
+          "6th string fret 5, 4th string fret 7, 1st string fret 5",
+          "5th string fret 5, 3rd string fret 7, 1st string fret 8",
+          "6th string fret 8, 3rd string fret 5, 2nd string fret 5"
+        ],
+        "answer": 0,
+        "explain": "All three are A: 6th/5, 4th/7, 1st/5."
+      },
+      {
+        "question": "You put shape 1 with your 1st finger on the 6th string, 3rd fret. Which key are you in?",
+        "options": [
+          "A minor",
+          "F minor",
+          "G minor"
+        ],
+        "answer": 2,
+        "explain": "The root under the 1st finger on the 6th string names the scale: fret 3 is G."
+      },
+      {
+        "question": "What is strict alternate picking?",
+        "options": [
+          "Down on every note",
+          "Alternating down and up continuously, even across strings",
+          "Down when moving to a lower string, up when moving higher"
+        ],
+        "answer": 1,
+        "explain": "The pick keeps alternating regardless of string changes, like a strumming hand that never stops."
+      }
+    ]
+  },
+  {
+    "stage": 20,
+    "slug": "hammer-ons-pull-offs",
+    "title": "Hammer-Ons & Pull-Offs",
+    "focus": "Technique",
+    "tagline": "Play notes with your fretting hand alone for smooth, singing, fast-sounding lines.",
+    "estimatedTime": "2 weeks",
+    "dailyMinutes": 20,
+    "goals": [
+      "Play hammer-ons in pentatonic shape 1 where the hammered note is as loud as the picked one",
+      "Play pull-offs that sound the lower note clearly without pulling the string out of tune",
+      "Sustain a 5h7p5 trill on the 3rd string evenly for 15 seconds",
+      "Add hammer-on embellishments to open chords (Dsus2 to D, open-string to C)",
+      "Play a legato pentatonic lick in time at 80 BPM"
+    ],
+    "theory": [
+      {
+        "heading": "What \"legato\" means on guitar",
+        "body": [
+          "Legato means smooth and connected. On guitar it describes notes played by the fretting hand without a new pick stroke. A **hammer-on** (written h in tab: 5h7) picks the first note, then brings another finger down hard onto a higher fret so the string keeps sounding at the new pitch. A **pull-off** (written p: 7p5) picks the higher note, then removes that finger with a sideways flick so the lower, already-fretted note sounds.",
+          "Fewer pick strokes means a softer attack and a flowing, vocal sound — and less work for the picking hand at speed. Most great pentatonic phrases mix picked notes with legato ones."
+        ]
+      },
+      {
+        "heading": "Doing it so it is actually audible",
+        "body": [
+          "For a hammer-on, think of a small hammer: the finger comes down from a short height, fast, on its fingertip, right behind the fret. It is speed, not force, that makes the note speak. Keep the first finger planted on its note the whole time.",
+          "For a pull-off, the lower note must already be fretted before you start. The upper finger then pulls slightly toward the floor (for thinner strings) and off the string, effectively plucking it. Don't lift straight up — that just stops the note. Don't pull too far either, or the string bends sharp and other strings start ringing; the 1st finger and the side of the picking hand keep the neighbours quiet."
+        ],
+        "diagrams": [
+          {
+            "type": "tab",
+            "title": "Hammer-ons up shape 1, pull-offs back down",
+            "lines": [
+              "e|---------------------5h8-|-8p5---------------------|",
+              "B|-----------------5h8-----|-----8p5-----------------|",
+              "G|-------------5h7---------|---------7p5-------------|",
+              "D|---------5h7-------------|-------------7p5---------|",
+              "A|-----5h7-----------------|-----------------7p5-----|",
+              "E|-5h8---------------------|---------------------8p5-|"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Legato inside chords",
+        "body": [
+          "Hammer-ons and pull-offs are not only for solos. Hammering a finger onto a chord turns a strum into a riff: strum a Dsus2 (1st string open) and hammer the 2nd finger onto the 1st string, 2nd fret to make it a D. Or pick the open 5th string and hammer onto the 3rd fret just as you play a C chord. Singer-songwriters use these tiny moves constantly to make simple chords come alive.",
+          "Because a hammer-on adds a note without the pick, it lets the strumming hand keep its pattern while the chord changes colour underneath."
+        ],
+        "diagrams": [
+          {
+            "type": "chord",
+            "chord": "Dsus2"
+          },
+          {
+            "type": "chord",
+            "chord": "D"
+          },
+          {
+            "type": "tab",
+            "title": "Chord embellishments with hammer-ons",
+            "lines": [
+              "e|-0-0h2---2-|-------------0-|",
+              "B|-3-------3-|-----------1---|",
+              "G|-2-------2-|---------0-----|",
+              "D|-0-------0-|-----0h2-------|",
+              "A|-----------|-0h3-----------|",
+              "E|-----------|---------------|"
+            ]
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "Even volume hammer-ons and pull-offs",
+        "description": "Play the shape-1 legato tab: one pick stroke per string, two notes each. Record yourself or listen closely: the second note should match the first in volume. Done: up and down at 80 BPM (eighth notes) with every legato note clearly audible.",
+        "startBpm": 50,
+        "targetBpm": 80,
+        "minutes": 6
+      },
+      {
+        "title": "Trill stamina",
+        "description": "Fret 3rd string fret 5 with your 1st finger, pick once, then hammer and pull continuously with the 3rd finger: 5h7p5h7… Done: 15 seconds of even sixteenth notes at 70 BPM on one pick stroke, then repeat with the 4th finger (5h8p5) on the 2nd string.",
+        "startBpm": 50,
+        "targetBpm": 70,
+        "minutes": 4,
+        "diagram": {
+          "type": "tab",
+          "title": "Trill on the 3rd string",
+          "lines": [
+            "e|-------------------|",
+            "B|-------------------|",
+            "G|-5h7p5h7p5h7p5h7p5-|",
+            "D|-------------------|",
+            "A|-------------------|",
+            "E|-------------------|"
+          ]
+        }
+      },
+      {
+        "title": "Legato lick",
+        "description": "Learn this original pentatonic lick, which mixes picked notes with hammer-ons and pull-offs and resolves to the root on the 4th string. Done: four clean repetitions at 80 BPM.",
+        "startBpm": 50,
+        "targetBpm": 80,
+        "minutes": 5,
+        "diagram": {
+          "type": "tab",
+          "title": "Pentatonic legato lick in A minor",
+          "lines": [
+            "e|-5-8p5-----------------|---------------------|",
+            "B|-------8p5-------------|---------------------|",
+            "G|-------------5h7-5-----|---------------------|",
+            "D|-------------------7---|-5h7-----------------|",
+            "A|-----------------------|-----5h7-5-----------|",
+            "E|-----------------------|-----------8-5-------|"
+          ]
+        }
+      }
+    ],
+    "routine": [
+      {
+        "label": "Warm-up",
+        "minutes": 3,
+        "task": "Hammer-ons only on each string at fret 5–7, 1st finger anchored, slow."
+      },
+      {
+        "label": "Technique",
+        "minutes": 8,
+        "task": "Shape-1 legato exercise and the trill, with the metronome."
+      },
+      {
+        "label": "Song",
+        "minutes": 5,
+        "task": "Play the song's chord progression, adding the hammer-on embellishments where they fit."
+      },
+      {
+        "label": "Review",
+        "minutes": 4,
+        "task": "From Stage 19: A minor pentatonic shape 1 with strict alternate picking at 90 BPM."
+      }
+    ],
+    "song": {
+      "title": "Wish You Were Here",
+      "artist": "Pink Floyd",
+      "why": "The intro lead line and the strummed verse are full of open-position hammer-ons and pull-offs over chords like Em7, G and C — legato used as melody and as chord decoration.",
+      "chords": [
+        "Em7",
+        "G",
+        "C",
+        "D",
+        "Am"
+      ],
+      "tip": "Practise the chord changes with a hammer-on on each new chord first; once that is automatic, the intro line will feel familiar."
+    },
+    "mistakes": [
+      {
+        "mistake": "Hammered notes much quieter than picked ones.",
+        "fix": "Hammer from closer to the fret and faster, on the very tip of the finger. Height matters less than speed."
+      },
+      {
+        "mistake": "Pulling straight up so the lower note never sounds.",
+        "fix": "Flick the finger slightly toward the floor as it leaves — you are plucking with the fretting hand."
+      },
+      {
+        "mistake": "Forgetting to fret the lower note before a pull-off.",
+        "fix": "Place both fingers first, then pick and pull. Check it in slow motion."
+      },
+      {
+        "mistake": "Neighbouring strings ringing during legato.",
+        "fix": "Let the 1st finger's underside rest across the thinner strings and the picking-hand palm rest on the thicker strings."
+      }
+    ],
+    "review": "Play the 5h7p5 trill on the 3rd string for 15 seconds, then hammer-on up shape 1 at 80 BPM.",
+    "quiz": [
+      {
+        "question": "What does \"7p5\" mean in tab?",
+        "options": [
+          "Pick fret 7, then pull off to fret 5",
+          "Pick fret 5, then hammer to fret 7",
+          "Play frets 7 and 5 together"
+        ],
+        "answer": 0,
+        "explain": "p is a pull-off: from the 7th fret down to the already-fretted 5th."
+      },
+      {
+        "question": "What makes a hammer-on loud enough?",
+        "options": [
+          "Pressing very hard",
+          "A fast, precise strike on the fingertip just behind the fret",
+          "Picking harder on the first note only"
+        ],
+        "answer": 1,
+        "explain": "Speed and accuracy, not force, make the hammered note speak."
+      },
+      {
+        "question": "Why does a pull-off need a slight sideways motion?",
+        "options": [
+          "To bend the note in tune",
+          "To pluck the string so the lower note sounds",
+          "To mute the other strings"
+        ],
+        "answer": 1,
+        "explain": "Lifting straight up just silences the string; the sideways flick sets it vibrating."
+      },
+      {
+        "question": "How do you embellish a D chord using a hammer-on?",
+        "options": [
+          "Play Dsus2 and hammer the 1st string from open to fret 2",
+          "Hammer the 6th string open to fret 3",
+          "Pull off the 4th string"
+        ],
+        "answer": 0,
+        "explain": "Dsus2 has the open 1st string; hammering to fret 2 adds the F# that makes it D major."
+      },
+      {
+        "question": "In a legato phrase, which hand creates most of the notes?",
+        "options": [
+          "The picking hand",
+          "The fretting hand",
+          "Both equally"
+        ],
+        "answer": 1,
+        "explain": "Legato means the fretting hand sounds notes without new pick strokes."
+      }
+    ]
+  },
+  {
+    "stage": 21,
+    "slug": "slides-bends",
+    "title": "Slides & Bends",
+    "focus": "Technique",
+    "tagline": "Make the guitar sing: glide between notes and bend them to pitch like a voice.",
+    "estimatedTime": "2–3 weeks",
+    "dailyMinutes": 25,
+    "goals": [
+      "Play legato and shift slides that land precisely on the target fret",
+      "Bend the 3rd string, 7th fret up a whole step to match the pitch of the 9th fret",
+      "Bend half steps and whole steps in tune on the 2nd and 3rd strings",
+      "Release a bend smoothly back to the starting pitch",
+      "Play a pentatonic lick combining slides and bends in time"
+    ],
+    "theory": [
+      {
+        "heading": "Slides",
+        "body": [
+          "A slide moves from one fret to another while keeping pressure on the string, so the note glides. In tab, 5/7 is a slide up from 5 to 7 and 7\\5 a slide down. In a **legato slide** you pick only the first note; in a **shift slide** you pick both. A slide with no starting number (/7) means slide in from a few frets below, a quick, vocal \"scoop\".",
+          "Keep the same finger pressure throughout — ease off and the note dies, push too hard and it drags. Look at the target fret, not your finger; the eyes guide the hand. Slides are also how you move between positions on the neck, which you will rely on when connecting pentatonic shapes in two stages' time."
+        ],
+        "diagrams": [
+          {
+            "type": "tab",
+            "title": "Slides in A minor pentatonic",
+            "lines": [
+              "e|-------------------------|-/5-8----------------|",
+              "B|-------------------5/8---|------8\\5------------|",
+              "G|-5/7---7\\5---------------|------------/7-------|",
+              "D|-------------5/7---------|---------------------|",
+              "A|-------------------------|---------------------|",
+              "E|-------------------------|---------------------|"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Bends: technique",
+        "body": [
+          "A bend pushes the string across the fretboard, raising its pitch. Use your 3rd finger, supported by the 1st and 2nd fingers on the same string behind it — three fingers push together. The power comes from rotating the wrist (like turning a door handle), not from the finger muscles. Let the base of the 1st finger touch the underside of the neck as a pivot.",
+          "On the 1st, 2nd and 3rd strings, push toward the ceiling. On the 4th, 5th and 6th strings, usually pull toward the floor so the string does not slide off the neck. While you bend, the trailing fingers and the picking hand mute any strings that start to ring."
+        ]
+      },
+      {
+        "heading": "Bending in tune",
+        "body": [
+          "An out-of-tune bend is worse than no bend. Always know your target: a **whole-step** bend raises the note by two frets, a **half-step** bend by one. Before bending, play the target fret as a reference — 3rd string fret 9 — and then bend from fret 7 until it matches exactly. In tab, 7b9 means \"bend from 7 up to the pitch of 9\"; 7b9r7 means bend, then release back down.",
+          "In shape 1, the most useful bends are: 3rd string fret 7 (D) up to E, the 5th of A; 2nd string fret 8 (G) up to A, the root; and 1st string fret 8 (C) up to D. Bending into chord tones and roots is what makes pentatonic solos sound deliberate."
+        ],
+        "diagrams": [
+          {
+            "type": "tab",
+            "title": "Pitch check: reference note, then bend to match",
+            "lines": [
+              "e|-----------------------|-10---8b10-------------|",
+              "B|-----------10---8b10---|-----------------------|",
+              "G|-9---7b9---------------|-------------8---7b8---|",
+              "D|-----------------------|-----------------------|",
+              "A|-----------------------|-----------------------|",
+              "E|-----------------------|-----------------------|"
+            ]
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "Slide accuracy",
+        "description": "Play the slide tab, picking only the first note of each slide. Done: every slide lands exactly on the target fret with no audible overshoot, four times through at 70 BPM.",
+        "startBpm": 50,
+        "targetBpm": 70,
+        "minutes": 5
+      },
+      {
+        "title": "Reference-and-bend",
+        "description": "Play the pitch-check tab: reference note, then bend to match. Use a tuner on the bent note if you are unsure. Done: ten consecutive whole-step bends on the 3rd and 2nd strings that a tuner reads within a few cents of target.",
+        "minutes": 7
+      },
+      {
+        "title": "Bend-and-release lick",
+        "description": "Learn this original lick, which bends to the root, releases, and finishes with a slide into the 4th-string root. Done: four clean repetitions at 70 BPM with all bends in tune.",
+        "startBpm": 50,
+        "targetBpm": 70,
+        "minutes": 6,
+        "diagram": {
+          "type": "tab",
+          "title": "Bends, release and slide in A minor",
+          "lines": [
+            "e|--------5---------------|-------------------|",
+            "B|-8b10-------8-5---------|-------------------|",
+            "G|----------------7b9r7-5-|-------------------|",
+            "D|------------------------|-5/7---------------|",
+            "A|------------------------|-------------------|",
+            "E|------------------------|-------------------|"
+          ]
+        }
+      }
+    ],
+    "routine": [
+      {
+        "label": "Warm-up",
+        "minutes": 3,
+        "task": "Slides up and down the 3rd string between frets 5 and 7 with one finger, then with each finger."
+      },
+      {
+        "label": "Technique",
+        "minutes": 10,
+        "task": "Slide accuracy, then reference-and-bend with a tuner."
+      },
+      {
+        "label": "Lick & song",
+        "minutes": 7,
+        "task": "Bend-and-release lick, then the song's intro progression with your own bends over it."
+      },
+      {
+        "label": "Review",
+        "minutes": 5,
+        "task": "From Stage 20: hammer-ons up shape 1 and pull-offs back down at 80 BPM, then the legato lick."
+      }
+    ],
+    "song": {
+      "title": "Wonderful Tonight",
+      "artist": "Eric Clapton",
+      "why": "Its signature intro melody is built from slow, carefully pitched bends and releases over a simple G–D–C–D progression — a masterclass in bending in tune.",
+      "chords": [
+        "G",
+        "D",
+        "C",
+        "Em"
+      ],
+      "tip": "Strum the progression into a looper or recording, then practise bending into the chord tones: listen hard for the moment the bent note settles exactly on pitch."
+    },
+    "mistakes": [
+      {
+        "mistake": "Bending flat (not far enough).",
+        "fix": "Always play the target fret first, then bend to match. Use a tuner until your ear can tell."
+      },
+      {
+        "mistake": "Bending with one finger only.",
+        "fix": "Line up the 1st and 2nd fingers behind the 3rd on the same string; all three push together."
+      },
+      {
+        "mistake": "Pushing with the fingers instead of the wrist.",
+        "fix": "Pivot on the base of the 1st finger against the neck and rotate the wrist. The fingers just hold their shape."
+      },
+      {
+        "mistake": "Other strings ringing or the bent string catching neighbours.",
+        "fix": "Let the bending fingers push the higher strings along with them silently, and rest the picking-hand palm on the bass strings."
+      }
+    ],
+    "review": "Play the 3rd string at fret 9, then bend fret 7 to match it — five in-tune bends in a row.",
+    "quiz": [
+      {
+        "question": "In tab, what does 7b9 mean?",
+        "options": [
+          "Play fret 7, then fret 9",
+          "Bend fret 7 up until it sounds like fret 9",
+          "Slide from 7 to 9"
+        ],
+        "answer": 1,
+        "explain": "b means bend; the second number is the target pitch."
+      },
+      {
+        "question": "How far is a whole-step bend?",
+        "options": [
+          "The pitch of one fret higher",
+          "The pitch of two frets higher",
+          "The pitch of three frets higher"
+        ],
+        "answer": 1,
+        "explain": "A whole step equals two frets; a half step one fret."
+      },
+      {
+        "question": "Where should most of the bending motion come from?",
+        "options": [
+          "Rotating the wrist with three fingers on the string",
+          "Pressing the single bending finger harder",
+          "Moving the elbow up and down"
+        ],
+        "answer": 0,
+        "explain": "Wrist rotation with fingers supported is stronger and more controllable."
+      },
+      {
+        "question": "In A minor pentatonic shape 1, bending the 2nd string, 8th fret a whole step reaches which note?",
+        "options": [
+          "G",
+          "B",
+          "A"
+        ],
+        "answer": 2,
+        "explain": "Fret 8 on the B string is G; a whole step up is A, the root."
+      },
+      {
+        "question": "What is the difference between a legato slide and a shift slide?",
+        "options": [
+          "A legato slide picks only the first note; a shift slide picks both",
+          "A shift slide is always downward",
+          "There is no difference"
+        ],
+        "answer": 0,
+        "explain": "Shift slides re-pick the target note; legato slides let the first pick carry over."
+      }
+    ]
+  },
+  {
+    "stage": 22,
+    "slug": "vibrato",
+    "title": "Vibrato",
+    "focus": "Technique",
+    "tagline": "The most personal sound in guitar playing: make sustained notes breathe.",
+    "estimatedTime": "2–3 weeks",
+    "dailyMinutes": 20,
+    "goals": [
+      "Play an even wrist vibrato on the 3rd string, 7th fret with the 3rd finger, in time with eighth notes at 60 BPM",
+      "Control vibrato width (narrow vs wide) and speed on purpose",
+      "Add vibrato to a held whole-step bend without the pitch dropping below target",
+      "End every phrase in a lick with a deliberate vibrato"
+    ],
+    "theory": [
+      {
+        "heading": "What vibrato is",
+        "body": [
+          "Vibrato is a regular, repeated wobble in pitch on a sustained note. On guitar, it is usually a series of tiny bends and releases: the note goes slightly up and comes back, over and over. Singers and violinists do the same thing; it makes a note sound alive and lets it sustain with intention.",
+          "Two things define a vibrato: **width** (how far the pitch moves — from barely a quarter-step to a full whole step) and **speed** (how many cycles per second). Players are recognised by their vibrato within a single note — a fast, narrow shimmer sounds very different from a slow, wide \"cry\". Neither is right; uncontrolled is what sounds wrong."
+        ]
+      },
+      {
+        "heading": "Wrist vibrato",
+        "body": [
+          "Rock and blues vibrato uses the same motion as bending: rotate the wrist, with the base of the 1st finger touching the neck as a pivot. Fret 3rd string fret 7 with the 3rd finger, supported by the 1st and 2nd behind it, and push the string up a little, then let it return to pitch. Repeat. The note should always come back to the fretted pitch — vibrato goes above the note, not around it.",
+          "B.B. King's famous \"butterfly\" vibrato uses only the 1st finger, with the thumb off the neck and the hand shaking from the wrist. Classical players use an \"axial\" vibrato, rocking the finger along the string toward the nut and bridge — subtle and better suited to nylon strings. Learn the wrist version first; it is the one used in almost every electric guitar solo."
+        ],
+        "diagrams": [
+          {
+            "type": "tab",
+            "title": "Vibrato on held notes (~ = vibrato)",
+            "lines": [
+              "e|-----------------5~~~~---|-----------------8~~~~---|",
+              "B|---------8~~~~-----------|---------5~~~~-----------|",
+              "G|-7~~~~-------------------|-------------------------|",
+              "D|-------------------------|-7~~~~-------------------|",
+              "A|-------------------------|-------------------------|",
+              "E|-------------------------|-------------------------|"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Vibrato in time, and on bends",
+        "body": [
+          "Practise vibrato in rhythm. Set a metronome to 60 BPM and make each upward push land on an eighth note (two per click), then on triplets, then sixteenth notes. Once it is controlled at fixed rates, you can let it become free and expressive — but the control comes first.",
+          "Vibrato on a bend is harder: bend up to the target (say 2nd string fret 8 up to the pitch of fret 10), then release slightly and push back to the target, repeatedly. The peaks must hit the target pitch; if the vibrato dips below and comes back, the note sounds flat. Use small motions — the string is already under tension."
+        ],
+        "diagrams": [
+          {
+            "type": "tab",
+            "title": "Bend, then vibrato at the top",
+            "lines": [
+              "e|-----------5-------------------|",
+              "B|-8b10~~~-----------------------|",
+              "G|---------------7b9~~~----------|",
+              "D|------------------------7~~~---|",
+              "A|-------------------------------|",
+              "E|-------------------------------|"
+            ]
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "Metered vibrato",
+        "description": "On the 3rd string, 7th fret (3rd finger), do one vibrato cycle per eighth note at 60 BPM for 8 beats, then triplets, then sixteenths. Repeat on the 2nd string, 8th fret with the 4th finger supported. Done: all three rates even and in time, with the pitch returning to the fretted note every cycle.",
+        "startBpm": 50,
+        "targetBpm": 60,
+        "minutes": 6
+      },
+      {
+        "title": "Width control",
+        "description": "Hold the same note and alternate four beats of narrow vibrato (a quarter-step) with four beats of wide vibrato (about a half step — check by playing the 8th fret for reference). Done: a listener can clearly hear the switch every four beats.",
+        "minutes": 4
+      },
+      {
+        "title": "Vibrato on bends",
+        "description": "Play the bend-then-vibrato tab. Check the target pitch first. Done: five in a row where the vibrato peaks stay on pitch at the top of the bend.",
+        "minutes": 5
+      }
+    ],
+    "routine": [
+      {
+        "label": "Warm-up",
+        "minutes": 3,
+        "task": "Slow, wide wrist vibrato on the 3rd string, 7th fret, focusing on the pivot at the base of the 1st finger."
+      },
+      {
+        "label": "Technique",
+        "minutes": 7,
+        "task": "Metered vibrato at three rates, then width control."
+      },
+      {
+        "label": "Musical",
+        "minutes": 6,
+        "task": "Improvise over a slow minor blues in B or A minor; end every phrase with a long note and a deliberate vibrato."
+      },
+      {
+        "label": "Review",
+        "minutes": 4,
+        "task": "From Stage 21: reference-and-bend on the 3rd and 2nd strings, checking with a tuner."
+      }
+    ],
+    "song": {
+      "title": "The Thrill Is Gone",
+      "artist": "B.B. King",
+      "why": "A slow minor blues where every phrase ends on a long note shaped by B.B. King's signature vibrato — the clearest lesson in how vibrato carries emotion.",
+      "chords": [
+        "Bm",
+        "Em",
+        "G"
+      ],
+      "tip": "Use B minor pentatonic shape 1 at the 7th fret. Play fewer notes and let each phrase end with vibrato that lasts until the next chord."
+    },
+    "mistakes": [
+      {
+        "mistake": "Vibrato that goes below the note, sounding flat.",
+        "fix": "Start at the fretted pitch and only push up and return. The fretted note is the floor."
+      },
+      {
+        "mistake": "Shaking the whole arm or the finger sideways along the string randomly.",
+        "fix": "Anchor the base of the 1st finger on the neck and rotate only the wrist, like turning a key."
+      },
+      {
+        "mistake": "Fast, nervous vibrato on every note.",
+        "fix": "Practise slow and wide in time first; save vibrato for longer notes and phrase endings."
+      },
+      {
+        "mistake": "Letting a bend sag while adding vibrato.",
+        "fix": "Reach the target, then make the vibrato a small dip and return to that target."
+      }
+    ],
+    "review": "Hold the 3rd string, 7th fret for 8 beats at 60 BPM with even eighth-note vibrato, then repeat on a whole-step bend.",
+    "quiz": [
+      {
+        "question": "Which two qualities define a vibrato?",
+        "options": [
+          "Volume and tone",
+          "Width and speed",
+          "Pick angle and attack"
+        ],
+        "answer": 1,
+        "explain": "How far the pitch moves and how fast it cycles."
+      },
+      {
+        "question": "In wrist vibrato, where does the pitch go relative to the fretted note?",
+        "options": [
+          "Equally above and below",
+          "Only above, returning to the fretted pitch",
+          "Only below"
+        ],
+        "answer": 1,
+        "explain": "You cannot lower pitch by pushing a string; vibrato rises above the fretted note and returns."
+      },
+      {
+        "question": "Why practise vibrato with a metronome?",
+        "options": [
+          "To build control of speed before using it expressively",
+          "Because vibrato must always be in strict time",
+          "To make it faster"
+        ],
+        "answer": 0,
+        "explain": "Metered practice builds a controllable motion; expressive freedom comes after control."
+      },
+      {
+        "question": "When adding vibrato to a bend, what should stay on target pitch?",
+        "options": [
+          "The lowest point of each cycle",
+          "The peaks of each cycle",
+          "Neither, it is random"
+        ],
+        "answer": 1,
+        "explain": "If the peaks hit the target the bend sounds in tune; dipping below then returning sounds flat."
+      }
+    ]
+  },
+  {
+    "stage": 23,
+    "slug": "pentatonic-five-shapes",
+    "title": "Connecting All Five Pentatonic Shapes",
+    "focus": "Lead",
+    "tagline": "Break out of the box: one scale, five overlapping shapes, the whole neck.",
+    "estimatedTime": "3–4 weeks",
+    "dailyMinutes": 25,
+    "goals": [
+      "Play all five shapes of A minor pentatonic from memory, naming the roots in each",
+      "Move from shape 1 to shape 2 and shape 2 to shape 3 using slides without stopping",
+      "Play a diagonal run from the 5th fret to the 17th fret at 70 BPM",
+      "Locate shape 1 in any key from the 6th-string root and derive the other shapes from it",
+      "Improvise over a backing track using at least three shapes in one solo"
+    ],
+    "theory": [
+      {
+        "heading": "Same five notes, everywhere",
+        "body": [
+          "A minor pentatonic is only five notes — A, C, D, E, G — but they appear all over the neck. Shape 1 is one window onto them. If you slide that window up, the next set of two-notes-per-string forms shape 2, and so on: five shapes that fit together like puzzle pieces, each sharing its upper notes with the next shape's lower notes. After shape 5, the pattern restarts with shape 1 an octave up at the 17th fret.",
+          "You are not learning five new scales. You are learning where the same notes live in five neighbouring areas. Keep track of the roots (marked) in each shape — they are the landmarks that make the shapes feel connected rather than random."
+        ],
+        "diagrams": [
+          {
+            "type": "fretboard",
+            "title": "Shape 1 (frets 5–8)",
+            "startFret": 5,
+            "fretCount": 4,
+            "notes": [
+              {
+                "s": 6,
+                "f": 5,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 6,
+                "f": 8,
+                "l": "b3"
+              },
+              {
+                "s": 5,
+                "f": 5,
+                "l": "4"
+              },
+              {
+                "s": 5,
+                "f": 7,
+                "l": "5"
+              },
+              {
+                "s": 4,
+                "f": 5,
+                "l": "b7"
+              },
+              {
+                "s": 4,
+                "f": 7,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 3,
+                "f": 5,
+                "l": "b3"
+              },
+              {
+                "s": 3,
+                "f": 7,
+                "l": "4"
+              },
+              {
+                "s": 2,
+                "f": 5,
+                "l": "5"
+              },
+              {
+                "s": 2,
+                "f": 8,
+                "l": "b7"
+              },
+              {
+                "s": 1,
+                "f": 5,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 1,
+                "f": 8,
+                "l": "b3"
+              }
+            ]
+          },
+          {
+            "type": "fretboard",
+            "title": "Shape 2 (frets 7–10)",
+            "startFret": 7,
+            "fretCount": 4,
+            "notes": [
+              {
+                "s": 6,
+                "f": 8,
+                "l": "b3"
+              },
+              {
+                "s": 6,
+                "f": 10,
+                "l": "4"
+              },
+              {
+                "s": 5,
+                "f": 7,
+                "l": "5"
+              },
+              {
+                "s": 5,
+                "f": 10,
+                "l": "b7"
+              },
+              {
+                "s": 4,
+                "f": 7,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 4,
+                "f": 10,
+                "l": "b3"
+              },
+              {
+                "s": 3,
+                "f": 7,
+                "l": "4"
+              },
+              {
+                "s": 3,
+                "f": 9,
+                "l": "5"
+              },
+              {
+                "s": 2,
+                "f": 8,
+                "l": "b7"
+              },
+              {
+                "s": 2,
+                "f": 10,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 1,
+                "f": 8,
+                "l": "b3"
+              },
+              {
+                "s": 1,
+                "f": 10,
+                "l": "4"
+              }
+            ]
+          },
+          {
+            "type": "fretboard",
+            "title": "Shape 3 (frets 9–13)",
+            "startFret": 9,
+            "fretCount": 5,
+            "notes": [
+              {
+                "s": 6,
+                "f": 10,
+                "l": "4"
+              },
+              {
+                "s": 6,
+                "f": 12,
+                "l": "5"
+              },
+              {
+                "s": 5,
+                "f": 10,
+                "l": "b7"
+              },
+              {
+                "s": 5,
+                "f": 12,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 4,
+                "f": 10,
+                "l": "b3"
+              },
+              {
+                "s": 4,
+                "f": 12,
+                "l": "4"
+              },
+              {
+                "s": 3,
+                "f": 9,
+                "l": "5"
+              },
+              {
+                "s": 3,
+                "f": 12,
+                "l": "b7"
+              },
+              {
+                "s": 2,
+                "f": 10,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 2,
+                "f": 13,
+                "l": "b3"
+              },
+              {
+                "s": 1,
+                "f": 10,
+                "l": "4"
+              },
+              {
+                "s": 1,
+                "f": 12,
+                "l": "5"
+              }
+            ]
+          },
+          {
+            "type": "fretboard",
+            "title": "Shape 4 (frets 12–15)",
+            "startFret": 12,
+            "fretCount": 4,
+            "notes": [
+              {
+                "s": 6,
+                "f": 12,
+                "l": "5"
+              },
+              {
+                "s": 6,
+                "f": 15,
+                "l": "b7"
+              },
+              {
+                "s": 5,
+                "f": 12,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 5,
+                "f": 15,
+                "l": "b3"
+              },
+              {
+                "s": 4,
+                "f": 12,
+                "l": "4"
+              },
+              {
+                "s": 4,
+                "f": 14,
+                "l": "5"
+              },
+              {
+                "s": 3,
+                "f": 12,
+                "l": "b7"
+              },
+              {
+                "s": 3,
+                "f": 14,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 2,
+                "f": 13,
+                "l": "b3"
+              },
+              {
+                "s": 2,
+                "f": 15,
+                "l": "4"
+              },
+              {
+                "s": 1,
+                "f": 12,
+                "l": "5"
+              },
+              {
+                "s": 1,
+                "f": 15,
+                "l": "b7"
+              }
+            ]
+          },
+          {
+            "type": "fretboard",
+            "title": "Shape 5 (frets 14–17)",
+            "startFret": 14,
+            "fretCount": 4,
+            "notes": [
+              {
+                "s": 6,
+                "f": 15,
+                "l": "b7"
+              },
+              {
+                "s": 6,
+                "f": 17,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 5,
+                "f": 15,
+                "l": "b3"
+              },
+              {
+                "s": 5,
+                "f": 17,
+                "l": "4"
+              },
+              {
+                "s": 4,
+                "f": 14,
+                "l": "5"
+              },
+              {
+                "s": 4,
+                "f": 17,
+                "l": "b7"
+              },
+              {
+                "s": 3,
+                "f": 14,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 3,
+                "f": 17,
+                "l": "b3"
+              },
+              {
+                "s": 2,
+                "f": 15,
+                "l": "4"
+              },
+              {
+                "s": 2,
+                "f": 17,
+                "l": "5"
+              },
+              {
+                "s": 1,
+                "f": 15,
+                "l": "b7"
+              },
+              {
+                "s": 1,
+                "f": 17,
+                "l": "R",
+                "root": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "How the shapes overlap",
+        "body": [
+          "Look at the edge between shape 1 and shape 2: the notes at frets 7 and 8 in shape 1 (6th string fret 8, 5th string fret 7, 4th string fret 7, 3rd string fret 7, 2nd string fret 8, 1st string fret 8) are the lowest notes of shape 2. Every pair of neighbouring shapes shares a column like this. Learn shapes in pairs — 1 with 2, 2 with 3 — and the boundaries disappear.",
+          "Shape 5 also exists below shape 1, at frets 2–5 (it is shape 5 an octave down). So when you are in shape 1 and want to go lower, slide down into it. For a key with a root lower on the neck — E minor, say — shape 1 sits on the open strings and frets 0–3, and the other shapes stack above it the same way."
+        ],
+        "diagrams": [
+          {
+            "type": "fretboard",
+            "title": "Shape 5 below shape 1 (frets 2–5)",
+            "startFret": 2,
+            "fretCount": 4,
+            "notes": [
+              {
+                "s": 6,
+                "f": 3,
+                "l": "b7"
+              },
+              {
+                "s": 6,
+                "f": 5,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 5,
+                "f": 3,
+                "l": "b3"
+              },
+              {
+                "s": 5,
+                "f": 5,
+                "l": "4"
+              },
+              {
+                "s": 4,
+                "f": 2,
+                "l": "5"
+              },
+              {
+                "s": 4,
+                "f": 5,
+                "l": "b7"
+              },
+              {
+                "s": 3,
+                "f": 2,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 3,
+                "f": 5,
+                "l": "b3"
+              },
+              {
+                "s": 2,
+                "f": 3,
+                "l": "4"
+              },
+              {
+                "s": 2,
+                "f": 5,
+                "l": "5"
+              },
+              {
+                "s": 1,
+                "f": 3,
+                "l": "b7"
+              },
+              {
+                "s": 1,
+                "f": 5,
+                "l": "R",
+                "root": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Moving between shapes: slides and diagonals",
+        "body": [
+          "The practical way to travel is a **slide** on one string: on the 3rd string, slide from fret 7 (in shape 1/2) to fret 9 (shape 2/3) and you have moved positions. A diagonal run uses three notes on some strings and slides to climb from low and left to high and right across several shapes — the classic sound of a solo \"taking off\".",
+          "Try to see the neck as the five notes rather than five boxes. A useful check: pick any fret on any string between 5 and 17 and ask \"is this note in A minor pentatonic? Which interval is it?\" When you can answer quickly, you are free of the boxes."
+        ],
+        "diagrams": [
+          {
+            "type": "tab",
+            "title": "Diagonal run: shape 1 up to the 17th fret with slides",
+            "lines": [
+              "e|----------------------------|-------10-12-12/15-17-----|",
+              "B|----------------------------|-10-13--------------------|",
+              "G|-------------------7-9-9/12-|--------------------------|",
+              "D|--------------7-10----------|--------------------------|",
+              "A|-----5-7-7/10---------------|--------------------------|",
+              "E|-5-8------------------------|--------------------------|"
+            ]
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "Shape by shape",
+        "description": "Play each shape up and down with alternate picking, saying the root names out loud. Learn one new shape every few days, always revisiting the previous ones. Done: all five shapes back to back at 80 BPM (eighth notes) with no pauses longer than a beat.",
+        "startBpm": 60,
+        "targetBpm": 80,
+        "minutes": 8
+      },
+      {
+        "title": "Pair linking",
+        "description": "Ascend shape 1, then descend shape 2; ascend shape 2, descend shape 3; and so on up to shape 5 and back. Done: a complete pass from shape 1 to shape 5 and back without stopping at 70 BPM.",
+        "startBpm": 50,
+        "targetBpm": 70,
+        "minutes": 6
+      },
+      {
+        "title": "Diagonal run and three-shape solo",
+        "description": "Play the diagonal run from the theory section, then improvise over an A minor backing track starting in shape 1, sliding into shape 2 and 3, and ending on a root. Done: the run clean at 70 BPM and a one-minute solo using at least three shapes.",
+        "startBpm": 50,
+        "targetBpm": 70,
+        "minutes": 6
+      }
+    ],
+    "routine": [
+      {
+        "label": "Warm-up",
+        "minutes": 3,
+        "task": "Shape 1 up and down, then slides 7/9 and 9/12 on the 3rd string."
+      },
+      {
+        "label": "Shapes",
+        "minutes": 9,
+        "task": "Today's two shapes as a pair, then pair linking with the metronome."
+      },
+      {
+        "label": "Improvise",
+        "minutes": 8,
+        "task": "Solo over an A minor (or D minor) backing track, deliberately moving between shapes; use bends and vibrato on long notes."
+      },
+      {
+        "label": "Review",
+        "minutes": 5,
+        "task": "From Stage 22: metered vibrato at 60 BPM on the 3rd string, then on a whole-step bend at the 2nd string, 8th fret."
+      }
+    ],
+    "song": {
+      "title": "Black Magic Woman",
+      "artist": "Santana",
+      "why": "Carlos Santana's lines over the Dm–Am–Gm groove use D minor pentatonic in several positions, sliding between them with bends and vibrato — exactly the whole-neck approach of this stage.",
+      "chords": [
+        "Dm",
+        "Am",
+        "Gm"
+      ],
+      "tip": "Shift everything up five frets: D minor pentatonic shape 1 has its root on the 6th string, 10th fret. Shape 5 sits just below it at frets 7–10."
+    },
+    "mistakes": [
+      {
+        "mistake": "Learning all five shapes in one sitting and remembering none.",
+        "fix": "Add one shape every few days and always practise it linked to the one before."
+      },
+      {
+        "mistake": "Treating each shape as an isolated box and stopping at the edges.",
+        "fix": "Practise pair linking and slides daily; the shared notes are the doorways."
+      },
+      {
+        "mistake": "Losing track of the roots when soloing in higher shapes.",
+        "fix": "Before each improvisation, play only the roots in each shape, up the neck and back."
+      },
+      {
+        "mistake": "Running scale patterns instead of playing phrases.",
+        "fix": "In improvisation time, limit yourself to two strings and two shapes; it forces melody instead of exercises."
+      }
+    ],
+    "review": "Play A minor pentatonic shapes 1 to 5 back to back, then the diagonal run from the 5th to the 17th fret.",
+    "quiz": [
+      {
+        "question": "How many different notes are in all five pentatonic shapes combined?",
+        "options": [
+          "Five",
+          "Ten",
+          "Twenty-five"
+        ],
+        "answer": 0,
+        "explain": "Every shape contains the same five notes, just in different places."
+      },
+      {
+        "question": "Which shape shares its lowest notes with the top of shape 1?",
+        "options": [
+          "Shape 5",
+          "Shape 3",
+          "Shape 2"
+        ],
+        "answer": 2,
+        "explain": "The 7th/8th-fret notes of shape 1 are the lowest notes of shape 2."
+      },
+      {
+        "question": "In A minor pentatonic, which shape starts again an octave higher at the 17th fret?",
+        "options": [
+          "Shape 1",
+          "Shape 3",
+          "Shape 5"
+        ],
+        "answer": 0,
+        "explain": "After shape 5 (frets 14–17), the cycle repeats with shape 1 at fret 17."
+      },
+      {
+        "question": "What is a practical way to move between shapes during a solo?",
+        "options": [
+          "Lift the hand and jump",
+          "Slide along one string into the next position",
+          "Use only open strings"
+        ],
+        "answer": 1,
+        "explain": "A slide on one string keeps the phrase connected while relocating the hand."
+      }
+    ]
+  },
+  {
+    "stage": 24,
+    "slug": "major-scale-intervals",
+    "title": "The Major Scale & Intervals",
+    "focus": "Theory",
+    "tagline": "The ruler of Western music: understand it once and every chord and scale makes sense.",
+    "estimatedTime": "2–3 weeks",
+    "dailyMinutes": 25,
+    "goals": [
+      "State the major scale formula (W W H W W W H) and build any major scale from it",
+      "Play the G major scale in one position from the 6th-string root, two octaves, at 90 BPM",
+      "Find all intervals from minor 2nd to octave from a root on the 6th string",
+      "Identify the intervals inside a power chord, an E-shape major barre chord and the minor pentatonic",
+      "Play a major-scale melody by ear or from note names"
+    ],
+    "theory": [
+      {
+        "heading": "Whole steps, half steps and the formula",
+        "body": [
+          "In Stage 14 you learned that a half step is one fret and a whole step is two. The major scale is defined by a fixed pattern of those steps: **W W H W W W H**. Start on C and follow it and you get C D E F G A B C — all natural notes, because the half steps fall exactly on E–F and B–C.",
+          "Start on any other note and the same formula tells you which sharps or flats you need. From G: G (W) A (W) B (H) C (W) D (W) E (W) F# (H) G. The F# is forced by the formula — that is why the key of G has one sharp. The guitar makes this visible: on a single string, the major scale is just that pattern of 2- and 1-fret jumps."
+        ],
+        "diagrams": [
+          {
+            "type": "fretboard",
+            "title": "C major on one string (5th string): W W H W W W H",
+            "startFret": 3,
+            "fretCount": 13,
+            "notes": [
+              {
+                "s": 5,
+                "f": 3,
+                "l": "C",
+                "root": true
+              },
+              {
+                "s": 5,
+                "f": 5,
+                "l": "D"
+              },
+              {
+                "s": 5,
+                "f": 7,
+                "l": "E"
+              },
+              {
+                "s": 5,
+                "f": 8,
+                "l": "F"
+              },
+              {
+                "s": 5,
+                "f": 10,
+                "l": "G"
+              },
+              {
+                "s": 5,
+                "f": 12,
+                "l": "A"
+              },
+              {
+                "s": 5,
+                "f": 14,
+                "l": "B"
+              },
+              {
+                "s": 5,
+                "f": 15,
+                "l": "C",
+                "root": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The scale in one position",
+        "body": [
+          "For playing, use a box shape like the pentatonic. With the G root on the 6th string, 3rd fret under your 2nd finger, the G major scale fits between frets 2 and 5: 1st finger on fret 2, 2nd on 3, 4th on 5 (and 3rd finger on fret 4 on the 4th and 3rd strings). It covers two octaves, from the G on the 6th string to the G on the 1st string, 3rd fret.",
+          "Every note gets a number — its **scale degree**. G is 1, A is 2, B is 3, C is 4, D is 5, E is 6, F# is 7. Those numbers are how musicians talk about chords and melodies in any key: \"a 1–4–5 progression\", \"the melody starts on the 3rd\"."
+        ],
+        "diagrams": [
+          {
+            "type": "fretboard",
+            "title": "G major scale, 6th-string root (scale degrees)",
+            "startFret": 2,
+            "fretCount": 4,
+            "notes": [
+              {
+                "s": 6,
+                "f": 2,
+                "l": "7"
+              },
+              {
+                "s": 6,
+                "f": 3,
+                "l": "1",
+                "root": true
+              },
+              {
+                "s": 6,
+                "f": 5,
+                "l": "2"
+              },
+              {
+                "s": 5,
+                "f": 2,
+                "l": "3"
+              },
+              {
+                "s": 5,
+                "f": 3,
+                "l": "4"
+              },
+              {
+                "s": 5,
+                "f": 5,
+                "l": "5"
+              },
+              {
+                "s": 4,
+                "f": 2,
+                "l": "6"
+              },
+              {
+                "s": 4,
+                "f": 4,
+                "l": "7"
+              },
+              {
+                "s": 4,
+                "f": 5,
+                "l": "1",
+                "root": true
+              },
+              {
+                "s": 3,
+                "f": 2,
+                "l": "2"
+              },
+              {
+                "s": 3,
+                "f": 4,
+                "l": "3"
+              },
+              {
+                "s": 3,
+                "f": 5,
+                "l": "4"
+              },
+              {
+                "s": 2,
+                "f": 3,
+                "l": "5"
+              },
+              {
+                "s": 2,
+                "f": 5,
+                "l": "6"
+              },
+              {
+                "s": 1,
+                "f": 2,
+                "l": "7"
+              },
+              {
+                "s": 1,
+                "f": 3,
+                "l": "1",
+                "root": true
+              },
+              {
+                "s": 1,
+                "f": 5,
+                "l": "2"
+              }
+            ]
+          },
+          {
+            "type": "tab",
+            "title": "G major, two octaves up and back",
+            "lines": [
+              "e|---------------------------2-3-|-3-2---------------------------|",
+              "B|-----------------------3-5-----|-----5-3-----------------------|",
+              "G|-----------------2-4-5---------|---------5-4-2-----------------|",
+              "D|-----------2-4-5---------------|---------------5-4-2-----------|",
+              "A|-----2-3-5---------------------|---------------------5-3-2-----|",
+              "E|-3-5---------------------------|---------------------------5-3-|"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Intervals: the distance between two notes",
+        "body": [
+          "An interval is the distance between two notes, named by counting scale degrees and measured precisely in frets: minor 2nd = 1 fret, major 2nd = 2, minor 3rd = 3, major 3rd = 4, perfect 4th = 5, tritone = 6, perfect 5th = 7, minor 6th = 8, major 6th = 9, minor 7th = 10, major 7th = 11, octave = 12. Each has its own sound: the major 3rd bright, the minor 3rd dark, the tritone tense, the 5th stable.",
+          "Because strings are a 4th apart (except G to B), intervals form fixed shapes you can see. From G on the 6th string, 3rd fret: the 5th is on the 5th string, 5th fret — that is your power chord. The major 3rd is 5th string fret 2, the minor 3rd 5th string fret 1, the octave 4th string fret 5. Now you can read every shape you know: a power chord is R–5–R; the E-shape major barre is R–5–R–3–5–R; the minor pentatonic is R–b3–4–5–b7. These labels, which you have been using since Stage 19, finally have a precise meaning."
+        ],
+        "diagrams": [
+          {
+            "type": "fretboard",
+            "title": "Intervals from G (6th string, 3rd fret)",
+            "startFret": 1,
+            "fretCount": 6,
+            "notes": [
+              {
+                "s": 6,
+                "f": 3,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 6,
+                "f": 4,
+                "l": "b2"
+              },
+              {
+                "s": 6,
+                "f": 5,
+                "l": "2"
+              },
+              {
+                "s": 6,
+                "f": 6,
+                "l": "b3"
+              },
+              {
+                "s": 5,
+                "f": 1,
+                "l": "b3"
+              },
+              {
+                "s": 5,
+                "f": 2,
+                "l": "3"
+              },
+              {
+                "s": 5,
+                "f": 3,
+                "l": "4"
+              },
+              {
+                "s": 5,
+                "f": 4,
+                "l": "b5"
+              },
+              {
+                "s": 5,
+                "f": 5,
+                "l": "5"
+              },
+              {
+                "s": 4,
+                "f": 1,
+                "l": "b6"
+              },
+              {
+                "s": 4,
+                "f": 2,
+                "l": "6"
+              },
+              {
+                "s": 4,
+                "f": 3,
+                "l": "b7"
+              },
+              {
+                "s": 4,
+                "f": 4,
+                "l": "7"
+              },
+              {
+                "s": 4,
+                "f": 5,
+                "l": "R",
+                "root": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "G major in position",
+        "description": "Play the two-octave tab with alternate picking, saying the scale degrees as you go for the first few passes. Done: up and down cleanly at 90 BPM (eighth notes).",
+        "startBpm": 60,
+        "targetBpm": 90,
+        "minutes": 6
+      },
+      {
+        "title": "Scale in thirds",
+        "description": "Play the scale in pairs a third apart: 1–3, 2–4, 3–5, 4–6 and so on. This is how melodies and harmonies are built and trains you to see two notes at once. Done: the full sequence at 80 BPM.",
+        "startBpm": 50,
+        "targetBpm": 80,
+        "minutes": 6,
+        "diagram": {
+          "type": "tab",
+          "title": "G major in thirds",
+          "lines": [
+            "e|-----------------|-----------------|",
+            "B|-----------------|-----------------|",
+            "G|-----------------|-----------2---4-|",
+            "D|---------------2-|---4-2-5-4---5---|",
+            "A|---2---3-2-5-3---|-5---------------|",
+            "E|-3---5-----------|-----------------|"
+          ]
+        }
+      },
+      {
+        "title": "Interval ear and eye",
+        "description": "Play the G root, then one interval from the diagram, and sing both notes. Go through all of them in order, then in random order with your eyes closed, naming the interval you hear. Done: you can find and name every interval from minor 2nd to octave on demand, and correctly identify 8 of 10 random ones by ear (major/minor 3rd, 4th, 5th, octave).",
+        "minutes": 6
+      }
+    ],
+    "routine": [
+      {
+        "label": "Warm-up",
+        "minutes": 3,
+        "task": "C major on the 5th string from fret 3 to 15, saying W or H for each step."
+      },
+      {
+        "label": "Scale",
+        "minutes": 8,
+        "task": "G major in position, then the thirds sequence, with the metronome."
+      },
+      {
+        "label": "Intervals",
+        "minutes": 6,
+        "task": "Interval ear and eye from the G root; then build the E-shape G chord and name each note's interval."
+      },
+      {
+        "label": "Song",
+        "minutes": 4,
+        "task": "Pick out the song's melody in the G major shape, then strum its chords."
+      },
+      {
+        "label": "Review",
+        "minutes": 4,
+        "task": "From Stage 23: link pentatonic shapes 1–2–3 in A minor at 70 BPM and improvise for one minute."
+      }
+    ],
+    "song": {
+      "title": "Joy to the World",
+      "artist": "Traditional (melody arr. Lowell Mason)",
+      "why": "Its opening line is simply the major scale descending from the top root to the bottom — the clearest possible example of the scale as melody — and it harmonises with the 1, 4 and 5 chords.",
+      "chords": [
+        "G",
+        "C",
+        "D"
+      ],
+      "tip": "In G, start on the G at the 4th string, 5th fret and walk down the scale shape one note at a time to the G on the 6th string, 3rd fret."
+    },
+    "mistakes": [
+      {
+        "mistake": "Memorising scale shapes without knowing the root or degrees.",
+        "fix": "Always start and end on the root and say the degree numbers aloud for the first minute of practice."
+      },
+      {
+        "mistake": "Confusing interval distance with letter count (e.g. thinking C to E and C to Eb are both \"the same third\").",
+        "fix": "Measure in frets: 4 frets is a major 3rd, 3 frets a minor 3rd. The letter count gives the number, the frets give the quality."
+      },
+      {
+        "mistake": "Forgetting the B-string shift when reading interval shapes across strings.",
+        "fix": "Any shape that crosses from the 3rd to the 2nd string moves up one fret. Check octaves (4th string to 2nd string is +3 frets) as a reminder."
+      },
+      {
+        "mistake": "Using the wrong finger for the 7th on the 6th string, so the hand drifts out of position.",
+        "fix": "Keep the 1st finger on fret 2 and the 2nd finger on the root at fret 3; one finger per fret holds the whole shape."
+      }
+    ],
+    "review": "Build D major from the W W H W W W H formula, then name the intervals in an E-shape barre chord at the 5th fret.",
+    "quiz": [
+      {
+        "question": "What is the step pattern of the major scale?",
+        "options": [
+          "W H W W H W W",
+          "W W H W W W H",
+          "W W W H W W H"
+        ],
+        "answer": 1,
+        "explain": "Whole, whole, half, whole, whole, whole, half."
+      },
+      {
+        "question": "Which note does the G major scale contain that C major does not?",
+        "options": [
+          "F#",
+          "Bb",
+          "C#"
+        ],
+        "answer": 0,
+        "explain": "The formula from G forces F# as the seventh note."
+      },
+      {
+        "question": "How many frets is a perfect 5th?",
+        "options": [
+          "5",
+          "7",
+          "4",
+          "9"
+        ],
+        "answer": 1,
+        "explain": "A perfect 5th is seven half steps — the interval in every power chord."
+      },
+      {
+        "question": "Which intervals make up the minor pentatonic scale?",
+        "options": [
+          "R 2 3 5 6",
+          "R b3 4 5 b7",
+          "R 3 4 5 7"
+        ],
+        "answer": 1,
+        "explain": "Root, minor 3rd, perfect 4th, perfect 5th and minor 7th."
+      },
+      {
+        "question": "From G on the 6th string, 3rd fret, where is the major 3rd in the same position?",
+        "options": [
+          "5th string, 1st fret",
+          "5th string, 2nd fret",
+          "4th string, 3rd fret"
+        ],
+        "answer": 1,
+        "explain": "The 5th string, 2nd fret is B, four frets (a major 3rd) above G."
+      }
+    ]
+  }
+]

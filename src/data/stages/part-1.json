@@ -1,0 +1,2095 @@
+[
+  {
+    "stage": 1,
+    "slug": "parts-of-the-guitar-and-posture",
+    "title": "Parts of the Guitar & Posture",
+    "focus": "Foundations",
+    "tagline": "Learn your instrument and how to hold it, so every hour of practice after this one builds on a relaxed, reliable setup.",
+    "estimatedTime": "2–3 days",
+    "dailyMinutes": 10,
+    "goals": [
+      "Name the main parts of the guitar: headstock, tuning pegs, nut, neck, frets, fretboard, body, sound hole or pickups, bridge and saddle.",
+      "Number the strings 6 (thick low E) to 1 (thin high e) and the fingers 1 (index) to 4 (pinky) without hesitating.",
+      "Sit with the guitar balanced so it stays put when you take both hands off it.",
+      "Hold a pick correctly and strike the open strings with a relaxed hand for two minutes straight."
+    ],
+    "theory": [
+      {
+        "heading": "A quick tour of the instrument",
+        "body": [
+          "At the top is the **headstock**, where the tuning pegs tighten or loosen each string. The strings then cross the **nut**, a small grooved strip that sets their height and spacing, and run down the **neck**. The front of the neck is the **fretboard**, divided by metal strips called **frets**. Pressing a string just behind a fret shortens the part of the string that vibrates, which raises the pitch.",
+          "On the **body**, the strings pass over the sound hole (acoustic) or pickups (electric) and end at the **bridge**. The saddle on the bridge is the other end-point of the vibrating string. Everything you play happens between the nut and the saddle.",
+          "Frets are counted from the headstock: the one closest to the nut is fret 1. The dots inlaid on the fretboard (usually at frets 3, 5, 7, 9 and a double dot at 12) are signposts that help you find your place quickly."
+        ],
+        "list": [
+          "Strings are numbered by position: 6 is the thickest (low E), 1 is the thinnest (high e).",
+          "Fretting-hand fingers: 1 = index, 2 = middle, 3 = ring, 4 = pinky. The thumb is not numbered.",
+          "\"Up the neck\" means toward the body, where notes get higher in pitch."
+        ]
+      },
+      {
+        "heading": "Posture: let the guitar sit, not your hands",
+        "body": [
+          "Sit on a chair without arms, feet flat, back upright but not stiff. Rest the waist of the guitar on your right thigh (left thigh if you play left-handed) and let the body touch your chest. Tilt the neck up slightly, roughly toward ten o'clock, so your fretting hand can reach the first frets without the wrist bending sharply.",
+          "Here is the test: let go with both hands. If the guitar slides or the neck dives toward the floor, adjust until it stays balanced by your leg and strumming forearm alone. Your fretting hand should never have to hold the guitar up; its job is to press strings, and that job gets much harder when it is also carrying weight.",
+          "Shoulders stay low, and you look at the fretboard by tilting your head slightly, not by hunching over to see the front of the guitar. If you play standing, set the strap so the guitar sits at about the same height as when you sit."
+        ]
+      },
+      {
+        "heading": "Holding the pick",
+        "body": [
+          "Curl your index finger, lay the pick on the side of its last joint, and clamp it with the pad of your thumb so only about 2–3 mm of tip sticks out. Too much tip and the pick flaps and catches; too little and you will miss the strings.",
+          "Grip just firmly enough that the pick does not spin when it hits a string. A death grip makes your whole arm tense and your tone harsh. Medium picks (about 0.6–0.8 mm) are a forgiving place to start."
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "Name-it drill",
+        "description": "Point to and say aloud each part of the guitar, then pluck each open string while saying its number (6 to 1, then 1 to 6). Done when you can go through every part and both string orders with no pauses or mistakes.",
+        "minutes": 3
+      },
+      {
+        "title": "Hands-off balance test",
+        "description": "Sit in playing position, place both hands as if playing, then lift both hands away for 10 seconds. Adjust chair height, guitar angle or strap until the guitar does not move. Done when it passes the test three times in a row.",
+        "minutes": 2
+      },
+      {
+        "title": "Open-string pick strokes",
+        "description": "With a correct pick grip, play four slow downstrokes on each open string, from string 6 to string 1 and back. Aim for one clear note per stroke, no clicking against other strings. Done when you can do two minutes with an even sound and a relaxed hand.",
+        "startBpm": 50,
+        "targetBpm": 70,
+        "minutes": 5
+      }
+    ],
+    "routine": [
+      {
+        "label": "Setup",
+        "minutes": 2,
+        "task": "Sit down, find the balanced position and run the hands-off test once."
+      },
+      {
+        "label": "Knowledge",
+        "minutes": 3,
+        "task": "Name-it drill: parts of the guitar, then string numbers in both directions."
+      },
+      {
+        "label": "Picking",
+        "minutes": 5,
+        "task": "Open-string downstrokes, four per string, keeping the pick grip light."
+      }
+    ],
+    "song": {
+      "title": "A Horse with No Name",
+      "artist": "America",
+      "why": "Your first listening song. It moves at a calm, steady pace, so it is perfect for practising posture: sit in playing position and keep the guitar balanced and your shoulders relaxed for the whole track. You will be able to play songs this simple within a few stages.",
+      "tip": "While it plays, tap your strumming hand gently on the strings over the sound hole in time with the beat. You are training your body to sit still while one hand moves."
+    },
+    "mistakes": [
+      {
+        "mistake": "Holding the neck up with the fretting hand.",
+        "fix": "Rebalance the guitar so it rests on your leg and forearm. Repeat the hands-off test until your fretting hand can float."
+      },
+      {
+        "mistake": "Hunching forward to see the fretboard.",
+        "fix": "Tilt the neck up a little and turn your head instead of curling your spine. A quick glance is fine; leaning over the guitar is not."
+      },
+      {
+        "mistake": "Squeezing the pick so hard your forearm tightens.",
+        "fix": "Grip just enough that the pick does not rotate. Shake your hand loose every minute and start again lighter."
+      },
+      {
+        "mistake": "Too much pick sticking out, so it snags on the strings.",
+        "fix": "Show only 2–3 mm of tip beyond your thumb. Strike the string with the very edge, not the flat face."
+      }
+    ],
+    "review": "Sit down, do the hands-off balance test and name all six strings by number and letter.",
+    "quiz": [
+      {
+        "question": "Which string is string 1?",
+        "options": [
+          "The thickest, lowest-sounding string",
+          "The thinnest, highest-sounding string",
+          "The string closest to your face"
+        ],
+        "answer": 1,
+        "explain": "Strings are numbered from the thin high e (1) to the thick low E (6). The thick string is nearest your face when you hold the guitar."
+      },
+      {
+        "question": "Why should the guitar stay balanced when you take your hands away?",
+        "options": [
+          "So the fretting hand can focus on pressing strings instead of holding the guitar up",
+          "Because it makes the guitar louder",
+          "So you can play without a pick"
+        ],
+        "answer": 0,
+        "explain": "If the fretting hand has to carry the guitar's weight it tires quickly and cannot move freely. Balance frees it to do its real job."
+      },
+      {
+        "question": "Your fretting-hand finger 3 is…",
+        "options": [
+          "the index finger",
+          "the middle finger",
+          "the ring finger",
+          "the pinky"
+        ],
+        "answer": 2,
+        "explain": "Index = 1, middle = 2, ring = 3, pinky = 4. These numbers appear in chord diagrams and tabs throughout the course."
+      }
+    ]
+  },
+  {
+    "stage": 2,
+    "slug": "tuning-your-guitar",
+    "title": "Tuning Your Guitar",
+    "focus": "Foundations",
+    "tagline": "An out-of-tune guitar makes perfect playing sound wrong. Learn to tune quickly and accurately, by tuner and by ear.",
+    "estimatedTime": "3–5 days",
+    "dailyMinutes": 10,
+    "goals": [
+      "Recite standard tuning, low to high: E A D G B E.",
+      "Tune all six strings with a clip-on or app tuner in under two minutes.",
+      "Check your tuning by ear with the 5th-fret method and hear when two notes \"beat\" against each other.",
+      "Always tune up to a note, never down to it."
+    ],
+    "theory": [
+      {
+        "heading": "Standard tuning: E A D G B E",
+        "body": [
+          "Almost all guitar music uses **standard tuning**. From the thickest string (6) to the thinnest (1) the open strings are E, A, D, G, B, E. A memory hook: **E**ddie **A**te **D**ynamite, **G**ood **B**ye **E**ddie. The two E strings are two octaves apart; the thick one is \"low E\" and the thin one is \"high e\".",
+          "Tuning pegs change the tension of the string. More tension means a higher note. but which direction tightens depends on the guitar and the peg, so always turn slowly while the string rings and watch the tuner."
+        ]
+      },
+      {
+        "heading": "Using a tuner (and why you tune up)",
+        "body": [
+          "A clip-on tuner reads vibrations through the headstock, so it works even in a noisy room. Pluck one string, let it ring, and watch the display: it shows the nearest note name and whether you are flat (too low) or sharp (too high). Most tuners use the standard reference pitch A = 440 Hz.",
+          "If a string is sharp, go below the target first and then come back up to it. Tuning upward leaves the string pulled tight against the peg's gears, so it stays put. Tuning down to a note leaves slack in the mechanism, and the string drifts flat as you play.",
+          "Make sure the tuner shows the right note name, not just \"in tune\". A string tuned to the wrong letter (for example, the B string tuned to C) can look perfect on the needle."
+        ]
+      },
+      {
+        "heading": "Checking by ear: the 5th-fret method",
+        "body": [
+          "Your guitar can check itself. The note at the 5th fret of each string matches the next open string up, with one exception: on the G string you use the 4th fret, because G to B is a smaller distance than the others.",
+          "Play the fretted note and the next open string together. If they are slightly out of tune you will hear a wobble or \"beating\" in the sound. Turn the peg of the higher string slowly: as the notes get closer the wobble slows down, and when it disappears they are in tune. Learning to hear that wobble is your first piece of ear training."
+        ],
+        "list": [
+          "6th string, 5th fret (A) = open 5th string",
+          "5th string, 5th fret (D) = open 4th string",
+          "4th string, 5th fret (G) = open 3rd string",
+          "3rd string, 4th fret (B) = open 2nd string",
+          "2nd string, 5th fret (E) = open 1st string"
+        ],
+        "diagrams": [
+          {
+            "type": "fretboard",
+            "title": "Reference notes for the 5th-fret tuning method",
+            "startFret": 1,
+            "fretCount": 5,
+            "notes": [
+              {
+                "s": 6,
+                "f": 5,
+                "l": "A"
+              },
+              {
+                "s": 5,
+                "f": 5,
+                "l": "D"
+              },
+              {
+                "s": 4,
+                "f": 5,
+                "l": "G"
+              },
+              {
+                "s": 3,
+                "f": 4,
+                "l": "B"
+              },
+              {
+                "s": 2,
+                "f": 5,
+                "l": "E"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "Tuner speed run",
+        "description": "Detune every string slightly flat (turn each peg a little looser), then tune all six with a tuner, approaching each note from below. Time yourself. Done when you finish in under two minutes and every string reads in tune with the correct note name.",
+        "minutes": 4
+      },
+      {
+        "title": "5th-fret ear check",
+        "description": "After tuning with the tuner, check each pair with the 5th-fret method and listen for beating. Then deliberately detune the B string a little and fix it by ear only, using the G string's 4th fret. Confirm with the tuner. Done when your by-ear fix is within a few cents of the tuner three times in a row.",
+        "minutes": 4
+      },
+      {
+        "title": "Name-the-string test",
+        "description": "Pluck random open strings and say the note name (E, A, D, G, B, e) before looking. Done when you get 10 in a row right.",
+        "minutes": 2
+      }
+    ],
+    "routine": [
+      {
+        "label": "Tune",
+        "minutes": 4,
+        "task": "Detune slightly, then tune all six strings with a tuner, always tuning up to the note."
+      },
+      {
+        "label": "Ear",
+        "minutes": 4,
+        "task": "5th-fret check on every string pair; fix one deliberately detuned string by ear."
+      },
+      {
+        "label": "Knowledge",
+        "minutes": 2,
+        "task": "Say E A D G B E forwards and backwards, then name random open strings."
+      }
+    ],
+    "song": {
+      "title": "Seven Nation Army",
+      "artist": "The White Stripes",
+      "why": "The famous riff keeps returning to the note E. Once your guitar is in tune, pluck your open low E string as the riff lands on its home note: it should blend with the recording instead of clashing. That is a real-world tuning check against a record.",
+      "tip": "If your low E sounds sour against the song, re-tune with a tuner first. Do not tune to a recording by ear yet; use it only as a check."
+    },
+    "mistakes": [
+      {
+        "mistake": "Tuning down to the note, then wondering why the guitar is flat ten minutes later.",
+        "fix": "If you overshoot, drop below the note and come back up. Always finish on an upward turn."
+      },
+      {
+        "mistake": "Turning the wrong peg and snapping a string.",
+        "fix": "Follow the string from the nut to its peg with your finger before turning, and turn in small amounts while the string rings."
+      },
+      {
+        "mistake": "Trusting the needle without reading the note name.",
+        "fix": "Check the letter on the tuner every time. A string can be perfectly tuned to the wrong note."
+      },
+      {
+        "mistake": "Tuning once and never checking again.",
+        "fix": "Check your tuning at the start of every session and after big temperature changes. New strings stretch and need retuning several times in their first days."
+      }
+    ],
+    "review": "Tune all six strings with a tuner, then confirm the B string by ear using the G string's 4th fret.",
+    "quiz": [
+      {
+        "question": "What are the open strings in standard tuning, from string 6 to string 1?",
+        "options": [
+          "E B G D A E",
+          "E A D G B E",
+          "E A D G C F",
+          "A D G C E A"
+        ],
+        "answer": 1,
+        "explain": "Standard tuning is E A D G B E from the thick low E to the thin high e."
+      },
+      {
+        "question": "Why should you tune up to a note rather than down to it?",
+        "options": [
+          "Strings sound brighter when tightened",
+          "Tuners only detect rising pitches",
+          "Tuning up leaves the gears holding tension, so the string stays in tune"
+        ],
+        "answer": 2,
+        "explain": "Approaching from below leaves no slack in the tuning mechanism, so the string doesn't drift flat as you play."
+      },
+      {
+        "question": "In the 5th-fret method, which string is the exception, and what fret do you use instead?",
+        "options": [
+          "The G string: use the 4th fret to match the open B",
+          "The A string: use the 4th fret to match the open D",
+          "The low E string: use the 7th fret"
+        ],
+        "answer": 0,
+        "explain": "G to B is a smaller gap (four frets) than the other string pairs (five frets), so on the G string you use the 4th fret."
+      },
+      {
+        "question": "Two notes that are almost in tune sound like…",
+        "options": [
+          "a pure, steady tone",
+          "a wobble or beating that slows down as they get closer",
+          "one note an octave higher"
+        ],
+        "answer": 1,
+        "explain": "Slightly mismatched pitches interfere and create a pulsing wobble. When it stops, the notes match."
+      }
+    ]
+  },
+  {
+    "stage": 3,
+    "slug": "fretting-hand-basics-and-first-notes",
+    "title": "Fretting-Hand Basics & Your First Notes",
+    "focus": "Foundations",
+    "tagline": "Turn buzzes into clean notes, and play your first melody with just two strings and three frets.",
+    "estimatedTime": "1 week",
+    "dailyMinutes": 15,
+    "goals": [
+      "Fret any note in frets 1–4 cleanly, with no buzz, using the fingertip just behind the fret.",
+      "Play the 1-2-3-4 \"spider\" exercise on all six strings at 60 BPM, one note per click.",
+      "Name and play the notes C and D on the B string and F and G on the high e string.",
+      "Play the opening phrase of Ode to Joy from memory at 70 BPM."
+    ],
+    "theory": [
+      {
+        "heading": "Where and how to press",
+        "body": [
+          "Press the string with the **tip** of your finger, just behind the fret wire (on the headstock side), not in the middle of the space between frets and never on top of the wire. Right behind the fret, very little pressure gives a clean note. Further back you need to squeeze much harder, and that is where buzzing comes from.",
+          "Keep your thumb on the back of the neck, roughly behind your 2nd finger, with the palm not touching the neck. Your knuckles should be curved so each finger lands like a hammer, from above. Flat fingers touch the strings next to them and mute them.",
+          "Use the least pressure that gives a clear note. Try this: fret a note, pluck it, and slowly lighten your grip until it buzzes, then add just a little pressure back. That amount is all you ever need. Sore fingertips are normal for the first couple of weeks; the skin toughens with short, regular practice."
+        ]
+      },
+      {
+        "heading": "One finger per fret",
+        "body": [
+          "In the first position, each finger looks after one fret: finger 1 for fret 1, finger 2 for fret 2, finger 3 for fret 3 and finger 4 for fret 4. This keeps your hand still while your fingers move, which is the basis of accurate, fast playing later on.",
+          "Leave fingers hovering close to the strings when they are not pressing. A finger that flies 3 cm away has to travel 3 cm back, and that delay is what makes playing sound uneven."
+        ]
+      },
+      {
+        "heading": "Your first notes: E, F, G on the high e and B, C, D on the B string",
+        "body": [
+          "Each fret raises a note by the smallest step in Western music, called a **semitone** (or half step). On the high e string, open is E, fret 1 is F and fret 3 is G. On the B string, open is B, fret 1 is C and fret 3 is D.",
+          "Why is F only one fret above E, but G two frets above F? In the musical alphabet (A B C D E F G) most neighbouring letters are two frets apart, but **B–C** and **E–F** are only one fret apart. That single fact will explain a lot of the fretboard later.",
+          "With just these six notes you can already play a real melody: Ode to Joy by Beethoven, shown in the tab below. Use finger 1 for fret 1 and finger 3 for fret 3."
+        ],
+        "diagrams": [
+          {
+            "type": "fretboard",
+            "title": "Your first six notes",
+            "startFret": 0,
+            "fretCount": 4,
+            "notes": [
+              {
+                "s": 1,
+                "f": 0,
+                "l": "E"
+              },
+              {
+                "s": 1,
+                "f": 1,
+                "l": "F"
+              },
+              {
+                "s": 1,
+                "f": 3,
+                "l": "G"
+              },
+              {
+                "s": 2,
+                "f": 0,
+                "l": "B"
+              },
+              {
+                "s": 2,
+                "f": 1,
+                "l": "C"
+              },
+              {
+                "s": 2,
+                "f": 3,
+                "l": "D"
+              }
+            ]
+          },
+          {
+            "type": "tab",
+            "title": "Ode to Joy (Beethoven) – opening phrase",
+            "lines": [
+              "e|-0-0-1-3-|-3-1-0---|-------0-|-0-------|",
+              "B|---------|-------3-|-1-1-3---|-----3-3-|",
+              "G|---------|---------|---------|---------|",
+              "D|---------|---------|---------|---------|",
+              "A|---------|---------|---------|---------|",
+              "E|---------|---------|---------|---------|"
+            ]
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "Buzz finder",
+        "description": "On each string, fret 1st, 2nd, 3rd and 4th fret one at a time and pluck. If a note buzzes, move the fingertip closer to the fret and arch the finger more. Done when every note on every string in frets 1–4 rings clearly.",
+        "minutes": 4
+      },
+      {
+        "title": "The spider (1-2-3-4)",
+        "description": "Play frets 1, 2, 3, 4 with fingers 1, 2, 3, 4 on the low E string, then the A string, all the way to the high e, one note per click. Keep each finger down until you need it elsewhere. Done when it's clean, with no buzzes or missed notes, at 60 BPM.",
+        "startBpm": 40,
+        "targetBpm": 60,
+        "minutes": 5,
+        "diagram": {
+          "type": "tab",
+          "title": "Spider exercise (continue on every string)",
+          "lines": [
+            "e|---------|---------|---------|---------|",
+            "B|---------|---------|---------|---------|",
+            "G|---------|---------|---------|-1-2-3-4-|",
+            "D|---------|---------|-1-2-3-4-|---------|",
+            "A|---------|-1-2-3-4-|---------|---------|",
+            "E|-1-2-3-4-|---------|---------|---------|"
+          ]
+        }
+      },
+      {
+        "title": "Ode to Joy",
+        "description": "Play the Ode to Joy phrase from the tab, one note per click, saying the note names aloud the first few times. Done when you can play it from memory, without stopping, at 70 BPM.",
+        "startBpm": 50,
+        "targetBpm": 70,
+        "minutes": 5
+      }
+    ],
+    "routine": [
+      {
+        "label": "Warm-up",
+        "minutes": 3,
+        "task": "Buzz finder on two strings: find the lightest pressure that still gives a clean note."
+      },
+      {
+        "label": "Technique",
+        "minutes": 5,
+        "task": "Spider exercise with the metronome; raise the tempo by 5 BPM only after two clean runs."
+      },
+      {
+        "label": "Melody",
+        "minutes": 5,
+        "task": "Ode to Joy, then the Smoke on the Water single-string riff."
+      },
+      {
+        "label": "Review",
+        "minutes": 2,
+        "task": "Tune up with a tuner and check the B string by ear (Stage 2)."
+      }
+    ],
+    "song": {
+      "title": "Smoke on the Water",
+      "artist": "Deep Purple",
+      "why": "The legendary riff works as a single-line melody on one string, using only the open string and three fretted notes. It trains exactly this stage's skills: clean fingertip fretting and moving between frets in time.",
+      "tip": "Play it on the G string, using fingers 1 and 3 for the lower frets and finger 4 for the highest one, so your hand never has to shift."
+    },
+    "mistakes": [
+      {
+        "mistake": "Pressing in the middle of the fret space and getting buzz.",
+        "fix": "Slide the fingertip forward until it almost touches the fret wire. You will need far less pressure."
+      },
+      {
+        "mistake": "Flat fingers muting the string below.",
+        "fix": "Arch the knuckles and come down on the very tip. Trim your fretting-hand nails short."
+      },
+      {
+        "mistake": "Thumb wrapped high over the neck while learning single notes.",
+        "fix": "For now, keep the thumb pad on the back of the neck behind finger 2. This frees the fingers to reach."
+      },
+      {
+        "mistake": "Squeezing harder to fix every problem.",
+        "fix": "Buzz is almost always a position problem, not a strength problem. Fix where you press before pressing harder."
+      }
+    ],
+    "review": "Play the spider on all six strings at 60 BPM, then Ode to Joy from memory.",
+    "quiz": [
+      {
+        "question": "Where should your fingertip press the string?",
+        "options": [
+          "Exactly on top of the fret wire",
+          "In the middle of the space between two frets",
+          "Just behind the fret wire, on the headstock side"
+        ],
+        "answer": 2,
+        "explain": "Right behind the fret, the string meets the fret with minimal pressure, giving a clean note without buzz."
+      },
+      {
+        "question": "Which pairs of natural notes are only one fret apart?",
+        "options": [
+          "B–C and E–F",
+          "A–B and D–E",
+          "C–D and G–A"
+        ],
+        "answer": 0,
+        "explain": "In the musical alphabet only B–C and E–F are a semitone (one fret) apart; all other neighbouring letters are two frets apart."
+      },
+      {
+        "question": "What is the note at the 3rd fret of the B string?",
+        "options": [
+          "C",
+          "D",
+          "E",
+          "G"
+        ],
+        "answer": 1,
+        "explain": "Open B, fret 1 = C (B–C is one fret), fret 3 = D (C to D is two frets)."
+      },
+      {
+        "question": "Why use \"one finger per fret\"?",
+        "options": [
+          "It makes notes louder",
+          "It keeps the hand still so the fingers can move accurately",
+          "It is only for advanced players"
+        ],
+        "answer": 1,
+        "explain": "Assigning each finger a fret means the hand stays in place and fingers make short, consistent movements."
+      }
+    ]
+  },
+  {
+    "stage": 4,
+    "slug": "reading-tabs-and-chord-diagrams",
+    "title": "Reading Tabs & Chord Diagrams",
+    "focus": "Foundations",
+    "tagline": "Crack the two visual languages guitarists use everywhere, so you can learn almost anything from a page or screen.",
+    "estimatedTime": "3–5 days",
+    "dailyMinutes": 15,
+    "goals": [
+      "Read a six-line tab: identify the string and fret for every number, including stacked notes played together.",
+      "Read a chord diagram: strings, frets, finger numbers, open (O) and muted (X) strings.",
+      "Sight-read and play a short original tab riff at 70 BPM without stopping.",
+      "Form any chord from a diagram in under 10 seconds without help."
+    ],
+    "theory": [
+      {
+        "heading": "How tab works",
+        "body": [
+          "Tablature (**tab**) is a map of the fretboard turned on its side. There are six lines, one per string. The **top line is the thin high e string** and the bottom line is the thick low E. This catches many beginners out, because it's the opposite of how the strings look when you glance down at your guitar. Think of it as the view you'd have if the guitar lay face-up on your lap.",
+          "A number on a line tells you which fret to press on that string; 0 means play it open. You read left to right, like text. Numbers stacked vertically are played at the same time. Vertical bar lines divide the music into bars (measures), which helps you keep your place.",
+          "Plain tab tells you where to play but usually not exactly when. That's why you combine it with listening to the recording, or with rhythm notation, which you will learn in Stage 11."
+        ]
+      },
+      {
+        "heading": "How chord diagrams work",
+        "body": [
+          "A chord diagram is the fretboard standing upright, facing you. Vertical lines are strings, with the low E on the **left** and the high e on the **right**. Horizontal lines are frets, and the thick line at the top is the nut. Dots show where to press; the number in or under a dot tells you which finger to use.",
+          "Above the nut, an **O** means play that string open, and an **X** means do not play it (or mute it). Getting the X strings right matters as much as the dots: an extra low string can make a chord sound muddy or wrong.",
+          "Below is E minor, a two-finger chord, as an example. Read it: low E open, A string 2nd fret (finger 2), D string 2nd fret (finger 3), and the G, B and high e strings open. You'll study it properly in Stage 8; for now it's reading practice."
+        ],
+        "diagrams": [
+          {
+            "type": "chord",
+            "chord": "Em"
+          }
+        ]
+      },
+      {
+        "heading": "Reading tab: worked example",
+        "body": [
+          "In the riff below, bar 1 walks up the A string from open to fret 3 and back to fret 2. Bar 2 begins with two numbers stacked on top of each other: a 2 on the A-string line and a 2 on the D-string line. Fret both (fingers 2 and 3 work well) and strike them together. Then comes the open D string, then fret 3 on the low E. Checking which line each number sits on is the whole skill.",
+          "Read slowly the first time: say \"string, fret\" for each column (\"A, open… A, two… A, three\"), then play it."
+        ],
+        "diagrams": [
+          {
+            "type": "tab",
+            "title": "Original reading riff",
+            "lines": [
+              "e|---------|---------|---------|---|",
+              "B|---------|---------|---------|---|",
+              "G|---------|---------|---------|---|",
+              "D|---------|-2-2-0---|---------|---|",
+              "A|-0-2-3-2-|-2-2-----|-----0-2-|-0-|",
+              "E|---------|-------3-|-0-3-----|-0-|"
+            ]
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "Say it, then play it",
+        "description": "Go through the reading riff column by column, saying the string name and fret number aloud before you play each note. Then play it with the metronome, one note per click. Done when you play the whole riff without stopping at 70 BPM.",
+        "startBpm": 50,
+        "targetBpm": 70,
+        "minutes": 5
+      },
+      {
+        "title": "Write your own tab",
+        "description": "Take the Ode to Joy phrase from Stage 3 and write it out by hand as tab, then check it against the original. Then write a 4-note idea of your own and play it back. Done when your hand-written Ode to Joy matches note for note.",
+        "minutes": 4
+      },
+      {
+        "title": "Diagram to fingers",
+        "description": "Look at the E minor diagram, then look away and form the chord. Strum and check every string rings. Repeat with the diagram hidden. Done when you can go from reading the diagram to a clean chord in under 10 seconds, five times in a row.",
+        "minutes": 4,
+        "diagram": {
+          "type": "chord",
+          "chord": "Em"
+        }
+      }
+    ],
+    "routine": [
+      {
+        "label": "Warm-up",
+        "minutes": 2,
+        "task": "Spider exercise on the top three strings."
+      },
+      {
+        "label": "Tab reading",
+        "minutes": 5,
+        "task": "Say-it-then-play-it on the reading riff with the metronome."
+      },
+      {
+        "label": "Diagrams",
+        "minutes": 4,
+        "task": "Form E minor from the diagram; then write one short tab of your own and play it."
+      },
+      {
+        "label": "Review",
+        "minutes": 4,
+        "task": "Play Ode to Joy from memory (Stage 3) and check tuning by ear (Stage 2)."
+      }
+    ],
+    "song": {
+      "title": "Sunshine of Your Love",
+      "artist": "Cream",
+      "why": "Its riff is a classic first \"real\" tab: single notes that move between two neighbouring strings and use higher fret numbers. Finding a tab of it and reading it note by note tests everything from this stage.",
+      "tip": "Before playing, scan the tab and circle the highest and lowest fret numbers. That tells you where on the neck your hand needs to sit."
+    },
+    "mistakes": [
+      {
+        "mistake": "Reading the tab upside down (treating the top line as the low E).",
+        "fix": "Remember: the top line is the thin string, the one closest to the floor. Say \"top line, thin string\" until it's automatic."
+      },
+      {
+        "mistake": "Playing stacked numbers one after another.",
+        "fix": "Anything stacked vertically is struck together. Fret all the notes first, then play them in one stroke."
+      },
+      {
+        "mistake": "Ignoring the X and O symbols on chord diagrams.",
+        "fix": "Before strumming, check the top of the diagram and decide where your strum will start."
+      },
+      {
+        "mistake": "Confusing finger numbers with fret numbers.",
+        "fix": "On diagrams, the position of the dot is the fret; the number on the dot is the finger. In tab, numbers are always frets."
+      }
+    ],
+    "review": "Read and play a short tab you have never seen before, saying string and fret aloud first.",
+    "quiz": [
+      {
+        "question": "In tab, the top line represents…",
+        "options": [
+          "the low E (6th) string",
+          "the high e (1st) string",
+          "the 1st fret"
+        ],
+        "answer": 1,
+        "explain": "Tab is laid out with the thinnest, highest string on top and the thickest at the bottom."
+      },
+      {
+        "question": "Two numbers stacked vertically in tab mean…",
+        "options": [
+          "play them at the same time",
+          "play the top one first",
+          "slide between them"
+        ],
+        "answer": 0,
+        "explain": "Vertically aligned numbers happen at the same moment, like a chord or a two-note shape."
+      },
+      {
+        "question": "On a chord diagram, an X above a string means…",
+        "options": [
+          "press that string at the 10th fret",
+          "play the string open",
+          "do not play that string"
+        ],
+        "answer": 2,
+        "explain": "X means mute or avoid that string; O means play it open."
+      },
+      {
+        "question": "A \"0\" on the A-string line of a tab means…",
+        "options": [
+          "skip the A string",
+          "play the A string open",
+          "use finger 0 (thumb)"
+        ],
+        "answer": 1,
+        "explain": "In tab, 0 means the open string, with no fret pressed."
+      }
+    ]
+  },
+  {
+    "stage": 5,
+    "slug": "first-open-chords-a-d-e",
+    "title": "First Open Chords: A, D & E",
+    "focus": "Chords",
+    "tagline": "Three chords, thousands of songs. Build A, D and E so every string rings clean.",
+    "estimatedTime": "1–2 weeks",
+    "dailyMinutes": 15,
+    "goals": [
+      "Form A, D and E from memory with every intended string ringing clearly.",
+      "Strum each chord starting from the correct string (A from the 5th, D from the 4th, E from the 6th).",
+      "Pass the \"string-by-string\" check on each chord: pluck strings one at a time with no buzzes or dead notes.",
+      "Form each chord from scratch in under 3 seconds."
+    ],
+    "theory": [
+      {
+        "heading": "What a chord is",
+        "body": [
+          "A **chord** is three or more notes sounding together. The simplest kind, a **major triad**, is built from three notes: a root (which names the chord), a third and a fifth. A major chord is made of the 1st, 3rd and 5th notes of its major scale. You don't need scales yet, but it helps to know that the many strings in a chord shape are just those three notes repeated in different octaves.",
+          "Take **E major**: its notes are E, G# and B. In the open shape the strings give, low to high, E – B – E – G# – B – E. Only three different letter names, six strings. That's why it sounds so full.",
+          "The lowest note of the strum should normally be the root. That's why each chord has a starting string: A starts on the open A string, D on the open D string, and E on the low E. Strumming extra low strings puts a different note in the bass and muddies the sound."
+        ]
+      },
+      {
+        "heading": "The three shapes",
+        "body": [
+          "**A major**: fingers 1, 2 and 3 line up on the 2nd fret of the D, G and B strings. Space is tight, so angle the fingers slightly; it's fine if finger 1 sits a little further from the fret. Strum from the open A string; the low E is not played.",
+          "**D major**: finger 1 on the G string 2nd fret, finger 3 on the B string 3rd fret, finger 2 on the high e 2nd fret. It forms a little triangle. Strum only the top four strings, starting from the open D.",
+          "**E major**: finger 1 on the G string 1st fret, fingers 2 and 3 on the 2nd fret of the A and D strings. All six strings ring."
+        ],
+        "diagrams": [
+          {
+            "type": "chord",
+            "chord": "A"
+          },
+          {
+            "type": "chord",
+            "chord": "D"
+          },
+          {
+            "type": "chord",
+            "chord": "E"
+          }
+        ]
+      },
+      {
+        "heading": "Getting every string to ring",
+        "body": [
+          "A chord is only as good as its worst string. After forming a shape, pluck each string from the bass upward. If one is muted, it's almost always because a neighbouring finger is lying against it. Arch that finger more, come down on the very tip, and check the thumb isn't pulling your hand flat.",
+          "Notice in D that the open high e is not part of the shape: finger 2 frets it. The most common D buzz is finger 3 touching the high e. Lifting the wrist slightly so fingers land from above fixes it."
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "String-by-string check",
+        "description": "Form A, pluck each string from the A string to the high e one at a time and listen. Fix any dead or buzzing note, then do the same for D and E. Done when all three chords pass with no fix needed on the first try.",
+        "minutes": 5
+      },
+      {
+        "title": "Form, strum, release",
+        "description": "Form a chord, strum once from the correct starting string, release completely (hand off the neck), and form it again. Rotate A, D, E. Done when each chord forms cleanly in under 3 seconds, ten times in a row.",
+        "minutes": 5
+      },
+      {
+        "title": "Four strums per chord",
+        "description": "Play four slow downstrokes on A, then four on D, then four on E, one strum per click. Take as long as you need to change for now; the goal is clean chords, not speed. Done when all twelve strums ring clearly at 60 BPM, even if you pause between chords.",
+        "startBpm": 50,
+        "targetBpm": 60,
+        "minutes": 5
+      }
+    ],
+    "routine": [
+      {
+        "label": "Warm-up",
+        "minutes": 2,
+        "task": "Spider exercise on the D, G and B strings to wake up the fingers you will use."
+      },
+      {
+        "label": "Chords",
+        "minutes": 6,
+        "task": "String-by-string check, then form-strum-release on A, D and E."
+      },
+      {
+        "label": "Song",
+        "minutes": 4,
+        "task": "Four strums per chord following the Three Little Birds chord order."
+      },
+      {
+        "label": "Review",
+        "minutes": 3,
+        "task": "Read and play the original reading riff from Stage 4."
+      }
+    ],
+    "song": {
+      "title": "Three Little Birds",
+      "artist": "Bob Marley & The Wailers",
+      "why": "The whole song uses only A, D and E. It's slow and relaxed, so you can focus on clean shapes rather than speed.",
+      "chords": [
+        "A",
+        "D",
+        "E"
+      ],
+      "tip": "Don't try the reggae off-beat rhythm yet. Strum simple downstrokes, one per beat, and let each chord ring."
+    },
+    "mistakes": [
+      {
+        "mistake": "Strumming all six strings on D or A.",
+        "fix": "Aim the pick at the root string: start from the open D for D, the open A for A. Practise hitting just those strings slowly."
+      },
+      {
+        "mistake": "Finger 3 on D touching the high e string.",
+        "fix": "Raise your wrist a little so the finger comes down vertically on its tip."
+      },
+      {
+        "mistake": "Cramming three fingers into the A shape so one is behind the others and buzzes.",
+        "fix": "Stagger the fingers diagonally, or try fingers 2-1-3 (middle on D, index on G, ring on B). Find what fits your hand."
+      },
+      {
+        "mistake": "Pressing so hard your hand aches after one minute.",
+        "fix": "Form the chord, strum, then slowly ease off until a note buzzes. Add back only enough pressure to clear it."
+      }
+    ],
+    "review": "Form A, D and E from memory and pluck each string one at a time to check they are clean.",
+    "quiz": [
+      {
+        "question": "Which string should your strum start from on a D major chord?",
+        "options": [
+          "The low E (6th) string",
+          "The A (5th) string",
+          "The open D (4th) string"
+        ],
+        "answer": 2,
+        "explain": "D major's root is the open D string. Starting there keeps the lowest note the root."
+      },
+      {
+        "question": "E major contains the notes E, G# and B. Why does it sound so full on six strings?",
+        "options": [
+          "Those three notes are repeated in different octaves across the strings",
+          "It contains six different notes",
+          "The open strings add extra harmony notes"
+        ],
+        "answer": 0,
+        "explain": "Low to high, open E gives E–B–E–G#–B–E: the same three notes repeated in different octaves."
+      },
+      {
+        "question": "One string in your A chord sounds dead. What's the most likely cause?",
+        "options": [
+          "The guitar needs new strings",
+          "A neighbouring finger is touching that string",
+          "You are pressing too lightly on every string"
+        ],
+        "answer": 1,
+        "explain": "Dead notes are usually caused by a finger lying against an adjacent string. Arch the finger and use the tip."
+      }
+    ]
+  },
+  {
+    "stage": 6,
+    "slug": "basic-strumming-downstrokes",
+    "title": "Basic Strumming: Downstrokes & a Steady Pulse",
+    "focus": "Rhythm",
+    "tagline": "Rhythm is what makes chords sound like music. Lock in a steady pulse with confident downstrokes.",
+    "estimatedTime": "1 week",
+    "dailyMinutes": 15,
+    "goals": [
+      "Strum steady quarter-note downstrokes with a metronome at 80 BPM for one minute without drifting.",
+      "Count \"1 2 3 4\" aloud while strumming, with the strum landing exactly on each number.",
+      "Accent beat 1 of each bar so the listener can hear where the bar starts.",
+      "Keep strumming in time through a chord change, even if the first strum after the change is not perfect."
+    ],
+    "theory": [
+      {
+        "heading": "The pulse: beats, bars and counting",
+        "body": [
+          "Nearly all popular music has a steady **pulse**, the beat you tap your foot to. Beats are grouped into **bars** (or measures), most commonly of four beats: \"1 2 3 4, 1 2 3 4\". Each beat lasts the same length of time. When you strum once on every beat you're playing **quarter notes**.",
+          "Tempo is measured in **BPM** (beats per minute). At 60 BPM a beat lasts exactly one second; at 120 BPM it lasts half a second. A metronome clicks on every beat so you can check yourself against a perfectly steady pulse.",
+          "Counting aloud may feel silly, but it locks your hands to the beat and tells you where you are in the bar. Professionals still count when learning a tricky part."
+        ]
+      },
+      {
+        "heading": "How to strum",
+        "body": [
+          "The motion comes mostly from the **forearm rotating** and a relaxed wrist, a bit like shaking water off your hand, with the elbow acting as a hinge. Strumming purely from the shoulder is stiff and tiring; strumming purely from the fingers is weak.",
+          "Hold the pick loosely enough that it gives a little as it brushes the strings. Strum through the strings, not at them: the pick should keep moving after the last string rather than stopping dead on it. Angle the pick slightly downward so it glides instead of catching.",
+          "Aim the stroke: for E, sweep all six strings; for A, start at the A string; for D, start at the D string. With practice your arm learns where each chord begins."
+        ]
+      },
+      {
+        "heading": "Never stop the beat",
+        "body": [
+          "The most important rule of rhythm guitar: **the beat does not wait for your fingers**. If a change isn't ready, strum whatever your hand is holding, even open strings, and keep going. A slightly messy chord in time sounds far better than a perfect chord a beat late.",
+          "This rule makes your practice honest. Changes that aren't ready will show up clearly, and you'll learn to prepare them earlier. Stage 7 attacks the changes themselves."
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "Muted pulse",
+        "description": "Lay your fretting hand lightly across the strings to mute them, and strum muted downstrokes with the metronome, counting \"1 2 3 4\" aloud. Accent beat 1 slightly. Done when you can do one minute at 80 BPM with every strum landing on the click.",
+        "startBpm": 60,
+        "targetBpm": 80,
+        "minutes": 4
+      },
+      {
+        "title": "One chord, steady strums",
+        "description": "Hold E and play four downstrokes per bar for eight bars, counting aloud. Repeat with A and D, aiming the strum at the right starting string. Done when you play eight bars of each at 80 BPM with no drift and no stray bass strings.",
+        "startBpm": 60,
+        "targetBpm": 80,
+        "minutes": 5,
+        "diagram": {
+          "type": "chord",
+          "chord": "E"
+        }
+      },
+      {
+        "title": "Change without stopping",
+        "description": "Play two bars of A, two bars of D, two bars of E, two bars of A, four downstrokes per bar, looping. On the 4th beat of each changing bar, start lifting your fingers early. Done when you loop the sequence three times at 70 BPM without the strumming hand ever stopping.",
+        "startBpm": 50,
+        "targetBpm": 70,
+        "minutes": 4
+      }
+    ],
+    "routine": [
+      {
+        "label": "Warm-up",
+        "minutes": 2,
+        "task": "Muted pulse with the metronome, counting aloud."
+      },
+      {
+        "label": "Strumming",
+        "minutes": 5,
+        "task": "Eight bars each of E, A and D in steady downstrokes."
+      },
+      {
+        "label": "Song",
+        "minutes": 5,
+        "task": "Wild Thing with four downstrokes per bar, never stopping the beat."
+      },
+      {
+        "label": "Review",
+        "minutes": 3,
+        "task": "String-by-string check on A, D and E (Stage 5)."
+      }
+    ],
+    "song": {
+      "title": "Wild Thing",
+      "artist": "The Troggs",
+      "why": "Built from A, D and E with a bold, simple feel. Strong downstrokes in a steady pulse are exactly what it needs.",
+      "chords": [
+        "A",
+        "D",
+        "E"
+      ],
+      "tip": "Play along with the recording and count the bars aloud. If a change isn't ready, keep strumming and catch up on the next beat."
+    },
+    "mistakes": [
+      {
+        "mistake": "Speeding up during easy bars and slowing down at changes.",
+        "fix": "Use the metronome every time and count aloud. If you drift, lower the tempo by 10 BPM."
+      },
+      {
+        "mistake": "Stopping the strum to fix a chord.",
+        "fix": "Keep the arm moving no matter what. Fix the chord on the next beat, not by pausing."
+      },
+      {
+        "mistake": "Stiff arm strumming from the shoulder.",
+        "fix": "Let the forearm rotate and the wrist stay loose. Practise the motion muted until it feels like shaking water off your hand."
+      },
+      {
+        "mistake": "Pick catching or flying out of the hand.",
+        "fix": "Show less pick tip and angle it slightly so it brushes rather than digs into the strings."
+      }
+    ],
+    "review": "Strum E, A and D, eight downstrokes each, at 80 BPM while counting aloud.",
+    "quiz": [
+      {
+        "question": "At 60 BPM, how long does each beat last?",
+        "options": [
+          "Half a second",
+          "One second",
+          "Two seconds"
+        ],
+        "answer": 1,
+        "explain": "60 beats per minute means one beat per second."
+      },
+      {
+        "question": "Your chord change isn't ready on beat 1. What should you do?",
+        "options": [
+          "Stop and wait until the chord is perfect",
+          "Keep strumming in time and fix the chord as soon as you can",
+          "Go back to the start of the song"
+        ],
+        "answer": 1,
+        "explain": "The beat never waits. Strumming in time with a messy chord sounds better than stopping."
+      },
+      {
+        "question": "Where should most of the strumming motion come from?",
+        "options": [
+          "Forearm rotation with a relaxed wrist",
+          "The shoulder only",
+          "The fingers flicking the pick"
+        ],
+        "answer": 0,
+        "explain": "Forearm rotation with a loose wrist is efficient and easy to sustain; shoulder-only strumming is stiff."
+      },
+      {
+        "question": "Why accent beat 1?",
+        "options": [
+          "It makes the guitar louder overall",
+          "It marks the start of the bar so you and listeners stay oriented",
+          "Beat 1 is always a chord change"
+        ],
+        "answer": 1,
+        "explain": "A slight accent on beat 1 marks where the bar begins, helping you keep your place."
+      }
+    ]
+  },
+  {
+    "stage": 7,
+    "slug": "chord-changes-one-minute-changes",
+    "title": "Chord Changes: One-Minute Changes",
+    "focus": "Chords",
+    "tagline": "The single most effective drill for smooth changes: one minute, two chords, and a number you can beat every day.",
+    "estimatedTime": "1–2 weeks",
+    "dailyMinutes": 15,
+    "goals": [
+      "Reach 30 clean changes in one minute for A↔D, D↔E and A↔E.",
+      "Keep a written log of your one-minute scores and beat your best at least twice a week.",
+      "Use the guide-finger on the B string to make A↔D smoother.",
+      "Play a four-bar A–D–E–A progression at 80 BPM with no gaps at the changes."
+    ],
+    "theory": [
+      {
+        "heading": "Why changes, not chords, are the bottleneck",
+        "body": [
+          "Most beginners can form A, D and E nicely but stall when switching. That's because a change is a separate skill: all fingers need to leave one shape and land together in another. Your hand needs many repetitions of each specific change before it can do it without thinking.",
+          "**One-minute changes** give you those repetitions in a measurable way. Set a timer for 60 seconds, switch back and forth between two chords, strum once on each chord to confirm it, and count how many changes you make. Write the number down. Tomorrow, beat it."
+        ],
+        "list": [
+          "Count only chords that you actually strum; speed comes from repetition, so don't worry if early scores are low.",
+          "Aim for 30 changes per minute as your first milestone and 60 as a long-term goal.",
+          "Do each pair you find hardest first, when your attention is fresh."
+        ]
+      },
+      {
+        "heading": "Move fingers as a unit and use guide fingers",
+        "body": [
+          "Lift all fingers together and land them together. Fingers that arrive one at a time create a gap in the sound. Picture the shape in the air between chords and drop it in as a single unit.",
+          "Look for a **guide finger**, a finger that stays on the same string between two chords. In A → D (using our fingerings), finger 3 sits on the B string 2nd fret in A and the B string 3rd fret in D. Keep it lightly touching the B string and slide it up one fret while the other fingers move. It guides the hand to the right place.",
+          "E → A is a shape shift: the E shape's fingers 2 and 3 sit on the A and D strings, while A uses fingers 1, 2 and 3 across D, G and B. Practise the movement slowly with your eyes closed so the hand learns it by feel."
+        ],
+        "diagrams": [
+          {
+            "type": "chord",
+            "chord": "A"
+          },
+          {
+            "type": "chord",
+            "chord": "D"
+          },
+          {
+            "type": "chord",
+            "chord": "E"
+          }
+        ]
+      },
+      {
+        "heading": "Change early: the \"last-beat\" release",
+        "body": [
+          "In a song, start leaving a chord a fraction early: on the last strum (or last half-beat) before the change, lift your fingers and play the open strings. This gives your hand time to arrive exactly on beat 1 of the new chord. Experienced players do this constantly, and the brief open strings are almost inaudible within a band."
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "One-minute changes",
+        "description": "Pick one pair (A↔D, D↔E or A↔E). Set a 60-second timer, switch between the two chords strumming once per chord, and count the changes. Log the score. Do two different pairs each day. Done when every pair reaches 30 clean changes in one minute.",
+        "minutes": 6
+      },
+      {
+        "title": "Guide-finger slide",
+        "description": "Form A, then move to D keeping finger 3 in light contact with the B string as it slides from fret 2 to fret 3. Go slowly, back and forth. Done when you can do 10 changes in a row with finger 3 never leaving the string.",
+        "minutes": 3
+      },
+      {
+        "title": "Progression in time",
+        "description": "Play A – D – E – A, one bar each, four downstrokes per bar, looping. Use the last-beat release before every change. Done when you can loop it four times at 80 BPM without any gap or stray strum.",
+        "startBpm": 60,
+        "targetBpm": 80,
+        "minutes": 3
+      }
+    ],
+    "routine": [
+      {
+        "label": "Changes",
+        "minutes": 6,
+        "task": "One-minute changes on your two weakest pairs; write the scores down."
+      },
+      {
+        "label": "Technique",
+        "minutes": 3,
+        "task": "Guide-finger slide between A and D."
+      },
+      {
+        "label": "Song",
+        "minutes": 3,
+        "task": "A–D–E–A progression or Johnny B. Goode chord changes with the metronome."
+      },
+      {
+        "label": "Review",
+        "minutes": 3,
+        "task": "Muted pulse and one chord in steady downstrokes at 80 BPM (Stage 6)."
+      }
+    ],
+    "song": {
+      "title": "Johnny B. Goode",
+      "artist": "Chuck Berry",
+      "why": "A 12-bar progression that can be played with A, D and E. The changes arrive on a fixed schedule, so it's a perfect test of whether your one-minute-change work holds up in time.",
+      "chords": [
+        "A",
+        "D",
+        "E"
+      ],
+      "tip": "Play it in A with steady downstrokes and slow it right down. Counting bars aloud (\"one-two-three-four, two-two-three-four…\") will tell you when each change is coming."
+    },
+    "mistakes": [
+      {
+        "mistake": "Fingers landing one at a time, leaving gaps between chords.",
+        "fix": "Practise \"air changes\": lift the shape off, hold it in the air for a second, and drop it as one unit."
+      },
+      {
+        "mistake": "Only practising the chords you already find easy.",
+        "fix": "Start every session with your worst pair. Your scores will tell you which one that is."
+      },
+      {
+        "mistake": "Counting sloppy chords in your score.",
+        "fix": "Only count a change if the strum is clean. A lower honest number improves faster than a high fake one."
+      },
+      {
+        "mistake": "Looking at the fretting hand every time.",
+        "fix": "Once a change is familiar, try it with eyes closed for a few reps. Your hand learns position by feel."
+      }
+    ],
+    "review": "Do one-minute changes on A↔E and compare your score to your best.",
+    "quiz": [
+      {
+        "question": "In one-minute changes, what do you count?",
+        "options": [
+          "Each clean change between the two chords",
+          "Only the strums on beat 1",
+          "The number of mistakes"
+        ],
+        "answer": 0,
+        "explain": "Count every change that lands cleanly with a strum. The score gives you a measurable target to beat."
+      },
+      {
+        "question": "Which finger can stay on the B string when changing between A and D (with the fingerings used here)?",
+        "options": [
+          "Finger 1",
+          "Finger 2",
+          "Finger 3"
+        ],
+        "answer": 2,
+        "explain": "Finger 3 plays the B string in both chords (fret 2 in A, fret 3 in D), so it can slide and guide the hand."
+      },
+      {
+        "question": "What is the \"last-beat release\"?",
+        "options": [
+          "Stopping for a beat before every change",
+          "Lifting off the old chord during the last strum before the change so you land on time",
+          "Strumming harder on beat 4"
+        ],
+        "answer": 1,
+        "explain": "Leaving the chord slightly early buys time so the new chord lands exactly on beat 1."
+      }
+    ]
+  },
+  {
+    "stage": 8,
+    "slug": "more-open-chords-g-c-em-am-dm",
+    "title": "More Open Chords: G, C, Em, Am & Dm",
+    "focus": "Chords",
+    "tagline": "Five new shapes complete the open-chord family and unlock most of the songs you know.",
+    "estimatedTime": "2 weeks",
+    "dailyMinutes": 20,
+    "goals": [
+      "Form G, C, Em, Am and Dm from memory with every intended string ringing.",
+      "Explain the difference between a major and a minor chord, and hear it.",
+      "Reach 30 one-minute changes on G↔C, Am↔C, Em↔Am and Am↔Dm.",
+      "Play Em – C – G – D in time at 80 BPM, four downstrokes per chord."
+    ],
+    "theory": [
+      {
+        "heading": "Major vs. minor: one note makes the mood",
+        "body": [
+          "A major chord has a root, a **major third** (four frets above the root) and a fifth. A minor chord lowers that third by one fret to a **minor third** (three frets above the root). That single fret is why major chords sound bright and settled while minor chords sound darker or sadder.",
+          "You can see it on your guitar. E major has a G# on the G string 1st fret. Lift that finger and the G string plays open G, which is the minor third: now you're playing E minor. Likewise A major vs. A minor: the B string moves from fret 2 (C#) to fret 1 (C), and D major vs. D minor: the high e moves from fret 2 (F#) to fret 1 (F).",
+          "Chord names show this: a capital letter alone (G, C) means major; an \"m\" (Em, Am, Dm) means minor."
+        ]
+      },
+      {
+        "heading": "The five new shapes",
+        "body": [
+          "**E minor**: fingers 2 and 3 on the 2nd fret of the A and D strings; strum all six. **A minor**: the E-major shape moved down one string set: finger 2 on D string fret 2, finger 3 on G string fret 2, finger 1 on B string fret 1; strum from the A string. **D minor**: finger 2 on G string fret 2, finger 3 on B string fret 3, finger 1 on high e fret 1; strum from the D string.",
+          "**C major**: finger 3 on A string fret 3, finger 2 on D string fret 2, finger 1 on B string fret 1; strum from the A string and keep the low E quiet. The open G and high e strings must ring, so keep fingers 2 and 3 arched.",
+          "**G major**: here shown with finger 2 on low E fret 3, finger 1 on A fret 2 and finger 3 on high e fret 3. Many teachers prefer fingers 3-2-4 instead (ring on low E, middle on A, pinky on high e), because it leaves finger 1 free and makes G → C much easier. Try both and choose; long-term, 3-2-4 pays off."
+        ],
+        "diagrams": [
+          {
+            "type": "chord",
+            "chord": "G"
+          },
+          {
+            "type": "chord",
+            "chord": "C"
+          },
+          {
+            "type": "chord",
+            "chord": "Em"
+          },
+          {
+            "type": "chord",
+            "chord": "Am"
+          },
+          {
+            "type": "chord",
+            "chord": "Dm"
+          }
+        ]
+      },
+      {
+        "heading": "Shortcuts between shapes",
+        "body": [
+          "Several of these chords share a shape. **E → Am**: keep the same finger shape and move the whole thing down one string set. **Em → Am**: fingers 2 and 3 each move down one string, and finger 1 joins on the B string. **Am → C**: fingers 1 and 2 stay exactly where they are; only finger 3 moves, from the G string 2nd fret to the A string 3rd fret.",
+          "Learning to spot these \"stay\" and \"slide\" fingers is the habit that makes every new chord change easier for the rest of your playing life."
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "Major/minor pairs",
+        "description": "Alternate E → Em, A → Am, D → Dm, strumming twice on each. Listen to the mood change and notice which single finger moves. Done when you can name which note changes in each pair without looking at a diagram.",
+        "minutes": 3
+      },
+      {
+        "title": "One-minute changes: new pairs",
+        "description": "Run one-minute changes on G↔C, Am↔C, Em↔Am and Am↔Dm. Log every score. Done when all four pairs reach 30 in one minute.",
+        "minutes": 8
+      },
+      {
+        "title": "Em – C – G – D loop",
+        "description": "Play Em, C, G, D, one bar each, four downstrokes per bar, looping. Use the last-beat release. Done when you play it four times through at 80 BPM with every change on time.",
+        "startBpm": 60,
+        "targetBpm": 80,
+        "minutes": 5
+      }
+    ],
+    "routine": [
+      {
+        "label": "Warm-up",
+        "minutes": 2,
+        "task": "Form each of the five new chords once and do a string-by-string check."
+      },
+      {
+        "label": "Changes",
+        "minutes": 8,
+        "task": "One-minute changes on two of the new pairs, rotating daily."
+      },
+      {
+        "label": "Song",
+        "minutes": 6,
+        "task": "Em – C – G – D loop, then play along with Zombie."
+      },
+      {
+        "label": "Review",
+        "minutes": 4,
+        "task": "One-minute changes on A↔D and D↔E (Stage 7)."
+      }
+    ],
+    "song": {
+      "title": "Zombie",
+      "artist": "The Cranberries",
+      "why": "The whole song loops Em, C, G and D, combining three of your new chords with D from Stage 5. Constant repetition makes it ideal for building the G → D and Em → C changes.",
+      "chords": [
+        "Em",
+        "C",
+        "G",
+        "D"
+      ],
+      "tip": "Play steady downstrokes, four per chord. Watch the C chord: keep the low E string quiet by aiming your strum at the A string."
+    },
+    "mistakes": [
+      {
+        "mistake": "Strumming the low E string on C, Am or Dm.",
+        "fix": "Aim the start of the strum: A string for C and Am, D string for Dm. On C you can also let the tip of finger 3 lightly touch the low E to mute it."
+      },
+      {
+        "mistake": "Finger 2 on C muting the open G string.",
+        "fix": "Arch finger 2 and keep the wrist slightly forward so it lands on the tip. Pluck the G string alone to check."
+      },
+      {
+        "mistake": "G chord fingers leaning on the neighbouring D or B strings and muting them.",
+        "fix": "Fingertips only. If G stays crowded, try the 3-2-4 fingering."
+      },
+      {
+        "mistake": "Learning all five chords at once and none of them well.",
+        "fix": "Start with Em and Am (easiest), then C, then G and Dm. Add a chord only when the previous one passes the string-by-string check."
+      }
+    ],
+    "review": "Play Em – Am – C – G – Dm, two strums each, and check every chord string by string.",
+    "quiz": [
+      {
+        "question": "What is the only difference between a major and a minor chord?",
+        "options": [
+          "The minor chord has an extra note",
+          "The third is lowered by one fret (a semitone)",
+          "The root note changes",
+          "The fifth is lowered by one fret"
+        ],
+        "answer": 1,
+        "explain": "Major has a major third; minor lowers it one fret to a minor third. Root and fifth stay the same."
+      },
+      {
+        "question": "Changing from Am to C, which fingers can stay where they are?",
+        "options": [
+          "Fingers 1 and 2",
+          "Fingers 2 and 3",
+          "None of them"
+        ],
+        "answer": 0,
+        "explain": "Finger 1 (B string fret 1) and finger 2 (D string fret 2) are common to both; only finger 3 moves to the A string 3rd fret."
+      },
+      {
+        "question": "Which string should a C major strum start from?",
+        "options": [
+          "Low E",
+          "A",
+          "D",
+          "G"
+        ],
+        "answer": 1,
+        "explain": "C's root is on the A string 3rd fret, so start the strum there and keep the low E silent."
+      },
+      {
+        "question": "Lift finger 1 off an E major chord. What chord do you get?",
+        "options": [
+          "E minor",
+          "A minor",
+          "E7"
+        ],
+        "answer": 0,
+        "explain": "Finger 1 frets G#, the major third. With it lifted, the open G (the minor third) sounds, giving E minor."
+      }
+    ]
+  },
+  {
+    "stage": 9,
+    "slug": "your-first-songs",
+    "title": "Your First Songs",
+    "focus": "Chords",
+    "tagline": "Put chords, changes and rhythm together and play complete songs from start to finish.",
+    "estimatedTime": "2 weeks",
+    "dailyMinutes": 20,
+    "goals": [
+      "Read a chord chart with bar lines and slashes and play it in time.",
+      "Play two complete songs from start to finish without stopping, using only chords you know.",
+      "Map a song's structure (intro, verse, chorus, bridge) before learning it.",
+      "Play along with a recording for a full song, staying in time even after a mistake."
+    ],
+    "theory": [
+      {
+        "heading": "Reading a chord chart",
+        "body": [
+          "Most song sheets you'll find are **chord charts**: chord names placed over bars, often with slashes for beats. \"| G / / / | D / / / |\" means one bar of G and one bar of D, with each slash (or the chord name itself) representing one beat. A bar like \"| Am / C / |\" means two beats of Am and two of C.",
+          "Lyric sheets with chords written above words are less precise: the chord changes on the syllable it sits above, but you have to work out the timing by listening. That's why it helps to count bars while listening to the recording before you play.",
+          "Repeat signs and section labels save space. Look for \"x2\", \"x4\" or the symbols \"|:\" and \":|\", which mean play the section between them again."
+        ]
+      },
+      {
+        "heading": "Song structure: learn in sections",
+        "body": [
+          "Songs are built from repeating sections: an **intro**, **verses** (same music, new words), a **chorus** (the main hook, which repeats with the same words), and sometimes a **bridge** that appears once for contrast. Many pop songs use only two or three different chord progressions in total.",
+          "Before playing, write the song's map on paper: \"Intro (4 bars) – Verse – Chorus – Verse – Chorus – Bridge – Chorus x2\". Then learn each different section separately. Once you can play each section, the whole song is just the map.",
+          "The hardest change in a song decides how fast you can play it. Find it, and give it its own one-minute-changes drill."
+        ]
+      },
+      {
+        "heading": "Playing along: the band never stops",
+        "body": [
+          "Playing with a recording is very different from playing alone. The song keeps going whether you're ready or not, which is exactly the skill you need. If you lose your place, stop strumming, listen for the next section start (often a chorus) and jump back in.",
+          "Practice versions in your own time can be slow and simplified: strum once per bar, then twice, then four downstrokes. Keep the chord changes in the right places and you're playing the song."
+        ],
+        "diagrams": [
+          {
+            "type": "chord",
+            "chord": "G"
+          },
+          {
+            "type": "chord",
+            "chord": "D"
+          },
+          {
+            "type": "chord",
+            "chord": "Am"
+          },
+          {
+            "type": "chord",
+            "chord": "C"
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "Map and chart",
+        "description": "Listen to Knockin' on Heaven's Door twice. Write the section map and a chord chart with one chord name per bar. Check it against a published chord sheet. Done when your map and chart match the recording.",
+        "minutes": 5
+      },
+      {
+        "title": "Section by section",
+        "description": "Play the verse progression G – D – Am, then G – D – C, four downstrokes per chord (two bars each where the recording does), looping with the metronome. Done when you loop each progression four times at 70 BPM with no gaps.",
+        "startBpm": 50,
+        "targetBpm": 70,
+        "minutes": 6
+      },
+      {
+        "title": "Full play-along",
+        "description": "Play the whole song along with the recording. If you get lost, stop, listen for the next section and rejoin. Done when you get from the first chord to the last without stopping.",
+        "minutes": 5
+      }
+    ],
+    "routine": [
+      {
+        "label": "Warm-up",
+        "minutes": 3,
+        "task": "One-minute changes on the hardest change in today's song."
+      },
+      {
+        "label": "Sections",
+        "minutes": 6,
+        "task": "Loop each song section with the metronome until it's smooth."
+      },
+      {
+        "label": "Song",
+        "minutes": 7,
+        "task": "Full play-through, alone and then with the recording."
+      },
+      {
+        "label": "Review",
+        "minutes": 4,
+        "task": "Play Zombie's Em – C – G – D loop (Stage 8) and Three Little Birds (Stage 5)."
+      }
+    ],
+    "song": {
+      "title": "Knockin' on Heaven's Door",
+      "artist": "Bob Dylan",
+      "why": "Two short progressions (G–D–Am and G–D–C) repeat through the whole song at a relaxed tempo. It's the classic first complete song and tests reading a chart, changing on time and playing to the end.",
+      "chords": [
+        "G",
+        "D",
+        "Am",
+        "C"
+      ],
+      "tip": "G → D is the change to drill. Try the common G variation that also frets the B string at the 3rd fret (fingers 2 and 1 on the bass strings, 3 on the B string, 4 on the high e): finger 3 then stays put on the B string 3rd fret going into D."
+    },
+    "mistakes": [
+      {
+        "mistake": "Starting from the top every time you make a mistake.",
+        "fix": "Practise the problem bars in isolation, then put them back in context. Run-throughs are for testing, not for learning."
+      },
+      {
+        "mistake": "Learning from lyric sheets without listening.",
+        "fix": "Count bars against the recording and write chord-per-bar charts. Timing matters as much as the chord names."
+      },
+      {
+        "mistake": "Picking songs with chords you don't know yet.",
+        "fix": "Stick to songs using A, D, E, G, C, Em, Am and Dm for now. There are hundreds; your options grow every stage."
+      },
+      {
+        "mistake": "Stopping dead when you lose your place with the recording.",
+        "fix": "Keep listening, find the next chorus or section start and rejoin. That recovery is a skill in itself."
+      }
+    ],
+    "review": "Play Knockin' on Heaven's Door from start to finish along with the recording.",
+    "quiz": [
+      {
+        "question": "In the chart \"| Am / C / |\", how long does each chord last in 4/4?",
+        "options": [
+          "One beat each",
+          "Two beats each",
+          "Four beats each"
+        ],
+        "answer": 1,
+        "explain": "The bar has four beats: Am plus one slash (2 beats), then C plus one slash (2 beats)."
+      },
+      {
+        "question": "Which section usually repeats with the same words each time?",
+        "options": [
+          "The verse",
+          "The bridge",
+          "The chorus"
+        ],
+        "answer": 2,
+        "explain": "The chorus is the repeating hook; verses usually share music but change words; a bridge often appears once."
+      },
+      {
+        "question": "You lose your place while playing along with a recording. Best move?",
+        "options": [
+          "Stop, listen for the next section start and rejoin",
+          "Restart the recording from the beginning",
+          "Strum faster to catch up"
+        ],
+        "answer": 0,
+        "explain": "Rejoining at the next section keeps you playing with the music, which is the skill you're training."
+      }
+    ]
+  },
+  {
+    "stage": 10,
+    "slug": "strumming-patterns-eighth-notes",
+    "title": "Strumming Patterns: Eighth Notes & Down-Up",
+    "focus": "Rhythm",
+    "tagline": "Add upstrokes and a constant down-up motion and your strumming suddenly starts to groove.",
+    "estimatedTime": "2 weeks",
+    "dailyMinutes": 20,
+    "goals": [
+      "Strum steady eighth notes (down-up) counting \"1 & 2 & 3 & 4 &\" at 80 BPM for one minute.",
+      "Keep the arm moving constantly, missing the strings on purpose for silent strums.",
+      "Play the pattern D – D U – U D U cleanly at 80 BPM on one chord.",
+      "Play the pattern through G – C – D – Em changes at 70 BPM without breaking the motion."
+    ],
+    "theory": [
+      {
+        "heading": "Eighth notes: two strums per beat",
+        "body": [
+          "In Stage 6 you strummed once per beat, playing quarter notes. Split each beat in half and you get **eighth notes**: two per beat, eight per bar of 4/4. Count them \"1 & 2 & 3 & 4 &\". Numbers are the beats; the \"&\"s are the halfway points between them.",
+          "The rule that makes strumming easy: **downstrokes on the numbers, upstrokes on the \"&\"s**. Your arm moves down on every beat and up between beats, like a pendulum. Upstrokes usually catch only the top three or four strings, which is fine; they add a lighter, brighter sound."
+        ]
+      },
+      {
+        "heading": "Constant motion and \"ghost\" strums",
+        "body": [
+          "Strumming patterns are made by keeping that pendulum going all the time and choosing when to actually hit the strings. When you skip a strum, your arm still moves, it simply misses the strings, a so-called **ghost strum** or missed strum. Because the arm never stops, your timing stays locked even when the pattern has gaps.",
+          "This is why patterns become easy once the motion is automatic. You aren't remembering a sequence of downs and ups; you are keeping time and leaving some strums out."
+        ]
+      },
+      {
+        "heading": "The all-purpose pattern: D – D U – U D U",
+        "body": [
+          "This pattern fits a huge number of songs. Counted over one bar it is:",
+          "Beat 1 is a down; beat 2 a down then an up on \"2 &\"; beat 3 is a ghost (arm goes down but misses); \"3 &\" is an up; beat 4 is a down and \"4 &\" an up. Say it as \"Down, down-up, -up, down-up\".",
+          "The missing downstroke on beat 3 is what gives it lift. Many beginners stop their arm there; keep it moving so the up on \"3 &\" lands in time."
+        ],
+        "list": [
+          "Count:  1   2 &   3 &   4 &  (all eighth-note positions: 1 & 2 & 3 & 4 &)",
+          "Strum:  D   D U   – U   D U",
+          "Arm:    ↓ ↑ ↓ ↑ ↓ ↑ ↓ ↑ – the arm never stops"
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "Eighth-note pendulum",
+        "description": "Muted strings, then on an Em chord: strum straight eighths (D U D U…) counting \"1 & 2 & 3 & 4 &\" aloud. Done when you play one minute at 80 BPM with even volume between down and up strokes.",
+        "startBpm": 60,
+        "targetBpm": 80,
+        "minutes": 4,
+        "diagram": {
+          "type": "chord",
+          "chord": "Em"
+        }
+      },
+      {
+        "title": "Ghost-strum drill",
+        "description": "Keep the pendulum going on one chord and miss the strings on beat 3 only, then on beat 1 only, then on every downstroke (just upstrokes sounding). Done when each variation stays in time for 8 bars at 70 BPM.",
+        "startBpm": 50,
+        "targetBpm": 70,
+        "minutes": 4
+      },
+      {
+        "title": "The D – D U – U D U pattern through changes",
+        "description": "Play the pattern on G for four bars, then one bar each of G, C, D, Em, looping. Use the \"4 &\" upstroke as your release to start the change. Done when you play the loop four times at 70 BPM without the arm stopping.",
+        "startBpm": 50,
+        "targetBpm": 70,
+        "minutes": 7
+      }
+    ],
+    "routine": [
+      {
+        "label": "Warm-up",
+        "minutes": 3,
+        "task": "Eighth-note pendulum on muted strings, counting aloud."
+      },
+      {
+        "label": "Rhythm",
+        "minutes": 6,
+        "task": "Ghost-strum drill, then the D – D U – U D U pattern on one chord."
+      },
+      {
+        "label": "Song",
+        "minutes": 7,
+        "task": "The pattern through G – C – D – Em, then Brown Eyed Girl at a comfortable tempo."
+      },
+      {
+        "label": "Review",
+        "minutes": 4,
+        "task": "One-minute changes on G↔C and Am↔Dm (Stage 8)."
+      }
+    ],
+    "song": {
+      "title": "Brown Eyed Girl",
+      "artist": "Van Morrison",
+      "why": "A bright, steady eighth-note groove over G, C, D and Em. The D – D U – U D U pattern fits the verses, and the arm must keep moving through frequent changes.",
+      "chords": [
+        "G",
+        "C",
+        "D",
+        "Em"
+      ],
+      "tip": "Learn the strumming at half speed on a single chord first; then add changes. The famous intro riff can wait; focus on the rhythm part."
+    },
+    "mistakes": [
+      {
+        "mistake": "Stopping the arm on missed strums, so the next upstroke is late.",
+        "fix": "Keep the pendulum moving and practise the ghost-strum drill with muted strings until it's automatic."
+      },
+      {
+        "mistake": "Upstrokes much louder than downstrokes, or vice versa.",
+        "fix": "Upstrokes can be lighter, but should be clearly audible. Loosen the pick grip slightly so the pick glides on the way up."
+      },
+      {
+        "mistake": "Strumming downs on the \"&\" because the pattern was memorised as a list.",
+        "fix": "Count aloud and check the rule: numbers = down, \"&\" = up. If an \"&\" ever gets a downstroke, slow down."
+      },
+      {
+        "mistake": "Stiff wrist making eighth notes tiring.",
+        "fix": "Reduce the size of the motion; at faster tempos the strum gets smaller, not harder."
+      }
+    ],
+    "review": "Play D – D U – U D U on G – C – D – Em at 70 BPM for four loops.",
+    "quiz": [
+      {
+        "question": "When strumming eighth notes, which strokes go on the \"&\" counts?",
+        "options": [
+          "Downstrokes",
+          "Upstrokes",
+          "Either; it doesn't matter"
+        ],
+        "answer": 1,
+        "explain": "Down on the numbers, up on the \"&\"s. This keeps the arm moving like a pendulum and the timing steady."
+      },
+      {
+        "question": "What is a ghost (missed) strum?",
+        "options": [
+          "A very quiet strum on muted strings",
+          "Moving the arm through the strum motion without hitting the strings",
+          "Strumming with no pick"
+        ],
+        "answer": 1,
+        "explain": "The arm keeps its down-up motion but misses the strings, keeping your timing intact."
+      },
+      {
+        "question": "In D – D U – U D U, which beat has no strum?",
+        "options": [
+          "Beat 1",
+          "Beat 2",
+          "Beat 3",
+          "Beat 4"
+        ],
+        "answer": 2,
+        "explain": "Beat 3 is a missed downstroke; the arm still goes down so the \"3 &\" upstroke lands in time."
+      },
+      {
+        "question": "How many eighth notes are in one bar of 4/4?",
+        "options": [
+          "4",
+          "6",
+          "8"
+        ],
+        "answer": 2,
+        "explain": "Each of the four beats is split into two eighth notes: 4 × 2 = 8."
+      }
+    ]
+  },
+  {
+    "stage": 11,
+    "slug": "rhythm-note-values-and-the-metronome",
+    "title": "Rhythm, Note Values & the Metronome",
+    "focus": "Rhythm",
+    "tagline": "Understand how long every note lasts and use the metronome as a coach, not a judge.",
+    "estimatedTime": "1–2 weeks",
+    "dailyMinutes": 20,
+    "goals": [
+      "Name and count whole, half, quarter and eighth notes and their matching rests.",
+      "Read a time signature (4/4, 3/4) and explain what the two numbers mean.",
+      "Clap and then strum a one-bar rhythm containing mixed note values at 80 BPM.",
+      "Use a structured metronome routine to raise a tempo by at least 15 BPM in one week."
+    ],
+    "theory": [
+      {
+        "heading": "Note values: how long each note lasts",
+        "body": [
+          "Rhythm is about duration. In 4/4, a **whole note** lasts 4 beats, a **half note** 2 beats, a **quarter note** 1 beat and an **eighth note** half a beat. Each value is exactly half the one before it, so they always fit together neatly inside a bar.",
+          "Every note value has a matching **rest**, a silence of the same length. Rests are as important as notes; on guitar you create them by lifting fretting pressure slightly or resting your palm on the strings.",
+          "A **dot** after a note adds half its value again: a dotted half note lasts 2 + 1 = 3 beats. A **tie** joins two notes into one longer sound, often across a bar line."
+        ],
+        "list": [
+          "Whole note = 4 beats (count \"1 2 3 4\")",
+          "Half note = 2 beats (\"1 2\")",
+          "Quarter note = 1 beat (\"1\")",
+          "Eighth note = ½ beat (\"1 &\")",
+          "Dotted half note = 3 beats"
+        ],
+        "diagrams": [
+          {
+            "type": "tab",
+            "title": "Note-value ladder on the open low E (spacing shows length; one bar each)",
+            "lines": [
+              "e|-----------------|-----------------|-----------------|-----------------|",
+              "B|-----------------|-----------------|-----------------|-----------------|",
+              "G|-----------------|-----------------|-----------------|-----------------|",
+              "D|-----------------|-----------------|-----------------|-----------------|",
+              "A|-----------------|-----------------|-----------------|-----------------|",
+              "E|-0---------------|-0-------0-------|-0---0---0---0---|-0-0-0-0-0-0-0-0-|"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Time signatures",
+        "body": [
+          "At the start of written music you'll see two stacked numbers, the **time signature**. The top number says how many beats are in a bar; the bottom number says which note value gets one beat (4 = quarter note). So **4/4** means four quarter-note beats per bar, the most common feel in pop and rock.",
+          "**3/4** has three beats per bar, the lilting \"1 2 3, 1 2 3\" of a waltz. Traditional songs such as Amazing Grace are in 3/4. Try strumming D – D – D with an accent on 1 and you'll feel the difference immediately."
+        ]
+      },
+      {
+        "heading": "Using the metronome to get faster",
+        "body": [
+          "Speed is a by-product of accuracy repeated many times. Use this method: find the tempo where you can play something cleanly three times in a row (your **clean tempo**). Raise it by 5 BPM. If you can play it cleanly three times, raise again. If not, drop back 10 BPM and build up again.",
+          "Record your clean tempo in a practice log each day. Progress is rarely linear: you'll often stall for a few days and then jump. Also practise slightly below your clean tempo; playing relaxed and accurate is what you're reinforcing.",
+          "Once comfortable, set the metronome to half speed and treat each click as beats 2 and 4 only, the backbeat where a drummer hits the snare. It forces you to feel beats 1 and 3 yourself and dramatically improves your internal time."
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "Note-value ladder",
+        "description": "On a D chord, strum one bar each of whole notes, half notes, quarter notes and eighth notes, counting aloud and letting long notes ring for their full value. Done when you can play the ladder up and back down at 80 BPM without losing count.",
+        "startBpm": 60,
+        "targetBpm": 80,
+        "minutes": 5,
+        "diagram": {
+          "type": "chord",
+          "chord": "D"
+        }
+      },
+      {
+        "title": "Clap, then strum",
+        "description": "Write a one-bar rhythm mixing values, e.g. half note, quarter, two eighths (count \"1 2 3 4 &\"). Clap it while counting, then strum it on A. Make up three different rhythms. Done when each is clean at 80 BPM, clapped and strummed.",
+        "startBpm": 60,
+        "targetBpm": 80,
+        "minutes": 5
+      },
+      {
+        "title": "Tempo ladder",
+        "description": "Choose the D – D U – U D U pattern on G – C – D – Em (Stage 10). Use the +5 / −10 BPM method and log your clean tempo daily. Done when your clean tempo is 15 BPM higher than on day one.",
+        "startBpm": 60,
+        "targetBpm": 100,
+        "minutes": 6
+      }
+    ],
+    "routine": [
+      {
+        "label": "Warm-up",
+        "minutes": 3,
+        "task": "Note-value ladder on D, counting aloud."
+      },
+      {
+        "label": "Reading",
+        "minutes": 5,
+        "task": "Clap then strum two self-written one-bar rhythms."
+      },
+      {
+        "label": "Tempo",
+        "minutes": 5,
+        "task": "Tempo ladder on the Stage 10 pattern; log your clean tempo."
+      },
+      {
+        "label": "Song",
+        "minutes": 4,
+        "task": "Bad Moon Rising, counting the two-beat chord changes."
+      },
+      {
+        "label": "Review",
+        "minutes": 3,
+        "task": "Ode to Joy (Stage 3) played in strict quarter notes, with the last note held as a half note."
+      }
+    ],
+    "song": {
+      "title": "Bad Moon Rising",
+      "artist": "Creedence Clearwater Revival",
+      "why": "Uses D, A and G with a steady eighth-note feel, and some bars split two chords with two beats each. You need to count note values precisely to change on time.",
+      "chords": [
+        "D",
+        "A",
+        "G"
+      ],
+      "tip": "Write the chord chart with slashes so you can see which bars have two chords. Count \"1 2 3 4\" aloud on those bars until the half-bar change feels natural."
+    },
+    "mistakes": [
+      {
+        "mistake": "Cutting long notes short (lifting the chord early on whole and half notes).",
+        "fix": "Count every beat aloud and keep the chord pressed until the next one begins."
+      },
+      {
+        "mistake": "Raising the tempo after one lucky clean take.",
+        "fix": "Require three clean takes in a row before you add 5 BPM."
+      },
+      {
+        "mistake": "Only ever practising at your maximum tempo.",
+        "fix": "Spend most of your time slightly below your clean tempo, relaxed and accurate. Visit the edge briefly, then come back."
+      },
+      {
+        "mistake": "Ignoring rests and letting everything ring.",
+        "fix": "Practise stopping the sound: relax fretting pressure or lay the strumming palm on the strings exactly on the rest."
+      }
+    ],
+    "review": "Clap and strum a mixed one-bar rhythm at 80 BPM while counting aloud.",
+    "quiz": [
+      {
+        "question": "In 4/4, how many beats does a dotted half note last?",
+        "options": [
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": 1,
+        "explain": "A dot adds half the note's value: 2 + 1 = 3 beats."
+      },
+      {
+        "question": "What does the top number of a time signature tell you?",
+        "options": [
+          "How many beats are in each bar",
+          "The tempo in BPM",
+          "Which note gets one beat"
+        ],
+        "answer": 0,
+        "explain": "The top number is beats per bar; the bottom tells you the note value that counts as one beat."
+      },
+      {
+        "question": "You play a passage cleanly three times at 85 BPM. What next?",
+        "options": [
+          "Jump to 110 BPM",
+          "Stay at 85 forever",
+          "Raise to 90 BPM and repeat the test"
+        ],
+        "answer": 2,
+        "explain": "Small, earned steps of 5 BPM build speed without building tension or mistakes."
+      },
+      {
+        "question": "How many eighth notes fit in the same time as one half note?",
+        "options": [
+          "2",
+          "4",
+          "8"
+        ],
+        "answer": 1,
+        "explain": "A half note is 2 beats; each beat holds 2 eighth notes, so 4."
+      }
+    ]
+  },
+  {
+    "stage": 12,
+    "slug": "open-seventh-chords-and-fmaj7",
+    "title": "Open Seventh Chords & Fmaj7",
+    "focus": "Chords",
+    "tagline": "Add one note to chords you know and unlock bluesy tension, jazzy colour and your first F-family chord.",
+    "estimatedTime": "2 weeks",
+    "dailyMinutes": 20,
+    "goals": [
+      "Play E7, A7, D7, G7, C7 and B7 from memory, and explain what makes them \"dominant 7th\" chords.",
+      "Play Am7, Em7, Dm7, Cmaj7 and Fmaj7 and hear the difference between maj7, m7 and 7 colours.",
+      "Reach 30 one-minute changes on C↔Fmaj7 and E7↔A7.",
+      "Play the progression C – Am – Fmaj7 – G7 with the Stage 10 strumming pattern at 70 BPM."
+    ],
+    "theory": [
+      {
+        "heading": "Three kinds of 7th chord",
+        "body": [
+          "A seventh chord adds a fourth note to a triad: the 7th. Which 7th you add sets the mood. A **dominant 7th** (written just \"7\", e.g. E7) is a major triad plus the **flat 7th**, two frets below the root's octave. It sounds restless and bluesy. A **major 7th** (\"maj7\") adds the 7th only one fret below the octave; it sounds soft and dreamy. A **minor 7th** (\"m7\") is a minor triad plus the flat 7th; it sounds mellow and smooth.",
+          "You can find the 7th inside shapes you already know. E major contains an E on the D string's 2nd fret. Lift that finger and the open D string sounds instead: D is the flat 7th of E, so you're now playing E7 (E–G#–B–D). The same trick turns A into A7: lift the finger on the G string 2nd fret (the octave A) and the open G, the flat 7th of A, rings instead.",
+          "Likewise, Am with the G string open is Am7, and C with the B string open (B, one fret below C) is Cmaj7."
+        ],
+        "diagrams": [
+          {
+            "type": "chord",
+            "chord": "E7"
+          },
+          {
+            "type": "chord",
+            "chord": "A7"
+          },
+          {
+            "type": "chord",
+            "chord": "D7"
+          },
+          {
+            "type": "chord",
+            "chord": "G7"
+          },
+          {
+            "type": "chord",
+            "chord": "C7"
+          },
+          {
+            "type": "chord",
+            "chord": "B7"
+          }
+        ]
+      },
+      {
+        "heading": "Why dominant 7ths want to move",
+        "body": [
+          "A dominant 7th chord creates tension that wants to resolve to the chord whose root is a fourth higher (the same note as a fifth lower). **E7 pulls to A, A7 to D, D7 to G, G7 to C, B7 to E or Em.** Play G7 then C and you'll hear it: the F in G7 sinks to E, and the B rises to C. Your ear hears \"home\".",
+          "This is why songwriters drop a 7th chord just before returning to the main chord, and why the 12-bar blues (Stage 29) is full of them. For now, use them as a spice: swap D for D7 the bar before G, and listen to the pull.",
+          "B7 is your first four-finger open chord: fingers 2, 1, 3 and 4 on the A, D, G and high e strings with the B string open. Take it slowly; it's a great stretch for the pinky."
+        ]
+      },
+      {
+        "heading": "Minor 7ths, major 7ths and Fmaj7",
+        "body": [
+          "Am7, Em7 and Dm7 soften their minor chords. Cmaj7 and Fmaj7 give that sweet, open sound heard in countless soft-rock and soul songs.",
+          "**Fmaj7** (F–A–C–E) is a big step: it's your first F chord. Finger 3 on the D string 3rd fret, finger 2 on the G string 2nd fret, finger 1 on the B string 1st fret, with the high e open. Notice that from C, finger 1 doesn't move at all, and fingers 2 and 3 each shift across one string. Fmaj7 also trains finger 1 to sit on the 1st fret, preparing you for the full F barre chord in Stage 15.",
+          "Make sure finger 1 is arched so the open high e rings; that open E is the major 7th that gives the chord its colour."
+        ],
+        "diagrams": [
+          {
+            "type": "chord",
+            "chord": "Am7"
+          },
+          {
+            "type": "chord",
+            "chord": "Em7"
+          },
+          {
+            "type": "chord",
+            "chord": "Dm7"
+          },
+          {
+            "type": "chord",
+            "chord": "Cmaj7"
+          },
+          {
+            "type": "chord",
+            "chord": "Fmaj7"
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "Lift-a-finger 7ths",
+        "description": "Play E then E7, A then A7, Am then Am7, C then Cmaj7, two strums each, naming the note that changes. Done when you can switch every pair cleanly and say which 7th type each new chord is.",
+        "minutes": 4
+      },
+      {
+        "title": "Resolution pairs",
+        "description": "Play each dominant 7th followed by its target: E7 → A, A7 → D, D7 → G, G7 → C, B7 → Em. Four downstrokes each at 70 BPM. Done when all five pairs are clean and you can hear the \"pull\" in each.",
+        "startBpm": 50,
+        "targetBpm": 70,
+        "minutes": 5
+      },
+      {
+        "title": "One-minute changes: C ↔ Fmaj7, E7 ↔ A7",
+        "description": "Keep finger 1 anchored on the B string 1st fret for C ↔ Fmaj7. Log scores daily. Done when both pairs reach 30 in one minute.",
+        "minutes": 4,
+        "diagram": {
+          "type": "chord",
+          "chord": "Fmaj7"
+        }
+      },
+      {
+        "title": "C – Am – Fmaj7 – G7",
+        "description": "One bar each with the D – D U – U D U pattern, looping. Done when it flows four times through at 70 BPM with no breaks in the strumming arm.",
+        "startBpm": 50,
+        "targetBpm": 70,
+        "minutes": 4
+      }
+    ],
+    "routine": [
+      {
+        "label": "Warm-up",
+        "minutes": 3,
+        "task": "Lift-a-finger 7ths: E/E7, A/A7, Am/Am7, C/Cmaj7."
+      },
+      {
+        "label": "Chords",
+        "minutes": 6,
+        "task": "Resolution pairs, then one-minute changes on C ↔ Fmaj7."
+      },
+      {
+        "label": "Song",
+        "minutes": 7,
+        "task": "C – Am – Fmaj7 – G7 loop, then Dreams with Fmaj7 and G."
+      },
+      {
+        "label": "Review",
+        "minutes": 4,
+        "task": "Tempo ladder on the D – D U – U D U pattern (Stage 10–11); log your clean tempo."
+      }
+    ],
+    "song": {
+      "title": "Dreams",
+      "artist": "Fleetwood Mac",
+      "why": "The song rocks between two chords for most of its length, and Fmaj7 to G is a classic way to play it on acoustic guitar. It's ideal for building a relaxed Fmaj7 and smooth changes with steady eighth notes.",
+      "chords": [
+        "Fmaj7",
+        "G"
+      ],
+      "tip": "Use the 3-2-4 G fingering: finger 3 can glide from the D string to the low E string while finger 2 moves to the A string."
+    },
+    "mistakes": [
+      {
+        "mistake": "Finger 1 on Fmaj7 muting the open high e.",
+        "fix": "Arch the finger and play on its very tip; pluck the high e alone to check it rings."
+      },
+      {
+        "mistake": "Strumming the low E or A string on Fmaj7.",
+        "fix": "Start the strum on the D string. The 3rd-fret F on the D string is the lowest note and the root."
+      },
+      {
+        "mistake": "Treating 7th chords as interchangeable with their triads everywhere.",
+        "fix": "Use dominant 7ths where they resolve (one chord before the target) and listen. If it sounds out of place, go back to the plain triad."
+      },
+      {
+        "mistake": "Collapsing the pinky on B7.",
+        "fix": "Practise B7 alone with the string-by-string check, curling the pinky so it lands on its tip on the high e."
+      }
+    ],
+    "review": "Play G7 → C, D7 → G and E7 → A, then C → Fmaj7 four times.",
+    "quiz": [
+      {
+        "question": "Which note turns E major into E7?",
+        "options": [
+          "D (the flat 7th)",
+          "D# (the major 7th)",
+          "F#"
+        ],
+        "answer": 0,
+        "explain": "E7 = E, G#, B, D. Lifting the finger off the D string 2nd fret lets the open D (flat 7th) ring."
+      },
+      {
+        "question": "Where does G7 most naturally resolve?",
+        "options": [
+          "D",
+          "C",
+          "A"
+        ],
+        "answer": 1,
+        "explain": "Dominant 7ths resolve a fourth up: G7 → C. Its F falls to E and its B rises to C."
+      },
+      {
+        "question": "What notes are in Fmaj7?",
+        "options": [
+          "F A C Eb",
+          "F Ab C Eb",
+          "F A C E"
+        ],
+        "answer": 2,
+        "explain": "An F major triad (F A C) plus the major 7th, E, which is played on the open high e string."
+      },
+      {
+        "question": "How does a major 7th differ from a dominant (flat) 7th above the same root?",
+        "options": [
+          "The major 7th is one fret higher",
+          "The major 7th is one fret lower",
+          "They are the same note"
+        ],
+        "answer": 0,
+        "explain": "The major 7th sits one fret below the octave; the flat 7th sits two frets below. So the major 7th is one fret higher."
+      }
+    ]
+  }
+]

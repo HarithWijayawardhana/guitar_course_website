@@ -1,0 +1,2702 @@
+[
+  {
+    "stage": 37,
+    "slug": "improvisation-phrasing-chord-tones",
+    "title": "Improvisation: Phrasing & Chord Tones",
+    "focus": "Lead",
+    "tagline": "Stop running scales and start saying something: shape phrases like sentences and land on the notes that make the chords sing.",
+    "estimatedTime": "2–3 weeks",
+    "dailyMinutes": 30,
+    "goals": [
+      "Play a full 12-bar chorus using only three notes and still sound musical, through rhythm and space alone",
+      "Find the 3rd and b7 of A7, D7 and E7 in 5th position without looking",
+      "Land on a chord tone on beat 1 of every chord change in a 12-bar blues in A",
+      "Improvise two choruses of question-and-answer phrases over a backing track and record them"
+    ],
+    "theory": [
+      {
+        "heading": "Phrasing: solos are sentences",
+        "body": [
+          "By now you know plenty of notes: five pentatonic shapes, the blues scale, modes and arpeggios. What separates a solo from a scale exercise is **phrasing**, which is about when you play, how long you play for and when you stop. Listen to any great singer: they breathe. A phrase has a beginning, a shape and an ending, and then there is silence before the next one.",
+          "The simplest frame is **call and response**. Play a short idea (the question), leave a gap, then answer it with something that sounds related but finishes more conclusively, often by ending on the root. Two bars of question and two bars of answer fills a four-bar line neatly, and three of those lines make a 12-bar blues.",
+          "Rhythm carries more of the message than note choice. One note played with a strong rhythm beats ten notes played as a stream of even eighths. Try starting phrases on different beats (on the \"and\" of 1, or on beat 2), repeat a rhythm with new notes, and let some notes ring for a whole beat or longer with the vibrato from Stage 22."
+        ],
+        "list": [
+          "Leave space: aim for roughly as much silence as playing at first",
+          "Repeat, then vary: state a motif, repeat it, change one thing the third time",
+          "Vary length: mix short two-note jabs with longer runs",
+          "End phrases on purpose, usually on a chord tone held with vibrato"
+        ]
+      },
+      {
+        "heading": "Chord tones: aiming at the right targets",
+        "body": [
+          "A pentatonic box works over a whole blues, but it ignores the fact that the chords are changing. **Chord-tone soloing** means knowing where each chord's notes (root, 3rd, 5th, 7th) sit inside the shape you are already using, and aiming for them on strong beats, especially beat 1 of a new chord. The 3rd and the 7th are the most powerful targets because they spell out whether the chord is major, minor or dominant.",
+          "In A, 5th position, the I chord A7 is spelled A–C#–E–G. Its 3rd, C#, sits at the 6th fret of the G string, one fret above the C of the A minor pentatonic. The IV chord D7 is D–F#–A–C: its 3rd F# is on the 7th fret of the B string and its b7, C, is the 5th fret of the G string. The V chord E7 is E–G#–B–D: G# lives on the 6th fret of the low E string and the 4th fret of the G string.",
+          "Here is the trick that makes changes audible. When A7 moves to D7, C# on the G string (fret 6) slides down one fret to C (fret 5), and G on the B string (fret 8) slides down one fret to F# (fret 7). Those half-step moves are **guide tones**: play them at the moment the chord changes and even an unaccompanied solo outlines the progression."
+        ],
+        "diagrams": [
+          {
+            "type": "fretboard",
+            "title": "A7 chord tones, 5th position",
+            "startFret": 4,
+            "fretCount": 5,
+            "notes": [
+              {
+                "s": 6,
+                "f": 5,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 5,
+                "f": 4,
+                "l": "3"
+              },
+              {
+                "s": 5,
+                "f": 7,
+                "l": "5"
+              },
+              {
+                "s": 4,
+                "f": 5,
+                "l": "b7"
+              },
+              {
+                "s": 4,
+                "f": 7,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 3,
+                "f": 6,
+                "l": "3"
+              },
+              {
+                "s": 2,
+                "f": 5,
+                "l": "5"
+              },
+              {
+                "s": 2,
+                "f": 8,
+                "l": "b7"
+              },
+              {
+                "s": 1,
+                "f": 5,
+                "l": "R",
+                "root": true
+              }
+            ]
+          },
+          {
+            "type": "fretboard",
+            "title": "D7 chord tones, 5th position",
+            "startFret": 4,
+            "fretCount": 5,
+            "notes": [
+              {
+                "s": 6,
+                "f": 5,
+                "l": "5"
+              },
+              {
+                "s": 6,
+                "f": 8,
+                "l": "b7"
+              },
+              {
+                "s": 5,
+                "f": 5,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 4,
+                "f": 4,
+                "l": "3"
+              },
+              {
+                "s": 4,
+                "f": 7,
+                "l": "5"
+              },
+              {
+                "s": 3,
+                "f": 5,
+                "l": "b7"
+              },
+              {
+                "s": 3,
+                "f": 7,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 2,
+                "f": 7,
+                "l": "3"
+              },
+              {
+                "s": 1,
+                "f": 5,
+                "l": "5"
+              },
+              {
+                "s": 1,
+                "f": 8,
+                "l": "b7"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Mixing the two: tension and release",
+        "body": [
+          "You do not need to play only chord tones. The pentatonic and blues notes between them add colour and tension; chord tones are where that tension resolves. A useful habit is to think of each phrase as travelling toward a destination: wander through the scale, then land on the 3rd of the new chord as it arrives.",
+          "The minor 3rd bent or hammered up to the major 3rd (C to C# over A7) is the signature blues move because it does both jobs at once: it starts with the bluesy note and resolves to the chord tone. Use it at the start of the 12-bar and again when the progression returns to A7 in bar 7."
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "Three-note chorus",
+        "description": "Over a slow 12-bar blues in A, use only three notes in 5th position: A (D string, 7th fret), C (G string, 5th fret) and D (G string, 7th fret). Change only rhythm, note length, vibrato and silence. Done: three consecutive choruses at 70 BPM where a listener would call it a solo, not an exercise.",
+        "startBpm": 60,
+        "targetBpm": 80,
+        "minutes": 6
+      },
+      {
+        "title": "Guide-tone landing",
+        "description": "Loop two bars of A7 to two bars of D7. Play the lick below: bar 1 ends by hammering C to C# (the 3rd of A7); bar 2 starts from C (the b7 of D7) and lands on F# (its 3rd). Then improvise your own lines but always land on the 3rd on beat 1 of each chord. Done: eight changes in a row with a clean landing at 80 BPM.",
+        "startBpm": 60,
+        "targetBpm": 90,
+        "minutes": 8,
+        "diagram": {
+          "type": "tab",
+          "title": "A7 → D7 guide-tone lick",
+          "lines": [
+            "e|-5-------------|-------5-----|",
+            "B|----8--5-------|----7-----7--|",
+            "G|----------5h6--|-5-----------|",
+            "D|---------------|-------------|",
+            "A|---------------|-------------|",
+            "E|---------------|-------------|"
+          ]
+        }
+      },
+      {
+        "title": "Question and answer",
+        "description": "Improvise a two-bar question that ends on anything except the root, rest for a beat, then a two-bar answer that ends on A with vibrato. Keep the answer's rhythm similar to the question. Done: two full choruses recorded where every answer clearly relates to its question.",
+        "startBpm": 70,
+        "targetBpm": 90,
+        "minutes": 8
+      },
+      {
+        "title": "Record and critique",
+        "description": "Record a two-chorus solo, then listen back once while writing down where you hit a chord tone on a chord change and where you played without breathing. Done: one recording with at least six intentional chord-tone landings and no phrase longer than two bars without a rest.",
+        "minutes": 5
+      }
+    ],
+    "routine": [
+      {
+        "label": "Warm-up",
+        "minutes": 4,
+        "task": "Five pentatonic shapes in A, one pass each, with vibrato on every root."
+      },
+      {
+        "label": "Chord tones",
+        "minutes": 8,
+        "task": "Name and play the 3rd and b7 of A7, D7 and E7 in 5th position; then the guide-tone lick at the current tempo."
+      },
+      {
+        "label": "Phrasing",
+        "minutes": 10,
+        "task": "Three-note chorus or question-and-answer over a 12-bar backing track; alternate days."
+      },
+      {
+        "label": "Song",
+        "minutes": 5,
+        "task": "Improvise over The Thrill Is Gone changes, aiming for the 3rd of each new chord."
+      },
+      {
+        "label": "Review",
+        "minutes": 3,
+        "task": "Stage 22: hold one note per bar with slow, then fast, vibrato and make both sound in tune."
+      }
+    ],
+    "song": {
+      "title": "The Thrill Is Gone",
+      "artist": "B.B. King",
+      "why": "A slow minor blues in B minor (Bm, Em, G and an F#7 turnaround) and a masterclass in space: B.B. plays short vocal phrases, leaves long gaps, and answers his own singing. Over the F#7 he leans on A#, its 3rd, which is pure chord-tone targeting.",
+      "chords": [
+        "Bm",
+        "Em",
+        "G"
+      ],
+      "tip": "Use B minor pentatonic at the 7th fret. Over F#7, find A# on the D string, 8th fret, and land on it on beat 1 of the change; F#7 itself is an E-shape barre at the 2nd fret."
+    },
+    "mistakes": [
+      {
+        "mistake": "Playing nonstop streams of eighth notes with no rests.",
+        "fix": "Force space: play for two bars, rest for two. Then set a rule that every phrase must end with a held note."
+      },
+      {
+        "mistake": "Ignoring the chord changes and playing the same box lick everywhere.",
+        "fix": "Say the chord name out loud as it changes and aim for its 3rd. Start with only the A7 to D7 change until it is automatic."
+      },
+      {
+        "mistake": "Ending phrases on random notes, so nothing sounds resolved.",
+        "fix": "Deliberately end answers on the root or the 3rd of the current chord, and hold it with vibrato."
+      },
+      {
+        "mistake": "Treating chord tones as a new scale to run up and down.",
+        "fix": "Use chord tones as destinations only: wander in the pentatonic, arrive on the chord tone at the change."
+      }
+    ],
+    "review": "Over a 12-bar blues in A, play one chorus where every chord change is marked by landing on that chord's 3rd.",
+    "quiz": [
+      {
+        "question": "Over an A7 chord, why does C# (G string, 6th fret) sound more \"inside\" than C (G string, 5th fret)?",
+        "options": [
+          "C# is lower in pitch",
+          "C# is the major 3rd of A7, a chord tone",
+          "C# is the root of A7",
+          "C is not in the A minor pentatonic"
+        ],
+        "answer": 1,
+        "explain": "A7 is A–C#–E–G. C# is its 3rd; C is the bluesy minor 3rd, which creates tension against the chord."
+      },
+      {
+        "question": "When A7 changes to D7, which half-step move outlines the change?",
+        "options": [
+          "E moves to F",
+          "C# moves down to C",
+          "G moves up to G#",
+          "A moves to Bb"
+        ],
+        "answer": 1,
+        "explain": "C# (3rd of A7) falls a half step to C (b7 of D7). G (b7 of A7) also falls to F# (3rd of D7). These are guide tones."
+      },
+      {
+        "question": "Which change will most improve a solo that sounds like a scale exercise?",
+        "options": [
+          "Adding rests and repeating rhythmic motifs",
+          "Learning a sixth pentatonic shape",
+          "Playing faster",
+          "Using more distortion"
+        ],
+        "answer": 0,
+        "explain": "Phrasing, meaning space, rhythm and repetition, is what turns notes into musical sentences."
+      },
+      {
+        "question": "In a call-and-response phrase, the answer usually...",
+        "options": [
+          "Relates to the question and ends more conclusively, often on a chord tone",
+          "Must be exactly one note long",
+          "Starts before the question ends",
+          "Uses a completely unrelated rhythm"
+        ],
+        "answer": 0,
+        "explain": "An answer echoes the question so the two sound connected, then resolves by ending on a stable note."
+      }
+    ]
+  },
+  {
+    "stage": 38,
+    "slug": "alternate-picking-speed",
+    "title": "Alternate Picking & Speed Building",
+    "focus": "Technique",
+    "tagline": "Build clean, even speed with a method you can measure, not with hope and tension.",
+    "estimatedTime": "3–4 weeks (then ongoing)",
+    "dailyMinutes": 30,
+    "goals": [
+      "Play clean single-string sixteenth notes at 120 BPM with strict down-up picking",
+      "Play the chromatic 1-2-3-4 pattern across all six strings in sixteenths at 100 BPM",
+      "Cross strings cleanly with both inside and outside picking at 90 BPM",
+      "Play a three-notes-per-string A minor scale in sixteenths at 90 BPM, both directions",
+      "Keep a speed log with your clean maximum for each exercise"
+    ],
+    "theory": [
+      {
+        "heading": "Why strict alternate picking",
+        "body": [
+          "You met alternate picking in Stage 19. Now we make it a precision tool. In strict alternate picking the hand never breaks its down-up cycle: downstrokes fall on the beat and upstrokes on the off-beats in eighth notes, and in sixteenths the pattern D U D U lines up with \"1 e & a\". Because the motion is constant, your picking hand becomes a metronome and your timing improves along with your speed.",
+          "The motion should be small. Watch for the pick travelling a centimetre or two past the string: every extra millimetre is time you must spend coming back. Most players get the motion from a combination of wrist and a little forearm rotation, with the fingers holding the pick firmly but not squeezing. Use only the tip of the pick, a couple of millimetres past your thumb."
+        ]
+      },
+      {
+        "heading": "String crossing: inside and outside",
+        "body": [
+          "On a single string alternate picking is easy. Problems start when you change strings, because the pick has to get from one side of a string to the other. When you pick a lower string with a downstroke and the next, higher string with an upstroke, the pick travels around the outside of the pair: **outside picking**. Upstroke on the lower string then downstroke on the higher one keeps the pick trapped between them: **inside picking**. Most players find outside easier at first.",
+          "The cure for both is a slight **pick slant**. If the pick tilts so that downstrokes dig into the strings and upstrokes lift slightly away from the guitar, the pick naturally escapes after the upstroke (downward pickslanting). Experiment, but do not overthink it: slow, repeated practice of both crossings will let your hand find an efficient angle."
+        ],
+        "diagrams": [
+          {
+            "type": "tab",
+            "title": "Outside (bar 1) then inside (bar 2) crossing",
+            "lines": [
+              "e|----5-----5-----5-----5--|-5-----5-----5-----5-----|",
+              "B|-5-----8-----5-----8-----|----8-----5-----8-----5--|",
+              "G|-------------------------|-------------------------|",
+              "D|-------------------------|-------------------------|",
+              "A|-------------------------|-------------------------|",
+              "E|-------------------------|-------------------------|"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "How speed is actually built",
+        "body": [
+          "Speed comes from accuracy repeated at gradually higher tempos, plus short bursts that teach your hands what fast motion feels like. Use a **metronome ladder**: find the tempo where you are perfectly clean, play four bars, raise 4 BPM, repeat until it gets messy, then drop back 8 BPM and finish there. Your clean maximum usually rises a few BPM a week, not per day.",
+          "Add **bursts**: play four fast notes then stop on the fifth (D U D U D, hold). Short bursts let you play above your sustainable tempo without building tension. Finally, practise relaxed: if your shoulder rises or you hold your breath, slow down. Tension is the speed limit."
+        ],
+        "list": [
+          "Clean means every note same volume, same length, in time",
+          "Log your clean maximum each day; trends matter, single days do not",
+          "Two short sessions beat one long one for motor learning"
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "Single-string sixteenths",
+        "description": "Pick the 5th fret of the high e string in steady sixteenths (D U D U), four bars at a time. Then move the same pattern to the G string and the low E string. Done: four bars of clean, even sixteenths at 120 BPM on all three strings with relaxed shoulders.",
+        "startBpm": 70,
+        "targetBpm": 120,
+        "minutes": 6
+      },
+      {
+        "title": "Chromatic across all strings",
+        "description": "One finger per fret, frets 5–8, starting with a downstroke and alternating strictly; every string starts with a downstroke because each string has four notes. Keep fingers close to the frets. Done: clean sixteenths at 100 BPM up and back down.",
+        "startBpm": 60,
+        "targetBpm": 100,
+        "minutes": 6,
+        "diagram": {
+          "type": "tab",
+          "title": "Chromatic 1-2-3-4, sixteenths, start down",
+          "lines": [
+            "e|-------------------------------------------------|-------------5--6--7--8--8--7--6--5--------------|",
+            "B|-------------------------------------------------|-5--6--7--8--------------------------8--7--6--5--|",
+            "G|-------------------------------------5--6--7--8--|-------------------------------------------------|",
+            "D|-------------------------5--6--7--8--------------|-------------------------------------------------|",
+            "A|-------------5--6--7--8--------------------------|-------------------------------------------------|",
+            "E|-5--6--7--8--------------------------------------|-------------------------------------------------|"
+          ]
+        }
+      },
+      {
+        "title": "Three-notes-per-string A minor",
+        "description": "A natural minor, three notes per string, starting with a downstroke. Because each string has an odd number of notes, the stroke that begins each string alternates (D on the low E, U on the A, D on the D string...). That is the real test of strict alternate picking. Done: clean sixteenths up and down at 90 BPM.",
+        "startBpm": 60,
+        "targetBpm": 90,
+        "minutes": 8,
+        "diagram": {
+          "type": "tab",
+          "title": "A minor, 3 notes per string (strict alternate)",
+          "lines": [
+            "e|-------------------------------------|-----------7--8--10--8--7---------------|",
+            "B|-------------------------------------|-6--8--10------------------10--8--6-----|",
+            "G|----------------------------5--7--9--|-------------------------------------9--|",
+            "D|-------------------5--7--9-----------|----------------------------------------|",
+            "A|----------5--7--8--------------------|----------------------------------------|",
+            "E|-5--7--8-----------------------------|----------------------------------------|"
+          ]
+        }
+      },
+      {
+        "title": "Speed bursts",
+        "description": "Pick a scale fragment you know, set the metronome 20 BPM above your clean maximum, and play bursts of four sixteenths landing on the next beat, then rest for a beat. Done: ten consecutive clean bursts at +20 BPM; log it, then try the full exercise 4 BPM higher next session.",
+        "minutes": 5
+      }
+    ],
+    "routine": [
+      {
+        "label": "Warm-up",
+        "minutes": 4,
+        "task": "Single-string sixteenths at 70% of your clean maximum; check shoulder and grip tension."
+      },
+      {
+        "label": "Crossing",
+        "minutes": 6,
+        "task": "Outside/inside crossing tab, metronome ladder from your logged tempo."
+      },
+      {
+        "label": "Speed ladder",
+        "minutes": 10,
+        "task": "Chromatic or 3-per-string scale (alternate days); ladder up by 4 BPM, finish 8 BPM below the breaking point. Log your maximum."
+      },
+      {
+        "label": "Song",
+        "minutes": 5,
+        "task": "Misirlou-style tremolo picking: steady sixteenths on one note while the fretting hand moves."
+      },
+      {
+        "label": "Review",
+        "minutes": 5,
+        "task": "Stage 23: run all five pentatonic shapes in A in strict alternate eighths at 80 BPM."
+      }
+    ],
+    "song": {
+      "title": "Misirlou",
+      "artist": "Dick Dale & His Del-Tones",
+      "why": "The definitive surf tremolo-picking tune: a melody in E built from relentless fast down-up picking on single strings, mostly the low E. It trains exactly the endurance and evenness this stage works on.",
+      "chords": [
+        "E",
+        "F",
+        "G"
+      ],
+      "tip": "Before trying full speed, play the tremolo as strict sixteenths at 100 BPM; the even subdivision is what makes it sound tight rather than frantic."
+    },
+    "mistakes": [
+      {
+        "mistake": "Big, flailing picking motions that run out of time at higher speeds.",
+        "fix": "Practise slowly with the goal of barely clearing the string; anchor lightly if it helps you measure the motion."
+      },
+      {
+        "mistake": "Tension creeping into forearm and shoulder as the metronome rises.",
+        "fix": "Stop at the first sign of tension, shake out, and drop 8 BPM. Breathe out on each downbeat."
+      },
+      {
+        "mistake": "Hands out of sync, with the pick arriving before the finger is down.",
+        "fix": "Play at a tempo where you can watch each note land; accent the downbeats to lock both hands to the click."
+      },
+      {
+        "mistake": "Practising only at maximum speed and never logging anything.",
+        "fix": "Use the ladder: most reps clean below max, only bursts above it. Write your clean maximum down every day."
+      }
+    ],
+    "review": "Play the chromatic 1-2-3-4 across all strings in clean sixteenths at 90 BPM.",
+    "quiz": [
+      {
+        "question": "In strict alternate picking of sixteenth notes, which beats get downstrokes?",
+        "options": [
+          "Only the \"e\" and \"a\"",
+          "Whichever note is loudest",
+          "Only beat 1",
+          "\"1\" and \"&\" (the beats and the off-beats)"
+        ],
+        "answer": 3,
+        "explain": "D U D U maps to 1 e & a, so downstrokes land on the beat and the \"&\"."
+      },
+      {
+        "question": "Picking the B string with a downstroke then the high e with an upstroke is called...",
+        "options": [
+          "Inside picking",
+          "Sweep picking",
+          "Outside picking",
+          "Economy picking"
+        ],
+        "answer": 2,
+        "explain": "The pick has to travel around the outside of the two strings, hence outside picking."
+      },
+      {
+        "question": "Your clean maximum on an exercise is 96 BPM. A good next step is...",
+        "options": [
+          "Stay at 60 BPM forever",
+          "Practise without a metronome",
+          "Set 140 BPM and play until it works",
+          "Ladder up from about 90 by 4 BPM, then finish a little below where it broke"
+        ],
+        "answer": 3,
+        "explain": "Small increments plus finishing below the breaking point build speed without baking in mistakes."
+      },
+      {
+        "question": "In a three-notes-per-string scale with strict alternate picking, why does each new string start with a different stroke?",
+        "options": [
+          "Because three is odd, so the D U cycle shifts each string",
+          "Because the strings are different thicknesses",
+          "Because you should switch to economy picking",
+          "It does not; every string starts with a downstroke"
+        ],
+        "answer": 0,
+        "explain": "D U D on one string means the next string must start with U to keep alternating."
+      }
+    ]
+  },
+  {
+    "stage": 39,
+    "slug": "economy-picking",
+    "title": "Economy Picking",
+    "focus": "Technique",
+    "tagline": "Let the pick take the shortest path: alternate on a string, glide in one motion when you cross.",
+    "estimatedTime": "2–3 weeks",
+    "dailyMinutes": 25,
+    "goals": [
+      "Explain the economy picking rule and pick-direction pattern for 3-notes-per-string scales",
+      "Play A minor 3-notes-per-string ascending with D U D, D U D picking at 100 BPM in sixteenths",
+      "Play the same scale descending with U D U, U D U at 100 BPM",
+      "Keep the \"swept\" string changes in time with a metronome, with no rushed notes"
+    ],
+    "theory": [
+      {
+        "heading": "The economy rule",
+        "body": [
+          "**Economy picking** is alternate picking with one exception: when you move to a new string and the pick is already travelling in that direction, keep going. Ascending to a higher string uses a downstroke; descending to a lower string uses an upstroke. The two consecutive strokes become one continuous push across the strings, a miniature sweep.",
+          "With three notes per string ascending, the result is D U D on the first string, then the pick is moving down, so the next string starts with another D: D U D, D U D. Descending, it flips to U D U, U D U. Compare that with Stage 38, where strict alternate picking made every other string start with an upstroke and forced an outside or inside crossing.",
+          "With an even number of notes on a string, economy and alternate picking produce the same strokes, so the technique only changes anything on odd groupings. That is why economy players favour three-notes-per-string scales, five-note groupings and arpeggios."
+        ]
+      },
+      {
+        "heading": "Making the sweep sound like picking",
+        "body": [
+          "The danger is that the \"free\" stroke across the string change speeds up and the two notes flam together. Think of it as one push that stops on the next string: the pick finishes the first note, comes to rest against the next string, and then pushes through it exactly on the next subdivision. This **rest stroke** is what keeps the change controlled.",
+          "Keep the fretting hand in charge of length. Each note should stop the moment the next sounds, or the change will smear. Accenting the first note of each group of three during practice helps you hear whether the rhythm is even."
+        ],
+        "diagrams": [
+          {
+            "type": "tab",
+            "title": "Economy picking, A minor 3nps ascending (D U D | D U D...)",
+            "lines": [
+              "e|-----------------------------------------------7--8--10--|",
+              "B|-------------------------------------6--8--10------------|",
+              "G|----------------------------5--7--9----------------------|",
+              "D|-------------------5--7--9-------------------------------|",
+              "A|----------5--7--8----------------------------------------|",
+              "E|-5--7--8-------------------------------------------------|"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Economy or alternate?",
+        "body": [
+          "Neither is \"better\". Alternate picking gives a punchier, more even attack and stronger timing; economy picking is smoother and saves effort on string changes. Players such as Frank Gambale built a style around economy picking, while many rock and metal players blend both without thinking about it.",
+          "The practical goal is to be fluent in both so you can choose. Many players economy-pick ascending runs and alternate-pick descending ones, or use economy picking for arpeggios and alternate for scale sequences. This stage also prepares you directly for sweep picking in Stage 42, which is economy picking stretched to one note per string."
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "Ascending 3nps with economy",
+        "description": "Play A minor three-notes-per-string from the 5th fret of the low E up to the 10th fret of the high e. Picking: D U D on every string, the first D of each new string continuing the previous downstroke. Use triplets or sixteenths and keep the string change exactly in time. Done: clean sixteenths at 100 BPM.",
+        "startBpm": 60,
+        "targetBpm": 100,
+        "minutes": 6
+      },
+      {
+        "title": "Descending 3nps with economy",
+        "description": "From the high e at the 10th fret back down to the 5th fret of the low E. Picking: U D U on every string. Upstroke sweeps feel stranger for most players, so give this one extra time. Done: clean sixteenths at 100 BPM.",
+        "startBpm": 60,
+        "targetBpm": 100,
+        "minutes": 6,
+        "diagram": {
+          "type": "tab",
+          "title": "A minor 3nps descending (U D U | U D U...)",
+          "lines": [
+            "e|-10--8--7------------------------------------------------|",
+            "B|-----------10--8--6--------------------------------------|",
+            "G|---------------------9--7--5-----------------------------|",
+            "D|------------------------------9--7--5--------------------|",
+            "A|---------------------------------------8--7--5-----------|",
+            "E|------------------------------------------------8--7--5--|"
+          ]
+        }
+      },
+      {
+        "title": "Two-string turnaround loop",
+        "description": "A sextuplet loop on the B and e strings. Picking ascending: D U D, D U D; descending: U D U, U D U. Loop it continuously so you practise changing direction. Done: eight clean loops at 90 BPM in sixteenth-note triplets (or 120 BPM in eighth-note triplets).",
+        "startBpm": 60,
+        "targetBpm": 90,
+        "minutes": 6,
+        "diagram": {
+          "type": "tab",
+          "title": "B–e economy loop (A minor)",
+          "lines": [
+            "e|----------5--7--8--7--5--------------|",
+            "B|-5--6--8-----------------8--6--5-----|",
+            "G|-------------------------------------|",
+            "D|-------------------------------------|",
+            "A|-------------------------------------|",
+            "E|-------------------------------------|"
+          ]
+        }
+      }
+    ],
+    "routine": [
+      {
+        "label": "Warm-up",
+        "minutes": 3,
+        "task": "Single-string sixteenths at a comfortable tempo to wake up the picking hand."
+      },
+      {
+        "label": "Ascending",
+        "minutes": 6,
+        "task": "3nps ascending with economy picking; ladder up 4 BPM at a time. Log your clean maximum."
+      },
+      {
+        "label": "Descending",
+        "minutes": 6,
+        "task": "3nps descending with U D U; same ladder method."
+      },
+      {
+        "label": "Song",
+        "minutes": 6,
+        "task": "Hotel California outro-style arpeggios: play Bm, A and G arpeggios over three strings with economy picking."
+      },
+      {
+        "label": "Review",
+        "minutes": 4,
+        "task": "Stage 34: play the A minor and C major arpeggios in one CAGED shape, slowly, with clean note separation."
+      }
+    ],
+    "song": {
+      "title": "Hotel California",
+      "artist": "Eagles",
+      "why": "The famous harmonised outro solo is full of arpeggios that outline Bm, F#, A, E, G, D, Em and F#. Arpeggios crossing several strings are exactly where economy picking shines.",
+      "chords": [
+        "Bm",
+        "A",
+        "E",
+        "G",
+        "D",
+        "Em"
+      ],
+      "tip": "The progression also uses F# major: an E-shape barre at the 2nd fret. Work out a three-string arpeggio for each chord in one position and pick it with continuous downstrokes ascending, upstrokes descending."
+    },
+    "mistakes": [
+      {
+        "mistake": "Rushing the swept string change, so the two notes flam together.",
+        "fix": "Use a rest stroke: the pick stops on the next string, then pushes through on the next click. Accent the first note of each three."
+      },
+      {
+        "mistake": "Notes ringing into each other across strings.",
+        "fix": "Lift each fretting finger just enough to stop the note as the next one sounds, and lightly palm-mute the strings you are not using."
+      },
+      {
+        "mistake": "Accidentally reverting to strict alternate picking on descending runs.",
+        "fix": "Write the pick directions above the tab and play the descending pattern alone, slowly, until U D U feels normal."
+      }
+    ],
+    "review": "Play A minor 3-notes-per-string up with D U D and down with U D U, in time, at 90 BPM.",
+    "quiz": [
+      {
+        "question": "In economy picking, ascending to a higher string after a downstroke, what stroke starts the new string?",
+        "options": [
+          "A downstroke, continuing the same motion",
+          "Either; it is random",
+          "A hammer-on",
+          "An upstroke, to keep alternating"
+        ],
+        "answer": 0,
+        "explain": "The pick is already moving toward the next string, so it continues with a downstroke."
+      },
+      {
+        "question": "With two notes per string, how do economy and alternate picking compare?",
+        "options": [
+          "Economy needs a slide on each string",
+          "Economy uses only downstrokes",
+          "Alternate is impossible",
+          "They give the same pick strokes"
+        ],
+        "answer": 3,
+        "explain": "With an even number of notes per string, alternate picking already leaves the pick moving toward the next string."
+      },
+      {
+        "question": "Descending A minor 3nps with economy picking uses which pattern?",
+        "options": [
+          "U D U, U D U",
+          "D D D, U U U",
+          "U U D, U U D",
+          "D U D, D U D"
+        ],
+        "answer": 0,
+        "explain": "Descending moves toward the lower strings, which is upward in pick motion, so each string starts with an upstroke."
+      }
+    ]
+  },
+  {
+    "stage": 40,
+    "slug": "hybrid-picking",
+    "title": "Hybrid Picking",
+    "focus": "Technique",
+    "tagline": "Pick plus fingers: play bass and melody at once, skip strings with ease and get that snappy country bite.",
+    "estimatedTime": "2–3 weeks",
+    "dailyMinutes": 25,
+    "goals": [
+      "Hold the pick so your middle (m) and ring (a) fingers are free to pluck",
+      "Play pick-and-finger \"pinches\" (bass plus two treble notes together) in time at 90 BPM",
+      "Play string-skipping arpeggios through Am–Dm–E–Am with pick and fingers at 100 BPM in eighths",
+      "Play a chicken-pickin' pattern with muted pick notes and snapped finger notes"
+    ],
+    "theory": [
+      {
+        "heading": "What hybrid picking is",
+        "body": [
+          "**Hybrid picking** means holding a pick between thumb and index finger as usual, while also plucking strings with the middle finger (m) and ring finger (a). The pick handles the lower strings and the fingers take the higher ones, much like the thumb and fingers in fingerstyle (Stages 17–18) but with the attack and speed of a pick.",
+          "It solves several problems at once: two non-adjacent strings can sound together (a bass note and a melody note), string skips no longer require the pick to jump, and fingers can pluck with a pop that a pick cannot imitate. That is why it is everywhere in country, rockabilly, funk and modern fusion."
+        ]
+      },
+      {
+        "heading": "Setting up the hand",
+        "body": [
+          "Grip the pick a little more firmly than usual so it does not rotate when the fingers move. Curl the m and a fingers loosely so their tips hover just above the G, B and high e strings. Pluck by pulling the fingertip up and slightly out from the guitar, with the motion coming from the knuckle, not the whole hand. Short nails or the flesh-and-nail edge both work; experiment for tone.",
+          "A good default division: the pick plays the low E, A, D and sometimes G strings; m covers G or B; a covers B or high e. In the exercises below, \"p\" means pick, \"m\" middle and \"a\" ring."
+        ],
+        "list": [
+          "Pinch: pick and finger(s) sound together, e.g. bass with pick, two treble notes with m and a",
+          "Snap: pull a finger slightly under the string so it slaps back against the frets",
+          "Roll: p–m–a in sequence across three strings, as on a banjo"
+        ]
+      },
+      {
+        "heading": "Chicken pickin'",
+        "body": [
+          "The country \"chicken pickin'\" sound comes from alternating a muted, percussive pick stroke with a snapped finger note. The fretting hand lightly mutes a lower string so the pick produces a click, while the middle finger snaps a fretted note on a higher string. Played quickly, the result is a clucking, staccato pattern.",
+          "Keep the snapped notes short by releasing fretting pressure right after they sound. A clean amp with a little compression makes the effect much clearer, but practise it acoustically first so the dynamics come from your hands."
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "Pinches on C and G",
+        "description": "Pick plays the bass notes (A string 3rd fret, D string 2nd fret on C; low E 3rd fret, D string open on G). Middle and ring fingers pinch the G and B strings together on beats 2 and 4. Done: eight bars at 90 BPM with bass and treble at even volume.",
+        "startBpm": 60,
+        "targetBpm": 90,
+        "minutes": 6,
+        "diagram": {
+          "type": "tab",
+          "title": "Pinch pattern: p, m+a, p, m+a",
+          "lines": [
+            "e|-------------|-------------|",
+            "B|----1-----1--|----0-----0--|",
+            "G|----0-----0--|----0-----0--|",
+            "D|-------2-----|-------0-----|",
+            "A|-3-----------|-------------|",
+            "E|-------------|-3-----------|"
+          ]
+        }
+      },
+      {
+        "title": "String-skipping arpeggios",
+        "description": "Each bar: pick plays the D and G strings, m plays the B string, a plays the high e. Order: D (p), B (m), G (p), e (a). The chords are Am, Dm/A, E/G# and Am. Done: the whole loop in clean eighth notes at 100 BPM, every note ringing evenly.",
+        "startBpm": 60,
+        "targetBpm": 100,
+        "minutes": 8,
+        "diagram": {
+          "type": "tab",
+          "title": "Am – Dm/A – E/G# – Am (p m p a)",
+          "lines": [
+            "e|----------5--|----------5--|----------4--|----------5--|",
+            "B|----5--------|----6--------|----5--------|----5--------|",
+            "G|-------5-----|-------7-----|-------4-----|-------5-----|",
+            "D|-7-----------|-7-----------|-6-----------|-7-----------|",
+            "A|-------------|-------------|-------------|-------------|",
+            "E|-------------|-------------|-------------|-------------|"
+          ]
+        }
+      },
+      {
+        "title": "Chicken pickin' snaps over A",
+        "description": "x = a muted pick stroke on the D string (fretting hand rests on it). B-string notes are snapped with m; the G+B pinch is m+a. Keep the snaps short. Done: four bars of steady eighths at 100 BPM where the muted clicks and snaps are both clearly audible.",
+        "startBpm": 70,
+        "targetBpm": 110,
+        "minutes": 6,
+        "diagram": {
+          "type": "tab",
+          "title": "Chicken pickin' over A",
+          "lines": [
+            "e|-------------------------|",
+            "B|----5-----7-----5-----5--|",
+            "G|----------------6--------|",
+            "D|-x-----x-----x-----x-----|",
+            "A|-------------------------|",
+            "E|-------------------------|"
+          ]
+        }
+      }
+    ],
+    "routine": [
+      {
+        "label": "Warm-up",
+        "minutes": 3,
+        "task": "Banjo-style roll on a G chord (G string with pick, B with m, high e with a), slow and even."
+      },
+      {
+        "label": "Pinches",
+        "minutes": 6,
+        "task": "C and G pinch pattern with metronome; aim for equal bass and treble volume."
+      },
+      {
+        "label": "Arpeggios",
+        "minutes": 7,
+        "task": "String-skipping arpeggio loop, ladder up 4 BPM at a time."
+      },
+      {
+        "label": "Song",
+        "minutes": 5,
+        "task": "Sweet Home Alabama riff: pick the bass notes, pluck the higher fills with m and a."
+      },
+      {
+        "label": "Review",
+        "minutes": 4,
+        "task": "Stage 18: Travis-pick a C to G progression with your thumb, then try the same pattern with pick and fingers."
+      }
+    ],
+    "song": {
+      "title": "Sweet Home Alabama",
+      "artist": "Lynyrd Skynyrd",
+      "why": "The iconic D–C–G riff mixes bass notes with notes on the higher strings and little hammer-on fills. Hybrid picking lets the pick hold the low notes while m and a grab the treble, so nothing has to jump.",
+      "chords": [
+        "D",
+        "C",
+        "G"
+      ],
+      "tip": "Keep the fretting hand in the chord shapes as much as possible and let notes ring; the riff should sound like a chord progression decorated with melody."
+    },
+    "mistakes": [
+      {
+        "mistake": "Dropping or rotating the pick when the fingers pluck.",
+        "fix": "Firm the thumb-index grip slightly and keep m and a curled close to the strings so their motion is small."
+      },
+      {
+        "mistake": "Finger notes much louder or quieter than pick notes.",
+        "fix": "Practise pinches slowly while listening for balance; dig in with the fingers more or pick lighter until they match."
+      },
+      {
+        "mistake": "Plucking from the wrist, so the whole hand bounces.",
+        "fix": "Rest the side of the palm lightly near the bridge and pluck from the finger knuckles only."
+      }
+    ],
+    "review": "Play the Am–Dm/A–E/G#–Am string-skipping arpeggios with pick, middle and ring at 90 BPM.",
+    "quiz": [
+      {
+        "question": "In hybrid picking, which fingers usually pluck alongside the pick?",
+        "options": [
+          "Thumb and index",
+          "Middle and ring",
+          "Index and pinky",
+          "Only the thumb"
+        ],
+        "answer": 1,
+        "explain": "The pick is held between thumb and index, leaving middle (m) and ring (a) free to pluck."
+      },
+      {
+        "question": "What is a \"pinch\"?",
+        "options": [
+          "Two pick strokes very fast",
+          "A bend on two strings",
+          "A pick stroke and finger pluck sounding at the same time",
+          "A pinch harmonic"
+        ],
+        "answer": 2,
+        "explain": "A pinch plays a pick note and one or more finger notes simultaneously, often bass plus melody."
+      },
+      {
+        "question": "What makes the chicken pickin' sound?",
+        "options": [
+          "Heavy distortion and long sustain",
+          "Muted pick clicks alternating with short snapped finger notes",
+          "Sweeping across all six strings",
+          "Tapping with the pick"
+        ],
+        "answer": 1,
+        "explain": "The percussive mute plus the snapped, staccato finger note creates the clucking effect."
+      }
+    ]
+  },
+  {
+    "stage": 41,
+    "slug": "tapping",
+    "title": "Tapping",
+    "focus": "Technique",
+    "tagline": "Add a third hand to the fretboard: tap, pull and hammer your way through wide arpeggios.",
+    "estimatedTime": "2–3 weeks",
+    "dailyMinutes": 25,
+    "goals": [
+      "Tap with the picking hand's middle finger while still holding the pick",
+      "Play a clean, even tap–pull-off–hammer-on triplet on the high e at 120 BPM",
+      "Play the Am–F–G–E tapping progression on one string, in time, with no unwanted noise",
+      "Mute idle strings with both hands so tapping sounds clean with distortion"
+    ],
+    "theory": [
+      {
+        "heading": "How tapping works",
+        "body": [
+          "**Tapping** uses a picking-hand finger to hammer a note onto the fretboard, then pull off to a note held by the fretting hand. It is legato from Stage 20 with a third finger added, so you can reach intervals far beyond a normal hand span.",
+          "Most rock players tap with the middle finger so the pick stays in place between thumb and index, ready to pick again. Tap firmly just behind the fret, then pull off slightly sideways (toward the floor or toward the ceiling) so the string is plucked as the finger leaves. A tap that simply lifts straight up gives you a weak note."
+        ]
+      },
+      {
+        "heading": "Triads on one string",
+        "body": [
+          "The classic pattern is a triplet: tap, pull off to the first fretting-hand note, hammer on to the second, repeat. On the high e string, tap at 12 (E), pull off to 5 (A), hammer on to 8 (C): that is A–C–E, an A minor triad. Change only the numbers and you can play a whole progression on one string.",
+          "For F major tap 13 (F) with 5 (A) and 8 (C). For G major, tap 15 (G) with 7 (B) and 10 (D). For E major, tap 12 (E) with 4 (G#) and 7 (B). Am–F–G–E is the Andalusian cadence, a dramatic sequence you will recognise instantly."
+        ],
+        "diagrams": [
+          {
+            "type": "fretboard",
+            "title": "High e tapping notes for Am (tap = T)",
+            "startFret": 4,
+            "fretCount": 10,
+            "notes": [
+              {
+                "s": 1,
+                "f": 5,
+                "l": "A",
+                "root": true
+              },
+              {
+                "s": 1,
+                "f": 8,
+                "l": "C"
+              },
+              {
+                "s": 1,
+                "f": 12,
+                "l": "T:E"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Keeping it clean",
+        "body": [
+          "Tapping is loud on the string you tap and noisy on every other string, especially with gain. The fretting hand lays its index finger lightly across the strings above the one you are playing, and the picking hand's palm rests on the lower strings. Some players use a hair tie or string dampener near the nut; it helps, but learn hand muting first.",
+          "Rhythm matters even more than in normal playing, because a tapping pattern repeats quickly and any unevenness is obvious. Count triplets (\"1-trip-let\") and practise with a metronome from the start, not after you can do it fast."
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "Single triad triplets",
+        "description": "Tap 12, pull off to 5, hammer on to 8 on the high e, in continuous triplets (T = tapped with the picking-hand middle finger). The fretting index holds 5 throughout; the ring or pinky hammers 8. Done: 16 clean triplet cycles at 120 BPM (eighth-note triplets), all three notes the same volume.",
+        "startBpm": 60,
+        "targetBpm": 120,
+        "minutes": 6,
+        "diagram": {
+          "type": "tab",
+          "title": "Am triplets on the high e",
+          "lines": [
+            "e|-T12p5h8--T12p5h8--T12p5h8--T12p5h8--|",
+            "B|-------------------------------------|",
+            "G|-------------------------------------|",
+            "D|-------------------------------------|",
+            "A|-------------------------------------|",
+            "E|-------------------------------------|"
+          ]
+        }
+      },
+      {
+        "title": "Am–F–G–E progression",
+        "description": "Two triplet cycles per chord, then move. The fretting hand shifts with the tapping hand: 5–8 for Am and F, 7–10 for G, 4–7 for E. Done: four times through at 100 BPM without missing a change or adding noise.",
+        "startBpm": 60,
+        "targetBpm": 100,
+        "minutes": 8,
+        "diagram": {
+          "type": "tab",
+          "title": "Am – F – G – E tapping",
+          "lines": [
+            "e|-T12p5h8--T12p5h8--T13p5h8--T13p5h8--|-T15p7h10--T15p7h10--T12p4h7--T12p4h7--|",
+            "B|-------------------------------------|---------------------------------------|",
+            "G|-------------------------------------|---------------------------------------|",
+            "D|-------------------------------------|---------------------------------------|",
+            "A|-------------------------------------|---------------------------------------|",
+            "E|-------------------------------------|---------------------------------------|"
+          ]
+        }
+      },
+      {
+        "title": "Moving to the B string",
+        "description": "Same idea on the B string: tap 13 (C), pull to 5 (E), hammer to 10 (A) gives an A minor triad in a new order. Alternate one cycle on the B string with one on the high e. Mute the e string with the fretting index while on the B. Done: eight clean alternations at 90 BPM with gain on.",
+        "startBpm": 60,
+        "targetBpm": 90,
+        "minutes": 6,
+        "diagram": {
+          "type": "tab",
+          "title": "Am on B then e",
+          "lines": [
+            "e|---------------------T12p5h8--T12p5h8--|",
+            "B|-T13p5h10--T13p5h10--------------------|",
+            "G|---------------------------------------|",
+            "D|---------------------------------------|",
+            "A|---------------------------------------|",
+            "E|---------------------------------------|"
+          ]
+        }
+      }
+    ],
+    "routine": [
+      {
+        "label": "Warm-up",
+        "minutes": 3,
+        "task": "Hammer-ons and pull-offs from Stage 20 on each string, frets 5–8."
+      },
+      {
+        "label": "Tapping triplets",
+        "minutes": 7,
+        "task": "Single triad triplets with metronome; listen for even volume."
+      },
+      {
+        "label": "Progression",
+        "minutes": 7,
+        "task": "Am–F–G–E tapping, then the B-string variation; gain on for the last few minutes to test muting."
+      },
+      {
+        "label": "Song",
+        "minutes": 4,
+        "task": "Work through the tapping idea from Eruption at a slow tempo, focusing on rhythm."
+      },
+      {
+        "label": "Review",
+        "minutes": 4,
+        "task": "Stage 27: play A minor, F, G and E major triads on the top three strings in one position."
+      }
+    ],
+    "song": {
+      "title": "Eruption",
+      "artist": "Van Halen",
+      "why": "The instrumental that made two-hand tapping famous. Its tapping section is built on exactly the tap–pull-off–hammer-on triplet you practise here, moving through chord shapes on the top strings.",
+      "tip": "Do not chase the recording's tempo; get the triplet cycle rock-solid at half speed first, with idle strings muted."
+    },
+    "mistakes": [
+      {
+        "mistake": "Weak tapped notes and pull-offs that barely sound.",
+        "fix": "Tap firmly right behind the fret and pull off sideways so the finger plucks the string as it leaves."
+      },
+      {
+        "mistake": "Ringing open strings and squeals between taps.",
+        "fix": "Lay the fretting index lightly across the higher strings and rest the picking palm on the lower strings."
+      },
+      {
+        "mistake": "Uneven triplets, with the tapped note longer than the others.",
+        "fix": "Count \"1-trip-let\" with a metronome at 60 BPM and accent only the tap until the rhythm is even."
+      }
+    ],
+    "review": "Play the Am–F–G–E tapping progression on the high e string twice through at 90 BPM, cleanly muted.",
+    "quiz": [
+      {
+        "question": "On the high e string, tapping 12 then pulling off to 5 and hammering 8 gives which triad?",
+        "options": [
+          "F major",
+          "C major",
+          "E minor",
+          "A minor"
+        ],
+        "answer": 3,
+        "explain": "Fret 12 = E, 5 = A, 8 = C: A–C–E is A minor."
+      },
+      {
+        "question": "Why do many rock players tap with the middle finger?",
+        "options": [
+          "The pick can stay held between thumb and index",
+          "It reaches higher frets",
+          "It mutes the low strings",
+          "It is stronger than the index"
+        ],
+        "answer": 0,
+        "explain": "Tapping with the middle finger means you can go straight back to picking without repositioning the pick."
+      },
+      {
+        "question": "For an E major tapped triad on the high e (tap at 12), which fretting-hand notes do you use?",
+        "options": [
+          "3 and 7",
+          "5 and 8",
+          "4 and 7",
+          "5 and 9"
+        ],
+        "answer": 2,
+        "explain": "E major is E–G#–B: fret 4 is G#, fret 7 is B."
+      },
+      {
+        "question": "The best first fix for noise while tapping with gain is...",
+        "options": [
+          "Mute idle strings with the fretting index and picking palm",
+          "Tap harder",
+          "Play faster so noise is hidden",
+          "Turn the gain to maximum"
+        ],
+        "answer": 0,
+        "explain": "Hand muting removes sympathetic ringing at the source."
+      }
+    ]
+  },
+  {
+    "stage": 42,
+    "slug": "sweep-picking",
+    "title": "Sweep Picking",
+    "focus": "Technique",
+    "tagline": "One smooth pick motion, one note per string: turn arpeggios into liquid, cascading runs.",
+    "estimatedTime": "3–4 weeks",
+    "dailyMinutes": 30,
+    "goals": [
+      "Play a 3-string A minor sweep with clean note separation at 80 BPM in sixteenth-note triplets",
+      "Play 5-string A minor and G major sweeps up and down in time",
+      "Roll a fretting finger across two strings at the same fret without the notes sounding together",
+      "Sweep through Am–G–F–E, one arpeggio per bar, at 70 BPM"
+    ],
+    "theory": [
+      {
+        "heading": "What sweeping is (and is not)",
+        "body": [
+          "**Sweep picking** is economy picking (Stage 39) taken to its limit: one note per string, the pick travelling in a single continuous motion across several strings. Ascending is one long downstroke; descending is one long upstroke. It is the technique behind the fast arpeggio cascades of neo-classical and fusion players.",
+          "It is not a strum. A sweep must sound like separate notes, each one stopping as the next begins. If you hear a chord, the fretting hand is letting notes ring. The picking hand controls when each note starts, but the fretting hand is responsible for when each note stops."
+        ]
+      },
+      {
+        "heading": "The two-hand coordination",
+        "body": [
+          "Picking hand: let the pick fall through each string and come to rest on the next one, like a slow, controlled strum broken into steps. Keep the motion even so each note lands on its subdivision. The side of the palm follows along the lower strings to keep them quiet.",
+          "Fretting hand: press each note only for its own duration, then release pressure while keeping the finger on the string as a mute. Where two adjacent strings share a fret (the D and G strings at fret 14 in the A minor shape below), use one finger and **roll** it: the pad frets the lower string, then the finger flattens or tips over so only the higher string sounds."
+        ],
+        "diagrams": [
+          {
+            "type": "fretboard",
+            "title": "A minor 5-string sweep shape (12th position)",
+            "startFret": 11,
+            "fretCount": 7,
+            "notes": [
+              {
+                "s": 5,
+                "f": 12,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 4,
+                "f": 14,
+                "l": "5"
+              },
+              {
+                "s": 3,
+                "f": 14,
+                "l": "R",
+                "root": true
+              },
+              {
+                "s": 2,
+                "f": 13,
+                "l": "b3"
+              },
+              {
+                "s": 1,
+                "f": 12,
+                "l": "5"
+              },
+              {
+                "s": 1,
+                "f": 17,
+                "l": "R",
+                "root": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Start small and slow",
+        "body": [
+          "Begin with three strings, because that is where the roll and the timing are easiest to hear. Only add strings once three is clean. Use a metronome and sixteenth-note triplets (six notes per beat), and practise far slower than feels necessary: a slow, clean sweep is useful, a fast messy one is not.",
+          "The hammer-on and pull-off at the top of each shape (fret 12 to 17 on the high e) let the pick change direction without an extra stroke. At the bottom, the pick turns around with a normal alternate stroke."
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "3-string A minor loop",
+        "description": "Picking: D D D on G, B and e (one push), hammer 12 to 17, pull back to 12, then U on the B string; the next cycle starts again with D on the G string. Fingering: ring on G14, middle on B13, index on e12, pinky for 17. Done: eight clean loops at 80 BPM (sixteenth-note triplets) with no two notes ringing together.",
+        "startBpm": 50,
+        "targetBpm": 80,
+        "minutes": 8,
+        "diagram": {
+          "type": "tab",
+          "title": "A minor 3-string sweep loop",
+          "lines": [
+            "e|---------12h17p12------|---------12h17p12------|",
+            "B|-----13------------13--|-----13------------13--|",
+            "G|-14--------------------|-14--------------------|",
+            "D|-----------------------|-----------------------|",
+            "A|-----------------------|-----------------------|",
+            "E|-----------------------|-----------------------|"
+          ]
+        }
+      },
+      {
+        "title": "5-string A minor and G major",
+        "description": "A minor: D on A12, D14, G14, B13, e12 (one downward sweep), hammer 17, pull 12, then U through B13, G14, D14. Fingering: index A12, ring rolls D14 and G14, middle B13, index e12, pinky 17. G major: A10 (pinky), D9 (ring), G7 (index), B8 (middle), e7 (index rolls), e10 (pinky hammer). Done: each shape up and down four times at 70 BPM.",
+        "startBpm": 45,
+        "targetBpm": 70,
+        "minutes": 8,
+        "diagram": {
+          "type": "tab",
+          "title": "5-string sweeps: A minor, then G major",
+          "lines": [
+            "e|-----------------12h17p12--------------|--------------7h10p7-----------|",
+            "B|-------------13------------13----------|-----------8----------8--------|",
+            "G|---------14--------------------14------|--------7----------------7-----|",
+            "D|-----14----------------------------14--|-----9----------------------9--|",
+            "A|-12------------------------------------|-10----------------------------|",
+            "E|---------------------------------------|-------------------------------|"
+          ]
+        }
+      },
+      {
+        "title": "Andalusian sweep progression",
+        "description": "One 5-string sweep per bar through Am–G–F–E, all as A-shape arpeggios: Am from A12, G from A10, F from A8, E from A7. Each bar: sweep up, hammer and pull at the top, sweep down. Done: the whole progression four times at 70 BPM with clean shifts between shapes.",
+        "startBpm": 45,
+        "targetBpm": 70,
+        "minutes": 8,
+        "diagram": {
+          "type": "tab",
+          "title": "Am – G – F – E sweeps",
+          "lines": [
+            "e|-----------------12h17p12--------------|--------------7h10p7-----------|-------------5h8p5-----------|-------------4h7p4-----------|",
+            "B|-------------13------------13----------|-----------8----------8--------|----------6---------6--------|----------5---------5--------|",
+            "G|---------14--------------------14------|--------7----------------7-----|-------5---------------5-----|-------4---------------4-----|",
+            "D|-----14----------------------------14--|-----9----------------------9--|----7---------------------7--|----6---------------------6--|",
+            "A|-12------------------------------------|-10----------------------------|-8---------------------------|-7---------------------------|",
+            "E|---------------------------------------|-------------------------------|-----------------------------|-----------------------------|"
+          ]
+        }
+      }
+    ],
+    "routine": [
+      {
+        "label": "Warm-up",
+        "minutes": 4,
+        "task": "Economy-picked A minor 3nps from Stage 39, up and down, at a relaxed tempo."
+      },
+      {
+        "label": "3-string sweeps",
+        "minutes": 7,
+        "task": "A minor 3-string loop with metronome; listen for separated notes, not a chord."
+      },
+      {
+        "label": "5-string sweeps",
+        "minutes": 8,
+        "task": "A minor and G major shapes; ladder up slowly and log your clean tempo."
+      },
+      {
+        "label": "Progression",
+        "minutes": 6,
+        "task": "Am–G–F–E sweep progression, focusing on smooth shifts."
+      },
+      {
+        "label": "Review",
+        "minutes": 5,
+        "task": "Stage 16: play A-shape barre chords for Am, G, F and E (from the 12th, 10th, 8th and 7th frets) and compare them with the sweep shapes."
+      }
+    ],
+    "song": {
+      "title": "Far Beyond the Sun",
+      "artist": "Yngwie Malmsteen",
+      "why": "A neo-classical instrumental full of fast arpeggio runs; Malmsteen's arpeggios combine sweeping with economy picking, the two techniques of the last four stages, over minor-key harmony like the Andalusian shapes here.",
+      "tip": "Pick out one short arpeggio passage and play it at a quarter of the speed; recognise which of your A-shape sweep shapes it resembles before trying it faster."
+    },
+    "mistakes": [
+      {
+        "mistake": "Sweeps that sound like a strummed chord.",
+        "fix": "Release each fretted note the moment the next one sounds, and roll the finger where two strings share a fret."
+      },
+      {
+        "mistake": "Picking each string as separate strokes instead of one motion.",
+        "fix": "Let the pick rest on the next string after each note, then push through; think of one slow, segmented strum."
+      },
+      {
+        "mistake": "Rushing: the sweep comes out faster than the rhythm.",
+        "fix": "Use sixteenth-note triplets at 50 BPM and say \"1-2-3-4-5-6\" aloud; only speed up once every note lands on the click."
+      },
+      {
+        "mistake": "Starting with 5- and 6-string shapes before 3 strings are clean.",
+        "fix": "Stay on the 3-string loop until it is clean at 70 BPM; the bigger shapes are the same skill with more strings."
+      }
+    ],
+    "review": "Play the 5-string A minor sweep up and down four times at 60 BPM with every note separated.",
+    "quiz": [
+      {
+        "question": "An ascending sweep across five strings is played with...",
+        "options": [
+          "Only upstrokes",
+          "Hybrid picking",
+          "Alternating down and up strokes",
+          "One continuous downstroke motion"
+        ],
+        "answer": 3,
+        "explain": "Ascending toward the higher strings, the pick travels downward in a single segmented motion."
+      },
+      {
+        "question": "If your sweep sounds like a chord, the main thing to fix is...",
+        "options": [
+          "Pick harder",
+          "Use more gain",
+          "Lift each fretted note as the next one sounds",
+          "Use a thinner pick"
+        ],
+        "answer": 2,
+        "explain": "The fretting hand controls note length; notes that keep ringing blur into a chord."
+      },
+      {
+        "question": "In the A minor shape, the D and G strings are both at fret 14. How do you play them?",
+        "options": [
+          "Skip the G string",
+          "Play them together as a double stop",
+          "Barre both with the index",
+          "Roll one finger from the lower to the higher string"
+        ],
+        "answer": 3,
+        "explain": "A finger roll lets each note sound on its own while keeping the hand compact."
+      },
+      {
+        "question": "Which notes form the 5-string G major sweep starting at the A string, 10th fret?",
+        "options": [
+          "G, B, D, G, B, D",
+          "G, Bb, D, G, Bb, D",
+          "G, B, D, F, A",
+          "G, C, E, G, C"
+        ],
+        "answer": 0,
+        "explain": "A10 = G, D9 = B, G7 = D, B8 = G, e7 = B, e10 = D: root, 3rd and 5th of G major."
+      }
+    ]
+  },
+  {
+    "stage": 43,
+    "slug": "advanced-harmony-reharmonization",
+    "title": "Advanced Harmony & Reharmonization",
+    "focus": "Harmony",
+    "tagline": "Break out of the seven diatonic chords: secondary dominants, tritone subs and borrowed chords give familiar progressions new colour.",
+    "estimatedTime": "2–3 weeks",
+    "dailyMinutes": 30,
+    "goals": [
+      "Name and play the secondary dominant of every diatonic chord (ii to vi) in C major",
+      "Replace G7 with its tritone substitute Db7 and hear the chromatic bass line D–Db–C",
+      "Use borrowed chords (Fm, Bb, Ab) from C minor in a C major progression",
+      "Reharmonize a four-chord progression three different ways and record each version"
+    ],
+    "theory": [
+      {
+        "heading": "Secondary dominants",
+        "body": [
+          "In Stage 25 you learned that G7 (the V chord) pulls strongly to C (the I chord). Any diatonic chord can borrow that pull: just put the dominant 7th chord a 5th above it in front of it. That chord is a **secondary dominant**, written V/x (\"five of x\").",
+          "In C major: A7 is V/ii and leads to Dm; E7 is V/vi and leads to Am; D7 is V/V and leads to G; B7 is V/iii and leads to Em; C7 is V/IV and leads to F. Each contains a note outside the key (C#, G#, F#, D# or Bb) that acts as a leading tone into the target chord. Try C–A7–Dm–G7: the C# in A7 rises a half step to the D of Dm.",
+          "You already know most of these as open chords from Stage 12, which makes them some of the most practical harmony upgrades on guitar."
+        ],
+        "diagrams": [
+          {
+            "type": "chord",
+            "chord": "A7"
+          },
+          {
+            "type": "chord",
+            "chord": "E7"
+          },
+          {
+            "type": "chord",
+            "chord": "D7"
+          }
+        ]
+      },
+      {
+        "heading": "Tritone substitution",
+        "body": [
+          "The tension in G7 comes from its 3rd and 7th, B and F, which are a tritone apart. Db7 (Db–F–Ab–Cb) contains the same two notes: F is its 3rd and Cb, which is the same pitch as B, is its 7th. Because the essential tension is identical, Db7 can replace G7 and still resolve to C. This is the **tritone substitution**, named because Db is a tritone away from G.",
+          "The payoff is in the bass: Dm7–G7–Cmaj7 jumps around, while Dm7–Db7–Cmaj7 slides down by half steps, D–Db–C. Play Dm7 as the A-shape barre at the 5th fret, Db7 as x4342x and Cmaj7 as x3545x and you can hear the line falling."
+        ],
+        "diagrams": [
+          {
+            "type": "chord",
+            "chord": "Dm7barre"
+          },
+          {
+            "type": "chord",
+            "name": "Db7 (x4342x)",
+            "frets": [
+              -1,
+              4,
+              3,
+              4,
+              2,
+              -1
+            ],
+            "fingers": [
+              0,
+              3,
+              2,
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "type": "chord",
+            "chord": "Cmaj7drop2"
+          }
+        ]
+      },
+      {
+        "heading": "Borrowed chords and passing diminished",
+        "body": [
+          "**Modal interchange** means borrowing chords from the parallel minor key. C minor shares its root with C major but contains Fm (iv), Ab (bVI), Bb (bVII) and Eb (bIII). Dropping Fm in after F (C–F–Fm–C) gives an instantly bittersweet sound; Ab–Bb–C is the triumphant rock ending you have heard a thousand times.",
+          "A **passing diminished 7th** chord connects two chords whose roots are a whole step apart. Between C and Dm, play C#dim7 (x4535x): its notes C#, E, G and Bb pull upward into Dm, and the bass climbs C–C#–D. Diminished 7th chords repeat every three frets, so one shape gives you four chords."
+        ],
+        "diagrams": [
+          {
+            "type": "chord",
+            "chord": "Fm"
+          },
+          {
+            "type": "chord",
+            "chord": "Bb"
+          },
+          {
+            "type": "chord",
+            "name": "C#dim7 (x4535x)",
+            "frets": [
+              -1,
+              4,
+              5,
+              3,
+              5,
+              -1
+            ],
+            "fingers": [
+              0,
+              2,
+              3,
+              1,
+              4,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Reharmonizing without wrecking the melody",
+        "body": [
+          "Reharmonization means changing the chords under a melody that stays the same. The one rule: check the melody note against the new chord. If it is a chord tone or a pleasant tension (a 9th, 11th or 13th), the substitution works; if it clashes with the chord's 3rd (a half step above it, for example), choose another chord or keep the original.",
+          "Use substitutions where the melody holds a long note or at the end of a phrase, where the ear expects movement. One or two well-placed changes sound sophisticated; changing every chord usually sounds like a harmony exercise."
+        ],
+        "list": [
+          "Approach any chord with its secondary dominant",
+          "Swap a V7 for the dominant 7th a tritone away",
+          "Turn IV into iv for a moment of melancholy",
+          "Fill whole-step root movement with a passing dim7"
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "Secondary dominant loops",
+        "description": "Strum C–A7–Dm–G7 (one bar each), then C–E7–Am–D7–G7. Sing or hum the leading tone in each secondary dominant (C# in A7, G# in E7, F# in D7) and hear it resolve up a half step. Done: both loops four times at 100 BPM with clean changes.",
+        "startBpm": 70,
+        "targetBpm": 100,
+        "minutes": 7
+      },
+      {
+        "title": "Tritone sub and passing diminished",
+        "description": "Alternate Dm7–G7–Cmaj7 with Dm7–Db7–Cmaj7 (two beats each, Cmaj7 for a full bar). Then play C–C#dim7–Dm7–G7. Listen to the bass: D–Db–C in the first, C–C#–D in the second. Done: each progression four times at 90 BPM and you can say which one you prefer and why.",
+        "startBpm": 60,
+        "targetBpm": 90,
+        "minutes": 8
+      },
+      {
+        "title": "Three-way reharm",
+        "description": "Start with C–Am–F–G7 (one bar each) and a simple melody you improvise over it. Make three versions: (1) put E7 before Am; (2) follow F with Fm; (3) replace G7 with Db7. Record each version with the same melody. Done: three recordings and a written note on which substitution served the melody best.",
+        "minutes": 10
+      }
+    ],
+    "routine": [
+      {
+        "label": "Warm-up",
+        "minutes": 4,
+        "task": "Diatonic seventh chords in C (Cmaj7, Dm7, Em7, Fmaj7, G7, Am7, Bm7b5), one strum each, naming the Roman numerals."
+      },
+      {
+        "label": "Secondary dominants",
+        "minutes": 7,
+        "task": "Secondary dominant loops; name the target chord before you play each dominant."
+      },
+      {
+        "label": "Subs & borrowing",
+        "minutes": 8,
+        "task": "Tritone sub, passing dim7 and Fm/Bb borrowings; one reharm version per day."
+      },
+      {
+        "label": "Song",
+        "minutes": 6,
+        "task": "Play Creep (G–B–C–Cm) with an arpeggiated pattern, listening for the borrowed Cm."
+      },
+      {
+        "label": "Review",
+        "minutes": 5,
+        "task": "Stage 26: say the key signature and the V7 chord for C, G, D, F and Bb using the circle of fifths."
+      }
+    ],
+    "song": {
+      "title": "Creep",
+      "artist": "Radiohead",
+      "why": "A four-chord loop in G built from two of this stage's ideas: B major is a chromatic chord (the dominant of Em, which resolves deceptively to C), and Cm is iv borrowed from G minor. The shift from C to Cm is exactly the bittersweet modal-interchange colour.",
+      "chords": [
+        "G",
+        "B",
+        "C",
+        "Cm"
+      ],
+      "tip": "Play C as a barre at the 3rd fret (A shape) so moving to Cm only changes one finger; you will hear the major 3rd E drop to the minor 3rd Eb."
+    },
+    "mistakes": [
+      {
+        "mistake": "Adding substitutions without checking the melody, causing harsh clashes.",
+        "fix": "Play the melody note on the downbeat of each new chord. If it is a half step above the chord's 3rd or root, choose a different substitution."
+      },
+      {
+        "mistake": "Treating secondary dominants as random \"spicy\" chords.",
+        "fix": "Always name the target: A7 must go to Dm (or at least toward it). Say \"five of two\" as you play it."
+      },
+      {
+        "mistake": "Reharmonizing every bar.",
+        "fix": "Limit yourself to two substitutions per eight bars, placed at phrase ends or on long melody notes."
+      }
+    ],
+    "review": "In C major, play C–A7–Dm–Db7–C and name the function of every chord.",
+    "quiz": [
+      {
+        "question": "In C major, which chord is the secondary dominant of Am (V/vi)?",
+        "options": [
+          "D7",
+          "B7",
+          "E7",
+          "A7"
+        ],
+        "answer": 2,
+        "explain": "E is a 5th above A, so E7 is V of Am; its G# leads up to A."
+      },
+      {
+        "question": "Why can Db7 replace G7 resolving to C?",
+        "options": [
+          "Db7 is diatonic to C major",
+          "Both have the same root",
+          "They share the same tritone (B/Cb and F)",
+          "Db is the relative minor of G"
+        ],
+        "answer": 2,
+        "explain": "G7's 3rd and 7th (B and F) are Db7's 7th and 3rd, so the tension and resolution are the same."
+      },
+      {
+        "question": "Fm in the key of C major is best described as...",
+        "options": [
+          "A secondary dominant",
+          "A tritone substitution",
+          "A diatonic chord of C major",
+          "A borrowed iv chord from C minor"
+        ],
+        "answer": 3,
+        "explain": "Fm belongs to C minor; using it in C major is modal interchange."
+      },
+      {
+        "question": "Which chord works as a passing chord between C and Dm?",
+        "options": [
+          "Bb",
+          "Ebmaj7",
+          "C#dim7",
+          "F#7"
+        ],
+        "answer": 2,
+        "explain": "C#dim7 has a bass note between C and D, and its notes lead by half step into Dm."
+      }
+    ]
+  },
+  {
+    "stage": 44,
+    "slug": "jazz-voicings-ii-v-i",
+    "title": "Jazz Voicings & the ii–V–I",
+    "focus": "Harmony",
+    "tagline": "Learn the progression at the heart of jazz and the lean, voice-led chord shapes that make it sound like jazz.",
+    "estimatedTime": "3–4 weeks",
+    "dailyMinutes": 35,
+    "goals": [
+      "Play a ii–V–I in C and G with shell voicings (root, 3rd, 7th) in time at 120 BPM",
+      "Play the drop-2 Dm7–G7–Cmaj7 on the top four strings, naming which voice moves at each change",
+      "Play a minor ii–V–i (Bm7b5–E7b9–Am7) in A minor",
+      "Comp through Autumn Leaves in E minor using Charleston rhythm for two choruses without stopping"
+    ],
+    "theory": [
+      {
+        "heading": "The ii–V–I and guide tones",
+        "body": [
+          "The **ii–V–I** is the most common progression in jazz: in C major it is Dm7–G7–Cmaj7. It is simply the strongest root movement in tonal music, down a 5th twice (D to G to C), with each chord a seventh chord from the key (Stage 25). Standards are largely chains of ii–V–Is in different keys.",
+          "What makes it flow is its **guide tones**, the 3rd and 7th of each chord. Dm7's 7th, C, falls a half step to B, the 3rd of G7; Dm7's 3rd, F, stays put and becomes the 7th of G7. Then G7's 7th, F, falls to E, the 3rd of Cmaj7, while G7's 3rd, B, stays and becomes the 7th of Cmaj7. Every change is a half step or a common tone. This is the same guide-tone idea you used for soloing in Stage 37."
+        ]
+      },
+      {
+        "heading": "Shell voicings",
+        "body": [
+          "Jazz guitarists rarely play full six-string chords. **Shell voicings** contain only the root, 3rd and 7th, the notes that define the chord. They are compact, leave room for bass and piano, and change quality by moving one finger.",
+          "Alternate root strings so the hand barely moves: Dm7 with its root on the A string (x5x56x: D, C, F), G7 with its root on the low E (3x34xx: G, F, B), and Cmaj7 back on the A string (x3x45x: C, B, E). In G major the same idea gives Am7 (5x55xx), D7 (x545xx: D, F#, C) and Gmaj7 (3x44xx). Mute the unused strings with the underside of your fretting fingers."
+        ],
+        "diagrams": [
+          {
+            "type": "chord",
+            "name": "Dm7 shell (1-b7-b3)",
+            "frets": [
+              -1,
+              5,
+              -1,
+              5,
+              6,
+              -1
+            ],
+            "fingers": [
+              0,
+              2,
+              0,
+              3,
+              4,
+              0
+            ]
+          },
+          {
+            "type": "chord",
+            "chord": "G7shell"
+          },
+          {
+            "type": "chord",
+            "name": "Cmaj7 shell (1-7-3)",
+            "frets": [
+              -1,
+              3,
+              -1,
+              4,
+              5,
+              -1
+            ],
+            "fingers": [
+              0,
+              1,
+              0,
+              2,
+              3,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Drop-2 voicings and voice leading",
+        "body": [
+          "Four-note **drop-2** voicings on the top four strings sound fuller and keep the melody on top. The ii–V–I in C at the 3rd fret is a model of smooth voice leading: Dm7 (xx3535: F, C, D, A) to G7 (xx3433: F, B, D, G) to Cmaj7 (xx2413: E, B, C, G).",
+          "Watch each string. Dm7 to G7: the D string stays on F, the G string drops C to B, the B string stays on D and the high e drops A to G. G7 to Cmaj7: F drops to E, B stays, D drops to C and G stays. Nothing moves more than a whole step, which is why it sounds so smooth."
+        ],
+        "diagrams": [
+          {
+            "type": "chord",
+            "name": "Dm7 (drop-2, top four)",
+            "frets": [
+              -1,
+              -1,
+              3,
+              5,
+              3,
+              5
+            ],
+            "fingers": [
+              0,
+              0,
+              1,
+              3,
+              1,
+              4
+            ],
+            "barre": {
+              "fret": 3,
+              "from": 4,
+              "to": 2
+            }
+          },
+          {
+            "type": "chord",
+            "name": "G7 (drop-2, top four)",
+            "frets": [
+              -1,
+              -1,
+              3,
+              4,
+              3,
+              3
+            ],
+            "fingers": [
+              0,
+              0,
+              1,
+              2,
+              1,
+              1
+            ],
+            "barre": {
+              "fret": 3,
+              "from": 4,
+              "to": 1
+            }
+          },
+          {
+            "type": "chord",
+            "name": "Cmaj7 (drop-2, top four)",
+            "frets": [
+              -1,
+              -1,
+              2,
+              4,
+              1,
+              3
+            ],
+            "fingers": [
+              0,
+              0,
+              2,
+              4,
+              1,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Minor ii–V–i and comping rhythm",
+        "body": [
+          "In a minor key the ii chord is half-diminished and the V chord usually carries a b9. In A minor: Bm7b5 (x2323x)–E7b9 (xx2131)–Am7. The F in E7b9 is borrowed from A minor and falls a half step to E, the 5th of Am7, giving that dark, classic minor resolution.",
+          "**Comping** (accompanying) is as much about rhythm as harmony. Two essentials: four-to-the-bar, short, even quarter-note chords in the Freddie Green style, and the **Charleston rhythm**, chords on beat 1 and the \"and\" of 2, which leaves space for the soloist. Keep chords short by releasing fretting pressure right after each stab."
+        ],
+        "diagrams": [
+          {
+            "type": "chord",
+            "chord": "Bm7b5"
+          },
+          {
+            "type": "chord",
+            "name": "E7b9 (xx2131)",
+            "frets": [
+              -1,
+              -1,
+              2,
+              1,
+              3,
+              1
+            ],
+            "fingers": [
+              0,
+              0,
+              2,
+              1,
+              3,
+              1
+            ],
+            "barre": {
+              "fret": 1,
+              "from": 3,
+              "to": 1
+            }
+          },
+          {
+            "type": "chord",
+            "chord": "Am7"
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "Shell ii–V–I in two keys",
+        "description": "One bar each of Dm7–G7–Cmaj7 with shells, four quarter-note strums per bar, then the same in G (Am7 5x55xx, D7 x545xx, Gmaj7 3x44xx). Done: both keys four times through at 120 BPM with muted unused strings and no gaps between chords.",
+        "startBpm": 70,
+        "targetBpm": 120,
+        "minutes": 8
+      },
+      {
+        "title": "Drop-2 voice leading with Charleston",
+        "description": "Play the drop-2 Dm7–G7–Cmaj7 at the 3rd fret, Cmaj7 for two bars, comping with the Charleston rhythm (beat 1 and the \"and\" of 2). Say out loud which note changes at each chord. Done: eight cycles at 120 BPM with short, swung stabs.",
+        "startBpm": 60,
+        "targetBpm": 120,
+        "minutes": 9
+      },
+      {
+        "title": "Minor ii–V–i",
+        "description": "Bm7b5–E7b9–Am7, one bar each, with Am7 held for two. Listen for the F in E7b9 falling to E. Done: four times at 100 BPM with clean changes, then transpose to D minor (Em7b5–A7b9–Dm7) by moving the shapes.",
+        "startBpm": 60,
+        "targetBpm": 100,
+        "minutes": 6
+      },
+      {
+        "title": "Comp Autumn Leaves",
+        "description": "In E minor, the progression is Am7–D7–Gmaj7–Cmaj7–F#m7b5–B7–Em, a major ii–V–I followed by a minor one. Use shells and the Charleston rhythm along with a backing track. Done: two full choruses at 120 BPM without stopping.",
+        "startBpm": 80,
+        "targetBpm": 120,
+        "minutes": 8,
+        "diagram": {
+          "type": "chord",
+          "name": "F#m7b5 (2x221x)",
+          "frets": [
+            2,
+            -1,
+            2,
+            2,
+            1,
+            -1
+          ],
+          "fingers": [
+            2,
+            0,
+            3,
+            4,
+            1,
+            0
+          ]
+        }
+      }
+    ],
+    "routine": [
+      {
+        "label": "Warm-up",
+        "minutes": 4,
+        "task": "Name the 3rd and 7th of Dm7, G7 and Cmaj7 and play them as two-note dyads."
+      },
+      {
+        "label": "Shells",
+        "minutes": 8,
+        "task": "Shell ii–V–I in C, G and one new key each day."
+      },
+      {
+        "label": "Drop-2",
+        "minutes": 9,
+        "task": "Drop-2 ii–V–I with Charleston rhythm; then the minor ii–V–i."
+      },
+      {
+        "label": "Song",
+        "minutes": 9,
+        "task": "Comp Autumn Leaves in E minor with a backing track; record one chorus a week."
+      },
+      {
+        "label": "Review",
+        "minutes": 5,
+        "task": "Stage 34: arpeggiate Dm7, G7 and Cmaj7 in one position to hear the chord tones you are voicing."
+      }
+    ],
+    "song": {
+      "title": "Autumn Leaves",
+      "artist": "Joseph Kosma (jazz standard; famously recorded by Cannonball Adderley with Miles Davis)",
+      "why": "The ideal first standard: its whole form is built from major and minor ii–V–Is. In E minor the chords are Am7–D7–Gmaj7–Cmaj7 then F#m7b5–B7–Em, so you practise both progressions from this stage in a real tune.",
+      "chords": [
+        "Am7",
+        "D7",
+        "Gmaj7",
+        "Cmaj7",
+        "B7",
+        "Em"
+      ],
+      "tip": "Play F#m7b5 as 2x221x. Spot the ii–V–Is first; once you see them, the whole tune is just two shapes moving around."
+    },
+    "mistakes": [
+      {
+        "mistake": "Letting chords ring for the whole bar, so comping sounds like strumming.",
+        "fix": "Release fretting pressure right after each stab; jazz comping is short and rhythmic."
+      },
+      {
+        "mistake": "Jumping around the neck between ii, V and I.",
+        "fix": "Choose voicings that keep common tones on the same string; move only the notes that must move."
+      },
+      {
+        "mistake": "Unmuted strings ringing inside shell voicings.",
+        "fix": "Let the underside of the fretting fingers touch the skipped strings and strum only with a light, controlled stroke or pluck the notes with fingers."
+      },
+      {
+        "mistake": "Playing E7 instead of E7b9 in minor keys and wondering why it sounds bright.",
+        "fix": "In a minor ii–V–i, use the b9 (F over E7) so the dominant matches the minor key."
+      }
+    ],
+    "review": "Play the drop-2 Dm7–G7–Cmaj7 at the 3rd fret and name which note moves at each change.",
+    "quiz": [
+      {
+        "question": "Which notes are the guide tones of G7?",
+        "options": [
+          "G and D",
+          "B and F",
+          "D and F",
+          "G and B"
+        ],
+        "answer": 1,
+        "explain": "Guide tones are the 3rd and 7th: B and F for G7."
+      },
+      {
+        "question": "Moving from Dm7 to G7, what happens to Dm7's 7th (C)?",
+        "options": [
+          "It stays as the root",
+          "It jumps to G",
+          "It falls a half step to B, the 3rd of G7",
+          "It rises to D"
+        ],
+        "answer": 2,
+        "explain": "C to B is the classic guide-tone half step from ii to V."
+      },
+      {
+        "question": "In A minor, the ii–V–i is...",
+        "options": [
+          "Bm7–E7–Am7",
+          "Dm7–G7–Cmaj7",
+          "Bm7b5–E7b9–Am7",
+          "Em7–A7–Dm7"
+        ],
+        "answer": 2,
+        "explain": "The ii in minor is half-diminished (Bm7b5) and the V often has a b9."
+      },
+      {
+        "question": "The Charleston comping rhythm places chords on...",
+        "options": [
+          "Beats 2 and 4 only",
+          "Beat 4 only",
+          "Every eighth note",
+          "Beat 1 and the \"and\" of 2"
+        ],
+        "answer": 3,
+        "explain": "Beat 1 and the \"and\" of 2 is the Charleston figure, leaving the second half of the bar open."
+      }
+    ]
+  },
+  {
+    "stage": 45,
+    "slug": "neo-soul-voicings",
+    "title": "Neo-Soul Voicings & Embellishments",
+    "focus": "Artistry",
+    "tagline": "Lush extended chords, hammer-on flourishes and sliding double stops: the warm, conversational sound of neo-soul guitar.",
+    "estimatedTime": "3 weeks",
+    "dailyMinutes": 30,
+    "goals": [
+      "Play Dm9–G13–Cmaj9 with smooth voice leading in a laid-back sixteenth-note groove at 80 BPM",
+      "Add hammer-on embellishments inside a chord shape without losing the groove",
+      "Slide diatonic 3rds up and down the G and B strings in C major",
+      "Record eight bars of an Am7–D9 vamp mixing chords and fills"
+    ],
+    "theory": [
+      {
+        "heading": "Where the sound comes from",
+        "body": [
+          "Neo-soul guitar descends from Curtis Mayfield and Jimi Hendrix's ballads, where the guitarist decorated chords with hammer-ons, slides and little melodic fills instead of strumming. Players like those on D'Angelo and Erykah Badu records, and later John Mayer, Tom Misch and Mark Lettieri, mixed that with jazz-derived extended chords (Stages 33 and 44).",
+          "The result is a texture where chord and melody are woven together. The fretting hand stays in one chord shape most of the time and adds notes from the matching pentatonic or mode around it, so the chord never quite stops and the melody never quite starts."
+        ]
+      },
+      {
+        "heading": "Extended voicings that flow",
+        "body": [
+          "The core sound is 9ths, 11ths and 13ths on the middle strings. Play Dm9 (x5355x), G13 (3x345x) and Cmaj9 (x3243x) as a ii–V–I and notice how little moves. Dm9 to G13: the D string F stays (3rd of Dm9 becomes 7th of G13), the G string C drops to B, and the B string E stays (the 9th becomes the 13th). G13 to Cmaj9: F drops to E, B stays as the 7th, and E drops to D, the 9th.",
+          "Also learn Em9 (022002), Am11 (x00010) and Fmaj7#11 (xx3200): open-string voicings that ring beautifully and are easy to decorate with hammer-ons."
+        ],
+        "diagrams": [
+          {
+            "type": "chord",
+            "chord": "Dm9"
+          },
+          {
+            "type": "chord",
+            "chord": "G13"
+          },
+          {
+            "type": "chord",
+            "chord": "Cmaj9"
+          },
+          {
+            "type": "chord",
+            "chord": "Em9"
+          },
+          {
+            "type": "chord",
+            "chord": "Am11"
+          },
+          {
+            "type": "chord",
+            "chord": "Fmaj7#11"
+          }
+        ]
+      },
+      {
+        "heading": "Embellishments",
+        "body": [
+          "The classic move is the **hammer-on into a chord tone**: hit a note a step below a chord tone and hammer up to it, for example the 2nd to the 3rd, or the 4th to the 5th. On a D9 chord, hammering F to F# on the D string (fret 3 to 4) is pure soul: the bluesy minor 3rd resolving to the major 3rd, like the move you used over A7 in Stage 37.",
+          "The other staples are **slides** into a chord from a fret below, **double stops** in 3rds or 6ths moving through the scale, and quick pull-offs from a chord tone to the note below it. Use them sparingly and in rhythm: each embellishment should sit on a sixteenth-note subdivision."
+        ]
+      },
+      {
+        "heading": "Feel",
+        "body": [
+          "Neo-soul sits slightly behind the beat with a lazy sixteenth-note swing. Ghost notes (muted strums) fill the spaces, dynamics stay soft, and chords are often plucked with fingers or a mix of pick and fingers (Stage 40). Use a clean tone with the neck pickup and roll the tone knob back a little."
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "Dm9–G13–Cmaj9 groove",
+        "description": "Two beats each of Dm9 and G13, a full bar of Cmaj9, in a laid-back sixteenth strum with muted ghost strokes between the chord hits. Keep common tones held down between changes. Done: sixteen bars at 80 BPM where the changes sound connected, not chopped.",
+        "startBpm": 60,
+        "targetBpm": 85,
+        "minutes": 8
+      },
+      {
+        "title": "Am7–D9 vamp with fills",
+        "description": "Bar 1 over Am7: the A minor triad at the 5th fret, a hammer from B to C, then a pull-off from G to E. Bar 2 over D9: hammer F to F# on the D string, a C+E double stop, then slide E up to F#. Play with pick and fingers. Done: eight bars at 80 BPM, embellishments in time, recorded.",
+        "startBpm": 60,
+        "targetBpm": 85,
+        "minutes": 9,
+        "diagram": {
+          "type": "tab",
+          "title": "Am7 – D9 embellishments",
+          "lines": [
+            "e|-5---------------------|---------5----------|",
+            "B|-5----------5--8p5-----|------5-----5/7-----|",
+            "G|-5-----4h5----------5--|------5----------5--|",
+            "D|-----------------------|-3h4----------------|",
+            "A|-----------------------|--------------------|",
+            "E|-----------------------|--------------------|"
+          ]
+        }
+      },
+      {
+        "title": "Sliding diatonic 3rds",
+        "description": "Diatonic 3rds in C major on the G and B strings: C–E, D–F, E–G, F–A, G–B and back. Slide between shapes on the same two fingers where possible, adding a grace slide from one fret below on every other shape. Done: up and down in time at 90 BPM, then improvise a two-bar fill with them over Cmaj9.",
+        "startBpm": 60,
+        "targetBpm": 90,
+        "minutes": 6,
+        "diagram": {
+          "type": "tab",
+          "title": "C major 3rds on G & B",
+          "lines": [
+            "e|-------------------------------|",
+            "B|-5--6--8--10--12--10--8--6--5--|",
+            "G|-5--7--9--10--12--10--9--7--5--|",
+            "D|-------------------------------|",
+            "A|-------------------------------|",
+            "E|-------------------------------|"
+          ]
+        }
+      }
+    ],
+    "routine": [
+      {
+        "label": "Warm-up",
+        "minutes": 4,
+        "task": "Open Em9, Am11 and Fmaj7#11, letting each ring, then adding one hammer-on per chord."
+      },
+      {
+        "label": "Voicings",
+        "minutes": 8,
+        "task": "Dm9–G13–Cmaj9 groove; on alternate days transpose it up two frets to Em9–A13–Dmaj9."
+      },
+      {
+        "label": "Embellishments",
+        "minutes": 9,
+        "task": "Am7–D9 vamp tab, then the 3rds; finish by improvising fills."
+      },
+      {
+        "label": "Song",
+        "minutes": 5,
+        "task": "Little Wing chord progression, decorating each chord with one hammer-on or slide."
+      },
+      {
+        "label": "Review",
+        "minutes": 4,
+        "task": "Stage 35: improvise over the Am7–D9 vamp using A Dorian, landing on the F# over D9."
+      }
+    ],
+    "song": {
+      "title": "Little Wing",
+      "artist": "Jimi Hendrix",
+      "why": "The blueprint for neo-soul rhythm guitar. Over Em, G, Am, Bm, Bb, F, C and D, Hendrix keeps chord shapes under his hand and fills them with hammer-ons, slides and double stops, exactly the vocabulary of this stage.",
+      "chords": [
+        "Em",
+        "G",
+        "Am",
+        "Bm",
+        "Bb",
+        "F",
+        "C",
+        "D"
+      ],
+      "tip": "Hendrix often fretted bass notes with his thumb; if that is uncomfortable, use partial barre shapes on the top four strings and keep one finger free for hammer-ons."
+    },
+    "mistakes": [
+      {
+        "mistake": "Embellishing every beat until the chords disappear.",
+        "fix": "Allow one fill per bar at most, ideally at the end of the bar, and let the chord breathe on beat 1."
+      },
+      {
+        "mistake": "Hammer-ons that are louder or softer than the chord.",
+        "fix": "Practise the hammer slowly at the same volume as the chord; hammer from closer to the string rather than harder."
+      },
+      {
+        "mistake": "Rushing the groove so it sounds stiff.",
+        "fix": "Play with a drum loop and aim slightly behind the snare; count sixteenths aloud at first."
+      }
+    ],
+    "review": "Play Dm9–G13–Cmaj9 twice with ghost-note sixteenths, then add one hammer-on fill over the Cmaj9.",
+    "quiz": [
+      {
+        "question": "From Dm9 (x5355x) to G13 (3x345x), what happens to the note on the B string?",
+        "options": [
+          "It is muted",
+          "It moves up a whole step",
+          "It stays on E: the 9th of Dm becomes the 13th of G",
+          "It drops to C"
+        ],
+        "answer": 2,
+        "explain": "The B string 5th fret E is held. Over D it is the 9th; over G it is the 13th."
+      },
+      {
+        "question": "Over a D9 chord, hammering from F to F# on the D string is effective because...",
+        "options": [
+          "It resolves the bluesy minor 3rd to the chord's major 3rd",
+          "F is the 9th of D9",
+          "It creates a tritone substitution",
+          "F# is the root of D9"
+        ],
+        "answer": 0,
+        "explain": "F is the b3, F# the major 3rd: tension resolving into a chord tone."
+      },
+      {
+        "question": "Which pair is a diatonic 3rd in C major on the G and B strings?",
+        "options": [
+          "G string 5, B string 6 (C and F)",
+          "G string 7, B string 6 (D and F)",
+          "G string 7, B string 7 (D and F#)",
+          "G string 6, B string 6 (C# and F)"
+        ],
+        "answer": 1,
+        "explain": "D and F are both in C major and a minor 3rd apart; F# and C# are outside the key."
+      }
+    ]
+  },
+  {
+    "stage": 46,
+    "slug": "composition-songwriting",
+    "title": "Composition & Songwriting",
+    "focus": "Artistry",
+    "tagline": "Turn everything you know into music that did not exist before: hooks, progressions, form and a finished demo.",
+    "estimatedTime": "3–4 weeks",
+    "dailyMinutes": 30,
+    "goals": [
+      "Capture at least ten short musical ideas (riffs, loops, melodies) in a voice-memo library",
+      "Write a two-bar motif and develop it four ways: repetition, sequence, rhythmic variation and inversion",
+      "Build a verse and a chorus that contrast clearly in register, rhythm or harmony",
+      "Finish and record a complete song or instrumental demo of at least two minutes"
+    ],
+    "theory": [
+      {
+        "heading": "Ideas first, judgement later",
+        "body": [
+          "Every song starts as a fragment: a riff, a four-chord loop, a hummed melody or a rhythm. Your job at the start is to collect fragments, not to judge them. Keep a voice-memo folder on your phone and record anything that makes you stop noodling and play it again. Name each memo with the key and tempo.",
+          "Constraints make ideas come faster. Pick one: only three chords, a key you rarely use, a capo at the 7th fret, an open tuning, or \"start with the bass note\". Limiting choices pushes you away from your habits and toward something new."
+        ]
+      },
+      {
+        "heading": "Motifs and melody",
+        "body": [
+          "A **motif** is a short, recognisable idea, often just three or four notes with a distinctive rhythm. Strong melodies take a motif and develop it: repeat it, move it up or down the scale (a **sequence**), change its rhythm, flip its direction (inversion), or extend its ending. Repetition makes a hook memorable; variation keeps it interesting.",
+          "The example below is a falling three-note motif (E–D–C) over C, moved down one step over G and again over Am, then inverted and extended over F to land on F. Notice that each bar ends on a chord tone of its chord: the chord-tone targeting from Stage 37 is also the secret of singable melodies."
+        ],
+        "diagrams": [
+          {
+            "type": "tab",
+            "title": "Motif and sequence over C – G – Am – F",
+            "lines": [
+              "e|-------------|-------------|-------------|-------1-----|",
+              "B|-5--3--1-----|-3--1--------|-1-----------|-1--3--------|",
+              "G|-------------|-------4-----|----4--2-----|-------------|",
+              "D|-------------|-------------|-------------|-------------|",
+              "A|-------------|-------------|-------------|-------------|",
+              "E|-------------|-------------|-------------|-------------|"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Progressions and form",
+        "body": [
+          "Use your Stage 25 diatonic chords as a palette. Familiar loops (I–V–vi–IV, vi–IV–I–V, I–IV) are not clichés if the melody and rhythm are yours. Spice them with one move from Stage 43: a secondary dominant before the chorus, or a borrowed iv to darken the end of a line.",
+          "Most songs use a small set of sections: verse (story), chorus (main hook, repeated), and sometimes a pre-chorus to build tension and a bridge for contrast. The chorus must feel like an arrival, so contrast it with the verse: higher melody, a change of chord rhythm, starting on a different chord (the IV or vi instead of I), or switching from fingerpicking to strumming."
+        ],
+        "list": [
+          "Verse: lower register, more words or notes, sparser accompaniment",
+          "Chorus: higher, simpler, repeated, fuller accompaniment",
+          "Bridge: a new chord or key area, then return to the chorus"
+        ]
+      },
+      {
+        "heading": "Finishing",
+        "body": [
+          "Unfinished songs teach you far less than finished imperfect ones. Set a deadline (one week per song), allow placeholder lyrics or melody, and record a rough demo even if parts are weak. You can always rewrite later; you cannot improve a song that only exists as a ten-second memo."
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "Idea capture",
+        "description": "Spend five minutes improvising freely, then record any fragment worth keeping: a riff, a loop or a melody. Label it with key and tempo. Done: ten labelled ideas in your memo library by the end of the first week.",
+        "minutes": 6
+      },
+      {
+        "title": "Motif development",
+        "description": "Play the motif tab, then write your own three- or four-note motif over a four-chord loop. Make four versions: exact repetition, a sequence moved through the chords, a rhythmic variation and an inversion. Done: all four versions recorded over the loop, each ending on a chord tone.",
+        "startBpm": 70,
+        "targetBpm": 90,
+        "minutes": 8
+      },
+      {
+        "title": "Verse versus chorus",
+        "description": "Take one of your ideas and build a verse and a chorus. Make at least two contrasts between them (register, chord rhythm, starting chord, picking style). Done: a recording of verse–chorus–verse–chorus where a friend can tell where the chorus starts without being told.",
+        "minutes": 10
+      },
+      {
+        "title": "One-week demo",
+        "description": "Arrange a complete piece: intro, verse, chorus, bridge or solo section, final chorus and ending. Record it to a click in one guitar part plus voice or a lead line. Done: a finished demo of at least two minutes, exported and saved, within seven days.",
+        "minutes": 10
+      }
+    ],
+    "routine": [
+      {
+        "label": "Warm-up",
+        "minutes": 3,
+        "task": "Play I–V–vi–IV in a key you have never written in, using barre shapes."
+      },
+      {
+        "label": "Idea capture",
+        "minutes": 7,
+        "task": "Free improvisation; record anything worth keeping."
+      },
+      {
+        "label": "Writing",
+        "minutes": 12,
+        "task": "Motif development or verse/chorus work on your current song."
+      },
+      {
+        "label": "Demo",
+        "minutes": 4,
+        "task": "Record or re-record one section of your demo."
+      },
+      {
+        "label": "Review",
+        "minutes": 4,
+        "task": "Stage 25: write out the diatonic chords of the key you are writing in and try one you have not used yet."
+      }
+    ],
+    "song": {
+      "title": "Let It Be",
+      "artist": "The Beatles",
+      "why": "A lesson in how far a simple palette can go: the I–V–vi–IV loop in C (C, G, Am, F) supports a verse and a chorus that still contrast, through melody register, rhythm and the descending bass line. The hook is a short motif repeated and varied.",
+      "chords": [
+        "C",
+        "G",
+        "Am",
+        "F"
+      ],
+      "tip": "Play the verse fingerpicked and the chorus strummed to hear how much contrast arrangement alone creates; then try the same trick in your own song."
+    },
+    "mistakes": [
+      {
+        "mistake": "Throwing away ideas that do not sound finished.",
+        "fix": "Record everything worth a second listen; judge the library weekly, not in the moment."
+      },
+      {
+        "mistake": "Verse and chorus that sound the same.",
+        "fix": "Change at least two things: melody register, chord rhythm, starting chord, or texture."
+      },
+      {
+        "mistake": "Endlessly polishing the first eight bars and never finishing.",
+        "fix": "Set a one-week deadline and allow placeholders; finish the whole form before refining any part."
+      }
+    ],
+    "review": "Write a two-bar motif over C–G–Am–F and play it as a sequence through all four chords.",
+    "quiz": [
+      {
+        "question": "Moving a motif to start on a different scale step while keeping its shape is called...",
+        "options": [
+          "Modulation",
+          "Retrograde",
+          "Inversion",
+          "Sequence"
+        ],
+        "answer": 3,
+        "explain": "A sequence repeats the same pattern starting from a new pitch."
+      },
+      {
+        "question": "Which change best helps a chorus feel like an arrival after the verse?",
+        "options": [
+          "Same melody, same register",
+          "Raising the melody and changing the accompaniment texture",
+          "Making it quieter and sparser than the verse",
+          "Removing the hook"
+        ],
+        "answer": 1,
+        "explain": "A higher melody and fuller or different texture create contrast and lift."
+      },
+      {
+        "question": "Why end melodic phrases on chord tones?",
+        "options": [
+          "They are easier to sing loudly",
+          "It is required in 4/4",
+          "They are the only legal notes",
+          "They sound stable and make the melody fit the harmony"
+        ],
+        "answer": 3,
+        "explain": "Chord tones on strong beats and phrase ends make melody and harmony agree."
+      }
+    ]
+  },
+  {
+    "stage": 47,
+    "slug": "developing-your-style",
+    "title": "Developing Your Own Style",
+    "focus": "Artistry",
+    "tagline": "Copy, combine, transform: turn your influences into a voice that sounds like you.",
+    "estimatedTime": "4 weeks (then ongoing)",
+    "dailyMinutes": 30,
+    "goals": [
+      "Transcribe and play along with one 4–8 bar phrase from each of three different players",
+      "Mutate one lick into five distinct variations using rhythm, register and articulation",
+      "Define your \"signature\" choices (tone, vibrato, two go-to phrases) in writing",
+      "Record a weekly one-minute improvisation for four weeks and note what is consistent"
+    ],
+    "theory": [
+      {
+        "heading": "Style is a set of choices",
+        "body": [
+          "Your style is simply the sum of choices you make consistently: which notes you favour, how you bend and apply vibrato, how much space you leave, your rhythm, your tone, and what you avoid. Players are recognisable in one note because those choices are so consistent; think of David Gilmour's slow, wide bends or B.B. King's quick, shimmering vibrato.",
+          "Nobody invents a style from nothing. The reliable path is **copy, combine, transform**: learn your heroes' vocabulary accurately, mix ideas from players who do not normally meet, and gradually bend them toward your own taste. Copying one player makes you a clone; drawing from three or four very different ones makes you original."
+        ]
+      },
+      {
+        "heading": "Building a vocabulary, then making it yours",
+        "body": [
+          "Use the transcription skills from Stage 31 to collect short phrases, not whole solos. For each, ask why it works: which chord tone it lands on, what rhythm it uses, where the bend goes. Store them in a \"lick lexicon\" with notes.",
+          "Then **mutate** them. Change the starting beat (rhythmic displacement), the register (an octave higher), the articulation (slide instead of pick), the length (delete notes), or the ending note. Below, a plain pentatonic phrase is reshaped by starting it after a rest, adding a whole-step bend on the B string and finishing with vibrato. The notes barely change, but the personality does."
+        ],
+        "diagrams": [
+          {
+            "type": "tab",
+            "title": "Original lick (bar 1) and a mutation (bar 2)",
+            "lines": [
+              "e|-------------------|------------------------|",
+              "B|-8--5--------------|----8b10--5-------------|",
+              "G|-------7--5--------|-------------7--5~------|",
+              "D|-------------7-----|--------------------7~--|",
+              "A|-------------------|------------------------|",
+              "E|-------------------|------------------------|"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Tone and touch",
+        "body": [
+          "Much of your sound is in your hands: how hard you pick, where you pick (near the bridge is brighter, near the neck warmer), pick versus fingers, and how you mute. Before buying gear, try playing the same phrase five ways with your hands alone.",
+          "For gear, consistency beats variety. Most players use less gain than they think, a simple EQ, and a couple of effects they know deeply. A useful exercise is a **one-sound month**: one guitar, one amp setting, no presets. You will find out what your hands are really doing."
+        ],
+        "list": [
+          "Choose three influences from different genres",
+          "Pick two signature moves and use them deliberately",
+          "Record weekly and listen for what keeps coming back"
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "Influence map",
+        "description": "Choose three players from different styles. Transcribe one 4–8 bar phrase from each, by ear where possible. Write one sentence on what makes each recognisable. Done: all three played along with the recordings at full speed, plus your notes.",
+        "minutes": 8
+      },
+      {
+        "title": "Lick mutation",
+        "description": "Take the original lick from the tab or one of your transcriptions and create five variations: displaced start, different octave, added bend or slide, notes removed, new ending note. Done: all five played over a backing track at 80 BPM, with the one you like best saved to your lick lexicon.",
+        "startBpm": 70,
+        "targetBpm": 90,
+        "minutes": 7
+      },
+      {
+        "title": "One sound, three genres",
+        "description": "With a single tone setting, improvise for one minute each over a blues, a funk vamp and a ballad. Done: three recordings in one session, and a written note of which signature moves appeared in all three.",
+        "minutes": 8
+      },
+      {
+        "title": "Weekly signature take",
+        "description": "Once a week, record one minute of improvisation over the same backing track. Do not delete any. Done: four takes over four weeks and a list of three things you hear yourself doing on purpose.",
+        "minutes": 5
+      }
+    ],
+    "routine": [
+      {
+        "label": "Warm-up",
+        "minutes": 3,
+        "task": "Play a phrase five ways: pick near the bridge, near the neck, with fingers, soft, hard."
+      },
+      {
+        "label": "Transcribe",
+        "minutes": 8,
+        "task": "Work on the current influence-map phrase by ear, a few notes at a time."
+      },
+      {
+        "label": "Mutation",
+        "minutes": 7,
+        "task": "Create and record two variations of one lick from your lexicon."
+      },
+      {
+        "label": "Improvise",
+        "minutes": 8,
+        "task": "Solo over Comfortably Numb-style changes (Bm–A–G–Em) using your signature moves."
+      },
+      {
+        "label": "Review",
+        "minutes": 4,
+        "task": "Stage 21: whole-step bends on the B and G strings, checked against the target note, with vibrato at the top."
+      }
+    ],
+    "song": {
+      "title": "Comfortably Numb",
+      "artist": "Pink Floyd",
+      "why": "David Gilmour's solos are the textbook example of a personal voice: mostly B minor pentatonic over Bm, A, G and Em, made unmistakable by his phrasing, slow bends, vibrato and tone. The same notes in different hands sound nothing like this.",
+      "chords": [
+        "Bm",
+        "A",
+        "G",
+        "Em",
+        "D",
+        "C"
+      ],
+      "tip": "Learn one phrase from a solo, then play it with your own vibrato and timing and compare: that gap is your style emerging."
+    },
+    "mistakes": [
+      {
+        "mistake": "Copying one hero so closely that you sound like a tribute act.",
+        "fix": "Study at least three very different players and deliberately combine their ideas."
+      },
+      {
+        "mistake": "Chasing style through gear purchases.",
+        "fix": "Do a one-sound month and develop touch first; buy gear only to solve a specific, named problem."
+      },
+      {
+        "mistake": "Avoiding recordings because you dislike hearing yourself.",
+        "fix": "Record weekly and listen once for strengths only; growth shows over weeks, not in a single take."
+      }
+    ],
+    "review": "Take one lick from your lexicon and play it three ways: displaced by an eighth note, an octave higher, and with a bend at the end.",
+    "quiz": [
+      {
+        "question": "What is the most reliable way to develop an original style?",
+        "options": [
+          "Copy one player perfectly",
+          "Learn from several different players, combine and transform their ideas",
+          "Buy a signature guitar",
+          "Avoid listening to other guitarists"
+        ],
+        "answer": 1,
+        "explain": "Copy, combine, transform: blending varied influences produces something new."
+      },
+      {
+        "question": "Starting the same lick an eighth note later is called...",
+        "options": [
+          "Modulation",
+          "Rhythmic displacement",
+          "Inversion",
+          "Transposition"
+        ],
+        "answer": 1,
+        "explain": "Displacement moves the rhythm relative to the beat while keeping the notes."
+      },
+      {
+        "question": "A \"one-sound month\" mainly helps you...",
+        "options": [
+          "Discover how much of your tone comes from your hands",
+          "Learn more scales",
+          "Play louder",
+          "Save money on pedals"
+        ],
+        "answer": 0,
+        "explain": "Without changing settings, differences in sound come from touch and choices."
+      }
+    ]
+  },
+  {
+    "stage": 48,
+    "slug": "performance-recording",
+    "title": "Performance & Recording",
+    "focus": "Artistry",
+    "tagline": "The finale: play for people, record yourself properly, and leave with a plan for a lifetime of playing.",
+    "estimatedTime": "4 weeks (then for life)",
+    "dailyMinutes": 40,
+    "goals": [
+      "Play a three-song set from start to finish without stopping, three days in a row",
+      "Record the same part DI and miked, with peaks between −12 and −6 dBFS and no clipping",
+      "Record to a click and comp a final take from at least three full takes",
+      "Perform your graduation piece for at least one other person, live or as a shared recording",
+      "Write a weekly practice plan for the next three months"
+    ],
+    "theory": [
+      {
+        "heading": "Preparing to perform, and stage fright",
+        "body": [
+          "Practice and performance are different modes. In practice you stop and fix; in performance you never stop. Start rehearsing in performance mode: stand if you will stand, play the whole set in order, and when you make a mistake, keep the rhythm going and rejoin at the next chord. Audiences forgive wrong notes; they notice stopped songs.",
+          "Stage fright is adrenaline: a faster heart, shaky or cold hands and a tendency to rush. You cannot remove it, but you can prepare for it. Choose material you can play cleanly at about 80–90% of your maximum, warm your hands, and before you start, breathe out slowly for longer than you breathe in. Count the first song in mentally at the right tempo, because adrenaline will try to push it faster.",
+          "Build exposure gradually: play to your phone, then to one friend, then a small group, then an open mic. Each step makes the next one feel ordinary."
+        ],
+        "list": [
+          "Gear checklist: tuner, spare strings, picks, capo, cables, strap locks",
+          "Plan song transitions and tune between songs, not during them",
+          "Know your first and last notes of every song cold"
+        ]
+      },
+      {
+        "heading": "Recording at home: DI, microphones and gain staging",
+        "body": [
+          "There are two ways to get guitar into a computer. **DI** (direct input) means plugging the guitar into an audio interface's instrument (Hi-Z) input and using an amp simulator. It is quiet, cheap and flexible: you can change the amp sound after recording. **Miking** means placing a microphone in front of an amp or acoustic guitar. It captures the real room and amp, but also any noise around you.",
+          "For an electric amp, a dynamic mic close to the grille (a few centimetres away), slightly off the centre of the speaker cone, is a reliable start: more centred is brighter, more off-centre is warmer. For acoustic guitar, aim a condenser at roughly the 12th–14th fret from about 15–30 cm; pointing at the soundhole gives a boomy sound.",
+          "**Gain staging** means setting levels so the signal is strong but never clips. Set the interface gain while playing your loudest part so the meter peaks around −12 to −6 dBFS. Clipping (hitting 0 dBFS) is permanent distortion; recording a bit lower at 24-bit loses nothing. Use direct monitoring or a small buffer size so there is no audible delay while you play."
+        ]
+      },
+      {
+        "heading": "Click tracks, takes and comping",
+        "body": [
+          "Record to a **click track** set to the song's tempo in your recording software. It keeps multiple parts aligned, makes editing easy and exposes timing honestly. Give yourself a count-in of at least one bar.",
+          "Record several complete takes rather than chasing one perfect one. **Comping** means assembling the final part from the best sections of each take, cutting at natural breaks (the start of a phrase or bar) and adding short crossfades so the edits are inaudible. For small fixes, **punch in** over just the bad bar. Double rhythm parts by playing them twice and panning one left and one right for a wide, professional sound."
+        ]
+      },
+      {
+        "heading": "What next: a lifelong practice plan",
+        "body": [
+          "You have walked the whole path, from holding the guitar to writing, improvising and recording. From here, progress comes from a sustainable rhythm rather than a syllabus. Think in three-month cycles: choose one technique goal, one musical goal (songs or a recording) and one knowledge goal, and review them every quarter.",
+          "Keep the habits that got you here: a daily routine with a review block, a metronome log, and regular recording. Play with other people as often as you can; nothing improves timing and listening faster. Revisit early stages every so often: open chords, rhythm and vibrato are where mastery shows."
+        ],
+        "list": [
+          "Weekly: 5 sessions of 20–40 minutes, one recording, one new piece of repertoire per month",
+          "Rotate focus: technique, repertoire, improvisation, writing",
+          "Quarterly: record a performance and compare with the last one",
+          "Always: play music you love, with people you like"
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "title": "Mock gig",
+        "description": "Pick three songs from the course (one of them your graduation piece). Introduce each one aloud, play the set standing, and record it on your phone. If you make a mistake, keep going. Done: three days in a row with the full set played without stopping.",
+        "minutes": 15
+      },
+      {
+        "title": "DI versus mic",
+        "description": "Record the same eight bars twice: once DI with an amp simulator, once with a microphone on an amp or acoustic guitar. Set levels so peaks sit between −12 and −6 dBFS. Done: two clean, unclipped recordings and a note on which sound suits the song.",
+        "minutes": 12
+      },
+      {
+        "title": "Click and comp",
+        "description": "Set a click at your song's tempo, record three complete takes of the rhythm part, then comp one final part from the best sections with crossfades at bar lines. Use the chords you know, including E7 for the turnaround. Done: one comped take where the edits cannot be heard.",
+        "minutes": 12,
+        "diagram": {
+          "type": "chord",
+          "chord": "E7"
+        }
+      },
+      {
+        "title": "Graduation recording",
+        "description": "Record a two- to three-minute performance: a rhythm part to a click, then an overdubbed lead line, melody or solo using skills from this course. Mix it simply so both parts are clear. Done: a finished file shared with at least one person.",
+        "minutes": 15
+      }
+    ],
+    "routine": [
+      {
+        "label": "Warm-up",
+        "minutes": 5,
+        "task": "Breathing (long, slow exhales), hand stretches and a slow chromatic warm-up."
+      },
+      {
+        "label": "Set run-through",
+        "minutes": 15,
+        "task": "Play the set in performance mode, standing, without stopping. Record it."
+      },
+      {
+        "label": "Recording",
+        "minutes": 12,
+        "task": "One recording task per day: levels, DI or mic take, click takes or comping."
+      },
+      {
+        "label": "Review",
+        "minutes": 8,
+        "task": "Rotate through earlier stages: one day open-chord changes (Stage 7), then Travis picking (Stage 18), vibrato (Stage 22) and 12-bar blues rhythm (Stage 29)."
+      }
+    ],
+    "song": {
+      "title": "Hallelujah",
+      "artist": "Leonard Cohen",
+      "why": "A graduation piece that rewards everything you have learned: a swaying 6/8 feel, fingerpicked or strummed arrangements, dynamics that build verse by verse, and simple chords (C, Am, F, G, E7) that leave room for expression. It is ideal for a first performance and a first proper recording.",
+      "chords": [
+        "C",
+        "Am",
+        "F",
+        "G",
+        "E7"
+      ],
+      "tip": "Plan the dynamics: fingerpick the first verse quietly, strum later verses, and finish softly. A performance with shape beats a perfect but flat one."
+    },
+    "mistakes": [
+      {
+        "mistake": "Stopping to fix mistakes during a performance.",
+        "fix": "Rehearse in performance mode: keep the rhythm going and rejoin at the next chord or bar."
+      },
+      {
+        "mistake": "Recording too hot so peaks clip.",
+        "fix": "Set gain on your loudest playing so peaks reach about −12 to −6 dBFS; turn up later in the mix."
+      },
+      {
+        "mistake": "Chasing a single perfect take for hours.",
+        "fix": "Record three complete takes, then comp the best sections or punch in the problem bar."
+      },
+      {
+        "mistake": "Rushing the first song because of nerves.",
+        "fix": "Count in silently at the right tempo and breathe out slowly before you start; pick a slightly easier opener."
+      }
+    ],
+    "review": "Once a month, record a complete performance of one song without stopping and compare it with last month's.",
+    "quiz": [
+      {
+        "question": "What is a main advantage of recording DI with an amp simulator?",
+        "options": [
+          "It captures the sound of your room",
+          "It is quiet and you can change the amp sound after recording",
+          "It never needs gain staging",
+          "It works without an audio interface"
+        ],
+        "answer": 1,
+        "explain": "A DI signal is clean and can be re-amped or re-processed later."
+      },
+      {
+        "question": "Your loudest strumming should peak at roughly...",
+        "options": [
+          "−12 to −6 dBFS",
+          "−40 dBFS",
+          "0 dBFS",
+          "+6 dBFS"
+        ],
+        "answer": 0,
+        "explain": "That leaves headroom against clipping while keeping a strong signal."
+      },
+      {
+        "question": "\"Comping\" a part in recording means...",
+        "options": [
+          "Compressing it heavily",
+          "Assembling the final part from the best sections of several takes",
+          "Playing chords behind a soloist",
+          "Recording without a click"
+        ],
+        "answer": 1,
+        "explain": "In recording, comping (from \"composite\") combines the best sections of multiple takes."
+      },
+      {
+        "question": "If nerves make you rush, the most useful fix is...",
+        "options": [
+          "Count in silently at the right tempo after a slow exhale",
+          "Skip warming up",
+          "Drink coffee before playing",
+          "Play your hardest song first"
+        ],
+        "answer": 0,
+        "explain": "A deliberate count-in anchors the tempo, and a long exhale calms the adrenaline response."
+      }
+    ]
+  }
+]

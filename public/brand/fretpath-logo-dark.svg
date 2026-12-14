@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 56" role="img" aria-label="Fretpath logo (dark version, for dark backgrounds)">
+  <!-- dark version, for dark backgrounds. Wordmark uses Bricolage Grotesque ExtraBold; convert text to outlines for print. -->
+  <g transform="translate(2 4)">
+  <defs>
+    <linearGradient id="fpA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFD27A"/><stop offset=".55" stop-color="#F0A63A"/><stop offset="1" stop-color="#C9772A"/></linearGradient>
+    <linearGradient id="fpW" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8A5530"/><stop offset="1" stop-color="#5A3520"/></linearGradient>
+  </defs>
+  <g fill="url(#fpA)">
+    <rect x="5" y="7" width="7" height="4" rx="2"/><rect x="5" y="14" width="7" height="4" rx="2"/><rect x="5" y="21" width="7" height="4" rx="2"/>
+    <rect x="36" y="7" width="7" height="4" rx="2"/><rect x="36" y="14" width="7" height="4" rx="2"/><rect x="36" y="21" width="7" height="4" rx="2"/>
+  </g>
+  <path d="M16 2h16a5 5 0 0 1 5 5.5L34.8 28H13.2L11 7.5A5 5 0 0 1 16 2Z" fill="url(#fpA)"/>
+  <rect x="17.5" y="28" width="13" height="18" rx="1.5" fill="url(#fpW)"/>
+  <rect x="16.5" y="27" width="15" height="2.4" rx="1" fill="#F6EAD6"/>
+  <rect x="17.5" y="36" width="13" height="1.1" fill="#E8C36A" opacity=".75"/>
+  <g stroke="#F6EAD6" stroke-width="1" stroke-linecap="round" opacity=".9"><path d="M20.5 29.5V46"/><path d="M24 29.5V46"/><path d="M27.5 29.5V46"/></g>
+  <g stroke="#5A3520" stroke-width="1.6" stroke-linecap="round" fill="none"><path d="M17 6.5c3.5 3 3.5 8.5 7 11.5s3.5 6.5 0 9"/><path d="M31 6.5c-3.5 3-3.5 8.5-7 11.5" opacity=".55"/></g>
+  <circle cx="24" cy="41.5" r="2.1" fill="#FFD27A"/>
+  </g>
+  <text x="60" y="36" font-family="'Bricolage Grotesque', 'Inter', system-ui, sans-serif" font-size="30" font-weight="800" letter-spacing="-0.8"><tspan fill="#F6EAD6">Fret</tspan><tspan fill="#F0A63A">path</tspan></text>
+  <text x="61" y="50" font-family="'Inter', system-ui, sans-serif" font-size="8.5" font-weight="600" letter-spacing="2.6" fill="#B8A68F">ONE PATH · EVERY STAGE</text>
+</svg>

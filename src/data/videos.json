@@ -1,0 +1,1051 @@
+{
+ "_doc": "YouTube videos per stage, merged into stages.json by `npm run merge-stages`. Every ID was checked against YouTube's oEmbed endpoint (the video exists and is embeddable) on 2026-12-14; title and channel are the real YouTube metadata. verify:true = the video exists but its fit for the stage hasn't been watched end to end by a human yet. Please check those (the site shows a small VERIFY tag on them in dev builds). The first video of each stage is the main lesson and counts toward progress.",
+ "1": [
+  {
+   "youtubeId": "MlV6WhM9YhE",
+   "title": "How to (Really) Hold a Guitar When Playing",
+   "channel": "JustinGuitar",
+   "main": true,
+   "verify": false
+  },
+  {
+   "youtubeId": "MOjSgNeoukU",
+   "title": "How To Hold A Guitar Pick & How to Choose One (Guitar Basics - Lesson 5)",
+   "channel": "Andy Guitar",
+   "main": false,
+   "verify": false
+  },
+  {
+   "youtubeId": "C-mt8td1teU",
+   "title": "Holding the Guitar with Your Fretting Hand? | Guitar for Beginners",
+   "channel": "JustinGuitar",
+   "main": false,
+   "verify": false
+  }
+ ],
+ "2": [
+  {
+   "youtubeId": "X2EmpWr9vUc",
+   "title": "How to Tune Your Guitar For Beginners",
+   "channel": "JustinGuitar",
+   "main": true,
+   "verify": false
+  },
+  {
+   "youtubeId": "ihlDFZjNM6g",
+   "title": "No Tuner? Learn How to Tune Your Guitar by Ear (using Harmonics!)",
+   "channel": "JustinGuitar",
+   "main": false,
+   "verify": false
+  },
+  {
+   "youtubeId": "5jTsSvkBv60",
+   "title": "How to Tune Your Guitar For Beginners",
+   "channel": "Marty Music",
+   "main": false,
+   "verify": false
+  }
+ ],
+ "3": [
+  {
+   "youtubeId": "QvQ6sFfQjuA",
+   "title": "Fretting Hand Technique: Control Flying Fingers with this Exercise!",
+   "channel": "JustinGuitar",
+   "main": true,
+   "verify": false
+  },
+  {
+   "youtubeId": "XDt_4ha9Xjs",
+   "title": "Guitar Technique: The Finger Gym - Strength Development - JustinGuitar - Guitar Lesson [TE-001]",
+   "channel": "JustinGuitar",
+   "main": false,
+   "verify": false
+  },
+  {
+   "youtubeId": "JrKFMwpwuG8",
+   "title": "Best Finger Warmup Exercise for Guitar!",
+   "channel": "Andy Guitar",
+   "main": false,
+   "verify": false
+  }
+ ],
+ "4": [
+  {
+   "youtubeId": "i10y_ZuOfjk",
+   "title": "How to Read Guitar TAB for Beginners :)",
+   "channel": "JustinGuitar",
+   "main": true,
+   "verify": false
+  },
+  {
+   "youtubeId": "LlN2yrFQKzY",
+   "title": "How to Read Guitar Chord Charts",
+   "channel": "JustinGuitar",
+   "main": false,
+   "verify": false
+  }
+ ],
+ "5": [
+  {
+   "youtubeId": "QkrIZBLZEXw",
+   "title": "How to Play the D Chord on Guitar",
+   "channel": "JustinGuitar",
+   "main": true,
+   "verify": false
+  },
+  {
+   "youtubeId": "9NSoRXC9PJI",
+   "title": "How to Play the E Chord | Guitar for Beginners",
+   "channel": "JustinGuitar",
+   "main": false,
+   "verify": false
+  },
+  {
+   "youtubeId": "fxeoYIFpPMI",
+   "title": "How to play the D Chord on guitar (+ mistakes to avoid)",
+   "channel": "JustinGuitar",
+   "main": false,
+   "verify": false
+  }
+ ],
+ "6": [
+  {
+   "youtubeId": "U1TMGzcbbLE",
+   "title": "Strumming: How to Practice Counting the Beats | Guitar for Beginners",
+   "channel": "JustinGuitar",
+   "main": true,
+   "verify": false
+  },
+  {
+   "youtubeId": "kmzS-7KiNlw",
+   "title": "11 Tips to Help You Strum Better!",
+   "channel": "JustinGuitar",
+   "main": false,
+   "verify": false
+  },
+  {
+   "youtubeId": "JRhwvxl46-8",
+   "title": "Are You Strumming on the Beat?",
+   "channel": "JustinGuitar",
+   "main": false,
+   "verify": false
+  }
+ ],
+ "7": [
+  {
+   "youtubeId": "qXK_If0QzDM",
+   "title": "One Minute Changes (Guitar Lesson BC-115) Guitar for beginners Stage 1",
+   "channel": "JustinGuitar",
+   "main": true,
+   "verify": false
+  },
+  {
+   "youtubeId": "mAgc7hr44WM",
+   "title": "Get FASTER Chord Changes On Guitar!",
+   "channel": "JustinGuitar",
+   "main": false,
+   "verify": false
+  },
+  {
+   "youtubeId": "xSFHgeJUuIs",
+   "title": "Want Fast & Perfect Chord Changes on Guitar?",
+   "channel": "JustinGuitar",
+   "main": false,
+   "verify": false
+  }
+ ],
+ "8": [
+  {
+   "youtubeId": "f18EV2dr008",
+   "title": "How to Play the C Chord | Guitar for Beginners",
+   "channel": "JustinGuitar",
+   "main": true,
+   "verify": false
+  },
+  {
+   "youtubeId": "i0G69vCTv4s",
+   "title": "How to Play the G Chord... HACKED! | Guitar For Beginners",
+   "channel": "JustinGuitar",
+   "main": false,
+   "verify": false
+  },
+  {
+   "youtubeId": "Mf8Dd-hmiyU",
+   "title": "Use this G chord for faster changes with C! #shorts",
+   "channel": "JustinGuitar",
+   "main": false,
+   "verify": false
+  }
+ ],
+ "9": [
+  {
+   "youtubeId": "p5Ln39q8cj4",
+   "title": "Super EASY 3 Chord Songs using A, D, E | Guitar for Beginners",
+   "channel": "JustinGuitar",
+   "main": true,
+   "verify": false
+  },
+  {
+   "youtubeId": "E5do76H_mi0",
+   "title": "Super EASY 2 Chord Songs | Guitar for Beginners",
+   "channel": "JustinGuitar",
+   "main": false,
+   "verify": false
+  },
+  {
+   "youtubeId": "GYxw31-JYqg",
+   "title": "Top 10 SONGS Using Only 3 EASY Chords!   --  Beginners Guitar Song Tutorials",
+   "channel": "JustinGuitar Songs",
+   "main": false,
+   "verify": false
+  }
+ ],
+ "10": [
+  {
+   "youtubeId": "6LmQCdt_ZhQ",
+   "title": "The Most Common Strumming Pattern of All Time! Guitar for Beginners",
+   "channel": "JustinGuitar",
+   "main": true,
+   "verify": false
+  },
+  {
+   "youtubeId": "8fqTdtKk8os",
+   "title": "This Strumming Pattern Is in Almost Every Song",
+   "channel": "JustinGuitar",
+   "main": false,
+   "verify": false
+  },
+  {
+   "youtubeId": "g_WjACh3chw",
+   "title": "5 Strum Patterns Every Beginner Guitarist Should Learn!",
+   "channel": "Marty Music",
+   "main": false,
+   "verify": false
+  }
+ ],
+ "11": [
+  {
+   "youtubeId": "sNa44EmrsDc",
+   "title": "HOW and WHY to Use a Metronome | Guitar for Beginners",
+   "channel": "JustinGuitar",
+   "main": true,
+   "verify": false
+  },
+  {
+   "youtubeId": "H1mlnUVYkNs",
+   "title": "5' Guitar Exercise: The Disappearing Metronome - JustinGuitar - Guitar Lesson [TE - 403]",
+   "channel": "JustinGuitar",
+   "main": false,
+   "verify": false
+  },
+  {
+   "youtubeId": "CjM5fyXoV8w",
+   "title": "Learn ANY Strumming Patterns with this Guitar Exercise",
+   "channel": "JustinGuitar",
+   "main": false,
+   "verify": false
+  }
+ ],
+ "12": [
+  {
+   "youtubeId": "DtPbCSZgKMM",
+   "title": "A7, D7, E7 Chords (Guitar Lesson BC-151) Guitar for beginners Stage 5",
+   "channel": "JustinGuitar",
+   "main": true,
+   "verify": false
+  },
+  {
+   "youtubeId": "TZ4ITPLIzBc",
+   "title": "The F Maj7 Chord (Guitar Lesson BC-142) Guitar for beginners Stage 4",
+   "channel": "JustinGuitar",
+   "main": false,
+   "verify": false
+  }
+ ],
+ "13": [
+  {
+   "youtubeId": "ZBYoI7e3v5Y",
+   "title": "Your Ultimate Power Chords Guide for Beginners 🤘",
+   "channel": "JustinGuitar",
+   "main": true,
+   "verify": false
+  },
+  {
+   "youtubeId": "5H7Q6dSxuQc",
+   "title": "This Is How Rock Guitar Players Palm Mute",
+   "channel": "JustinGuitar",
+   "main": false,
+   "verify": false
+  },
+  {
+   "youtubeId": "97_u9KqulKQ",
+   "title": "Rhythm Guitar Lesson Using String Muting Techniques",
+   "channel": "Marty Music",
+   "main": false,
+   "verify": false
+  }
+ ],
+ "14": [
+  {
+   "youtubeId": "gxOWrrvKhtY",
+   "title": "The Fastest Way to Learn the Low E String Notes",
+   "channel": "Steve Stine Guitar Lessons",
+   "main": true,
+   "verify": false
+  },
+  {
+   "youtubeId": "s7vhSjWC0BU",
+   "title": "Memorize the Guitar Neck with This EASY Hack!",
+   "channel": "Marty Music",
+   "main": false,
+   "verify": false
+  },
+  {
+   "youtubeId": "CF08-EwA-nY",
+   "title": "Learn the Open String Notes on the Guitar!",
+   "channel": "JustinGuitar",
+   "main": false,
+   "verify": false
+  }
+ ],
+ "15": [
+  {
+   "youtubeId": "IxXG5S8vSd8",
+   "title": "Fail-Proof Guide To Easy Barre Chords on Guitar",
+   "channel": "JustinGuitar",
+   "main": true,
+   "verify": false
+  },
+  {
+   "youtubeId": "ZYbxYoG6Mo0",
+   "title": "Easy Barre Chords For Beginners",
+   "channel": "JustinGuitar",
+   "main": false,
+   "verify": false
+  },
+  {
+   "youtubeId": "lvkFFyCXjYc",
+   "title": "Barre Chords for Beginners: Comfortably Numb Made Easy",
+   "channel": "Marty Music",
+   "main": false,
+   "verify": false
+  }
+ ],
+ "16": [
+  {
+   "youtubeId": "C7k0CWgI-xI",
+   "title": "A Shape Major Barre Chords on Guitar (my best tricks and exercises)",
+   "channel": "JustinGuitar",
+   "main": true,
+   "verify": false
+  },
+  {
+   "youtubeId": "noNKHcnSZQg",
+   "title": "A Shape Barre Chords: Minor (easy as pie!)",
+   "channel": "JustinGuitar",
+   "main": false,
+   "verify": false
+  },
+  {
+   "youtubeId": "X8y6qz9tN6A",
+   "title": "A Shape Barre Chords: Dominant 7ths (perfect for Blues!)",
+   "channel": "JustinGuitar",
+   "main": false,
+   "verify": false
+  }
+ ],
+ "17": [
+  {
+   "youtubeId": "2WB8otOcz78",
+   "title": "Finger Style For Beginners. Start Here.",
+   "channel": "JustinGuitar",
+   "main": true,
+   "verify": false
+  },
+  {
+   "youtubeId": "RY3BllNolnY",
+   "title": "Beginner Fingerpicking Guitar Lesson - How to play Fingerstyle Guitar For a Beginner",
+   "channel": "Marty Music",
+   "main": false,
+   "verify": false
+  }
+ ],
+ "18": [
+  {
+   "youtubeId": "m6b371mNkCw",
+   "title": "The LEGENDARY picking pattern - 'Travis Picking'",
+   "channel": "Paul Davids",
+   "main": true,
+   "verify": false
+  },
+  {
+   "youtubeId": "K2Z3RZc5t-A",
+   "title": "Basic Fingerstyle - Travis Finger Picking - Folk Guitar Lesson [FO-108]",
+   "channel": "JustinGuitar",
+   "main": false,
+   "verify": false
+  }
+ ],
+ "19": [
+  {
+   "youtubeId": "G-X1RemAzks",
+   "title": "Minor Pentatonic Scale - Stage 7 Guitar Lesson - Guitar For Beginners [BC-176]",
+   "channel": "JustinGuitar",
+   "main": true,
+   "verify": false
+  },
+  {
+   "youtubeId": "eEJpypexUDg",
+   "title": "SUPER EASY Scale for Beginners | E Minor Pentatonic Scale",
+   "channel": "JustinGuitar",
+   "main": false,
+   "verify": false
+  },
+  {
+   "youtubeId": "83GZUBdupaI",
+   "title": "The Pentatonic Scale Explained: #1 Most Important Guitar Scale",
+   "channel": "Marty Music",
+   "main": false,
+   "verify": false
+  }
+ ],
+ "20": [
+  {
+   "youtubeId": "dYaeIXXyy1Y",
+   "title": "Hammer-ons & Pull-offs | Intermediate Guitar Lesson",
+   "channel": "JustinGuitar",
+   "main": true,
+   "verify": false
+  },
+  {
+   "youtubeId": "M6GIre0x4kQ",
+   "title": "Lead Guitar Techniques - Increase Speed With Pull-Offs",
+   "channel": "Marty Music",
+   "main": false,
+   "verify": false
+  }
+ ],
+ "21": [
+  {
+   "youtubeId": "fgDY8k0Gjzc",
+   "title": "Bending Technique In Blues Lead Guitar",
+   "channel": "JustinGuitar",
+   "main": true,
+   "verify": false
+  },
+  {
+   "youtubeId": "B6eapTdaux8",
+   "title": "Fix Your Out-of-Tune Guitar Bends with Seth Rosenbloom",
+   "channel": "JustinGuitar",
+   "main": false,
+   "verify": false
+  },
+  {
+   "youtubeId": "xGl0urYSuug",
+   "title": "Bending Strings - Technique Series - How To Play IF Stage 4 - Guitar Lesson [IM-144]",
+   "channel": "JustinGuitar",
+   "main": false,
+   "verify": false
+  }
+ ],
+ "22": [
+  {
+   "youtubeId": "i9yDenSMpJk",
+   "title": "Vibrato on Guitar | 6 Techniques & Mechanics",
+   "channel": "JustinGuitar",
+   "main": true,
+   "verify": false
+  },
+  {
+   "youtubeId": "WNWqobkgdBA",
+   "title": "Guitar Techniques - Vibrato [Hand Movement] - Guitar Lesson [TE-103]",
+   "channel": "JustinGuitar",
+   "main": false,
+   "verify": false
+  },
+  {
+   "youtubeId": "__lTYlYlaCI",
+   "title": "Mastering Vibrato for Blues Lead Guitar",
+   "channel": "JustinGuitar",
+   "main": false,
+   "verify": false
+  }
+ ],
+ "23": [
+  {
+   "youtubeId": "ZHBomQaAvQo",
+   "title": "Minor Pentatonic Five Positions (Guitar Lesson SC-024) How to play",
+   "channel": "JustinGuitar",
+   "main": true,
+   "verify": false
+  },
+  {
+   "youtubeId": "fvq0as70iV4",
+   "title": "The WORST Thing You Can Do is MEMORIZE the 5 Pentatonic Scale Shapes",
+   "channel": "Marty Music",
+   "main": false,
+   "verify": false
+  },
+  {
+   "youtubeId": "4rO8enPTczU",
+   "title": "One of My FAVORITE Ways to Connect the Neck with Pentatonic",
+   "channel": "Marty Music",
+   "main": false,
+   "verify": false
+  }
+ ],
+ "24": [
+  {
+   "youtubeId": "YLJPjrcoBp8",
+   "title": "How to Play Pattern 1 of Major Scales",
+   "channel": "JustinGuitar",
+   "main": true,
+   "verify": false
+  },
+  {
+   "youtubeId": "77JzblP6URE",
+   "title": "INTERVALS | Music Theory Ep. 5",
+   "channel": "Paul Davids",
+   "main": false,
+   "verify": false
+  },
+  {
+   "youtubeId": "BmDiDy_Dzn8",
+   "title": "The Essential Guide to Mastering the Major Scale on Guitar",
+   "channel": "Marty Music",
+   "main": false,
+   "verify": false
+  }
+ ],
+ "25": [
+  {
+   "youtubeId": "q_0X6b_MFGw",
+   "title": "Understanding Chords in a Key | Guitar for Beginners",
+   "channel": "JustinGuitar",
+   "main": true,
+   "verify": false
+  },
+  {
+   "youtubeId": "lhHSU4AnXSU",
+   "title": "How to Find Guitar Chords in a Key?",
+   "channel": "JustinGuitar",
+   "main": false,
+   "verify": false
+  },
+  {
+   "youtubeId": "6ojIRwpz1Rw",
+   "title": "Chords in Keys (easy cheat)",
+   "channel": "JustinGuitar",
+   "main": false,
+   "verify": false
+  }
+ ],
+ "26": [
+  {
+   "youtubeId": "qF3mJzDulJ8",
+   "title": "Circle of Fifths Explained (For Guitar) - How to actually USE the Circle of 5ths guitar lesson",
+   "channel": "Active Melody",
+   "main": true,
+   "verify": false
+  },
+  {
+   "youtubeId": "pSwp94J6dLc",
+   "title": "Understanding the Circle of 5ths",
+   "channel": "Rick Beato",
+   "main": false,
+   "verify": false
+  },
+  {
+   "youtubeId": "bZClbo6_Tfg",
+   "title": "The Note Circle for Beginners | Easy Music Theory",
+   "channel": "JustinGuitar",
+   "main": false,
+   "verify": false
+  }
+ ],
+ "27": [
+  {
+   "youtubeId": "qWS22cV9REg",
+   "title": "How to (Easily) Play Triad Chords on Guitar",
+   "channel": "JustinGuitar",
+   "main": true,
+   "verify": false
+  },
+  {
+   "youtubeId": "k1ewnGt2i0c",
+   "title": "Triads (and a bonus to help you unlock the fretboard!)",
+   "channel": "JustinGuitar",
+   "main": false,
+   "verify": false
+  },
+  {
+   "youtubeId": "BvD1yoWfis4",
+   "title": "Triad Chords #1of3 (Guitar Lesson CH-008) How to play",
+   "channel": "JustinGuitar",
+   "main": false,
+   "verify": false
+  }
+ ],
+ "28": [
+  {
+   "youtubeId": "7MbwbWSeZjc",
+   "title": "The CAGED System (Guitar Lesson TB-030) How to play",
+   "channel": "JustinGuitar",
+   "main": true,
+   "verify": false
+  },
+  {
+   "youtubeId": "65s8eIkfwNg",
+   "title": "The CAGED System for Guitar – Unlock the Entire Fretboard",
+   "channel": "Marty Music",
+   "main": false,
+   "verify": false
+  },
+  {
+   "youtubeId": "tN20eQaxjyE",
+   "title": "Want to learn the CAGED System on guitar?  Start Here! - CAGED System for beginners - Guitar Lesson",
+   "channel": "Active Melody",
+   "main": false,
+   "verify": false
+  }
+ ],
+ "29": [
+  {
+   "youtubeId": "rLm99QI8eWs",
+   "title": "How to Play 12 Bar Blues on Guitar for Beginners",
+   "channel": "JustinGuitar",
+   "main": true,
+   "verify": false
+  },
+  {
+   "youtubeId": "nt133KcqZZc",
+   "title": "Classic 12 Bar Blues Shuffle Rhythms - Stage 9 Guitar Lesson - Guitar for Beginners [BC-194]",
+   "channel": "JustinGuitar",
+   "main": false,
+   "verify": false
+  },
+  {
+   "youtubeId": "9YLz56_dvwM",
+   "title": "59 Second Guitar Lesson: Classic E Blues Shuffle (#001)",
+   "channel": "JustinGuitar",
+   "main": false,
+   "verify": false
+  }
+ ],
+ "30": [
+  {
+   "youtubeId": "Gu2esZ-PzFM",
+   "title": "5 Blues Guitar Licks from Minor Pentatonic Scales",
+   "channel": "JustinGuitar",
+   "main": true,
+   "verify": false
+  },
+  {
+   "youtubeId": "gofTVOIwdmw",
+   "title": "Blues Lead Guitar: Basics #1of20 (Guitar Lesson BL-011) How to play",
+   "channel": "JustinGuitar",
+   "main": false,
+   "verify": false
+  },
+  {
+   "youtubeId": "X3VfSTAagpQ",
+   "title": "5 Licks Every Blues Master Uses",
+   "channel": "JustinGuitar",
+   "main": false,
+   "verify": false
+  }
+ ],
+ "31": [
+  {
+   "youtubeId": "bqUdZdhHGVI",
+   "title": "Why You Need Ear Training - And How to Get Started!",
+   "channel": "JustinGuitar",
+   "main": true,
+   "verify": false
+  },
+  {
+   "youtubeId": "xNlyoGud2A0",
+   "title": "The Transcribing Process - The Transcribing Course - Solo Guitar Lesson [TR-101]",
+   "channel": "JustinGuitar",
+   "main": false,
+   "verify": false
+  },
+  {
+   "youtubeId": "W1lN1qdrCtY",
+   "title": "Ear Training for Guitarists - 1 Hour of Intervals",
+   "channel": "Joe Luegers Music Academy",
+   "main": false,
+   "verify": true
+  }
+ ],
+ "32": [
+  {
+   "youtubeId": "NEVXie3LRaU",
+   "title": "Exploring 16th Note Strumming Patterns | Guitar for Beginners",
+   "channel": "JustinGuitar",
+   "main": true,
+   "verify": false
+  },
+  {
+   "youtubeId": "Jjn636xEmWg",
+   "title": "Funk Guitar Lesson - #1 16th Notes Rhythms - Chris Buono",
+   "channel": "TrueFire",
+   "main": false,
+   "verify": false
+  }
+ ],
+ "33": [
+  {
+   "youtubeId": "eC8GxmOXKXo",
+   "title": "It makes you sound better: SEVENTH CHORDS! Music Theory ep. 6",
+   "channel": "Paul Davids",
+   "main": true,
+   "verify": false
+  },
+  {
+   "youtubeId": "otjuDwSMRjk",
+   "title": "The Ultimate Sus Chords Guide For Beginners :)",
+   "channel": "JustinGuitar",
+   "main": false,
+   "verify": false
+  },
+  {
+   "youtubeId": "7V2bUFmaYEY",
+   "title": "9, 11, 13 Chords | Guitar Extended Chords",
+   "channel": "Sound Guitar Lessons With Jared",
+   "main": false,
+   "verify": true
+  }
+ ],
+ "34": [
+  {
+   "youtubeId": "6o3lWAnWCig",
+   "title": "How to Play Arpeggios Guitar - Beginners Guide - Guitar Lesson [AR-101]",
+   "channel": "JustinGuitar",
+   "main": true,
+   "verify": false
+  },
+  {
+   "youtubeId": "AjqVARTWHyk",
+   "title": "BEAUTIFUL ARPEGGIOS FOR GUITAR! (beginner to PRO)",
+   "channel": "Paul Davids",
+   "main": false,
+   "verify": false
+  },
+  {
+   "youtubeId": "Oa7wQLjpuA8",
+   "title": "How To Make Arpeggios Sound Cool In A Blues | Guitar Lesson Tutorial",
+   "channel": "JustinGuitar",
+   "main": false,
+   "verify": false
+  }
+ ],
+ "35": [
+  {
+   "youtubeId": "dJfV7DsTThc",
+   "title": "Lead Guitar Theory - Dorian Mode and Pentatonic Scale",
+   "channel": "Marty Music",
+   "main": true,
+   "verify": false
+  },
+  {
+   "youtubeId": "DBp7KZFEv7A",
+   "title": "Mixolydian Mode Guitar Lesson (Modes Masterclass ch 21)",
+   "channel": "Marty Music",
+   "main": false,
+   "verify": false
+  },
+  {
+   "youtubeId": "YL_sF5EvRTI",
+   "title": "Super Simple Dorian MODE - Music Theory - Guitar Lesson",
+   "channel": "TomoFujitaMusic",
+   "main": false,
+   "verify": false
+  }
+ ],
+ "36": [
+  {
+   "youtubeId": "kK7jUPrJhfE",
+   "title": "Guitar Modes Made Easy - Crash Course",
+   "channel": "Marty Music",
+   "main": true,
+   "verify": false
+  },
+  {
+   "youtubeId": "_Z1M_ydAZLc",
+   "title": "Guitar Modes Explained in 10 Minutes (Ionian, Dorian, Phrygian & More)",
+   "channel": "Ray Gehring Music",
+   "main": false,
+   "verify": true
+  },
+  {
+   "youtubeId": "_MYWIq8jLG8",
+   "title": "Complete Guide to the Phrygian Mode: songs, theory, chords, licks and tricks",
+   "channel": "Anyone Can Play Guitar",
+   "main": false,
+   "verify": true
+  }
+ ],
+ "37": [
+  {
+   "youtubeId": "Y0ED1elLYMY",
+   "title": "Chord Tone Targeting - Here's why its so important.",
+   "channel": "Guitar Mastery Method",
+   "main": true,
+   "verify": false
+  },
+  {
+   "youtubeId": "9Lbq0XotAr0",
+   "title": "Phrasing Will Instantly Elevate Your Guitar Solos!",
+   "channel": "Guitar Mastery Method",
+   "main": false,
+   "verify": false
+  },
+  {
+   "youtubeId": "Fm8j41fd0Tw",
+   "title": "Why Your Pentatonic Solos Don’t Sound Like Blues",
+   "channel": "JustinGuitar",
+   "main": false,
+   "verify": false
+  }
+ ],
+ "38": [
+  {
+   "youtubeId": "q8SHmo1-dac",
+   "title": "3 Tips to NAIL Alternate Picking | Guitar for Beginners",
+   "channel": "JustinGuitar",
+   "main": true,
+   "verify": false
+  },
+  {
+   "youtubeId": "SCNlFwCXLWQ",
+   "title": "Guitar Lesson Exercise to Practice Your Alternate Picking",
+   "channel": "Marty Music",
+   "main": false,
+   "verify": false
+  },
+  {
+   "youtubeId": "JcFgiS6KmHQ",
+   "title": "Alternate Picking the C Major Scale For Beginners",
+   "channel": "JustinGuitar",
+   "main": false,
+   "verify": false
+  }
+ ],
+ "39": [
+  {
+   "youtubeId": "W6qLueNgJMY",
+   "title": "Economy Picking - A Simple Pattern That Transformed My Technique",
+   "channel": "Rick Graham",
+   "main": true,
+   "verify": true
+  },
+  {
+   "youtubeId": "KFZbnx9M-Fk",
+   "title": "Dweezil Zappa Guitar Lesson - Economy Picking Pentatonics",
+   "channel": "TrueFire",
+   "main": false,
+   "verify": false
+  },
+  {
+   "youtubeId": "8LQMJDf1r3o",
+   "title": "Alternate Picking VS Economy Picking",
+   "channel": "Brandon D'Eon",
+   "main": false,
+   "verify": true
+  }
+ ],
+ "40": [
+  {
+   "youtubeId": "Ma6yYttz7lE",
+   "title": "The 7 Best Hybrid Picking Exercises for Guitar",
+   "channel": "Sound Guitar Lessons With Jared",
+   "main": true,
+   "verify": true
+  },
+  {
+   "youtubeId": "PhlF6bb1ebI",
+   "title": "HYBRID PICKING Exercises and HOW TO",
+   "channel": "Darryl Syms",
+   "main": false,
+   "verify": true
+  },
+  {
+   "youtubeId": "-5Ggb3CCytU",
+   "title": "How to Learn Hybrid Picking",
+   "channel": "Justin Bishop Music",
+   "main": false,
+   "verify": true
+  }
+ ],
+ "41": [
+  {
+   "youtubeId": "ZIVjoOqIsfM",
+   "title": "Finger Tapping for Beginners!",
+   "channel": "Guitar Mastery Method",
+   "main": true,
+   "verify": false
+  },
+  {
+   "youtubeId": "6UjtGYhTKt0",
+   "title": "Learn AND Apply Two Hand Tapping: Technique + Theory [GUITAR LESSON]",
+   "channel": "Signals Music Studio",
+   "main": false,
+   "verify": true
+  }
+ ],
+ "42": [
+  {
+   "youtubeId": "oH6pZBheyXE",
+   "title": "The ULTIMATE Sweep Picking Guide For Beginners!",
+   "channel": "Bradley Hall's Guitar School",
+   "main": true,
+   "verify": true
+  },
+  {
+   "youtubeId": "9VYTZDouxrE",
+   "title": "Learn How To Sweep Pick In 5 Minutes",
+   "channel": "Steve Stine Guitar Lessons",
+   "main": false,
+   "verify": false
+  },
+  {
+   "youtubeId": "03asDcBuEsw",
+   "title": "Ultimate Sweep Picking Trick | 3-String Arpeggio Sweeping Lesson",
+   "channel": "BERNTH",
+   "main": false,
+   "verify": true
+  }
+ ],
+ "43": [
+  {
+   "youtubeId": "wqObGASURoc",
+   "title": "Reharmonization & Chord Substitution - Start Here",
+   "channel": "fretjam",
+   "main": true,
+   "verify": true
+  },
+  {
+   "youtubeId": "7IdttvJSedg",
+   "title": "Writing Progressions with Borrowed Chords: Songwriting Lesson [MUSIC THEORY - MODAL INTERCHANGE]",
+   "channel": "Signals Music Studio",
+   "main": false,
+   "verify": true
+  },
+  {
+   "youtubeId": "YxV3iXhU5BU",
+   "title": "How to Reharmonize Songs  (in 7 Levels)",
+   "channel": "Lucas Brar",
+   "main": false,
+   "verify": true
+  }
+ ],
+ "44": [
+  {
+   "youtubeId": "A5UjAwr_Jik",
+   "title": "First II V I chord voicings - Jazz Chords - Guitar Lesson",
+   "channel": "Jens Larsen",
+   "main": true,
+   "verify": false
+  },
+  {
+   "youtubeId": "cxTdnBn7ljQ",
+   "title": "Drop2 Voicings - How to Understand The Construction",
+   "channel": "Jens Larsen",
+   "main": false,
+   "verify": false
+  },
+  {
+   "youtubeId": "1AQNvYoG4_0",
+   "title": "Guitar Shell Voicings - The Ultimate Guide",
+   "channel": "Sound Guitar Lessons With Jared",
+   "main": false,
+   "verify": true
+  }
+ ],
+ "45": [
+  {
+   "youtubeId": "uYaYfMqzJoU",
+   "title": "Chords you NEED to play Neo-Soul Guitar",
+   "channel": "Andy Dacoulis",
+   "main": true,
+   "verify": true
+  },
+  {
+   "youtubeId": "-MUHBKBSA0A",
+   "title": "NEO SOUL Hammer-Ons",
+   "channel": "The Bearded Guitarist",
+   "main": false,
+   "verify": true
+  }
+ ],
+ "46": [
+  {
+   "youtubeId": "NzZ1kodmQrU",
+   "title": "Writing on GUITAR is EASY",
+   "channel": "Redlight Blue",
+   "main": true,
+   "verify": true
+  },
+  {
+   "youtubeId": "vm0kkshtLtE",
+   "title": "Write A Song In 30 Minutes - Music Theory and Songwriting Lessons with Stuart!",
+   "channel": "Marin Music Center",
+   "main": false,
+   "verify": true
+  },
+  {
+   "youtubeId": "EQMC6_N9y7U",
+   "title": "The Circle of Fifths for SONGWRITING",
+   "channel": "Mike George",
+   "main": false,
+   "verify": true
+  }
+ ],
+ "47": [
+  {
+   "youtubeId": "IvJjDelGm8E",
+   "title": "Find Your Own Guitar Style",
+   "channel": "Steve Stine Guitar Lessons",
+   "main": true,
+   "verify": false
+  },
+  {
+   "youtubeId": "Y0hN9B4SKWU",
+   "title": "HOW TO DEVELOP YOUR OWN GUITAR STYLE!",
+   "channel": "Xander Raymond Charles",
+   "main": false,
+   "verify": true
+  },
+  {
+   "youtubeId": "--LLOyUZcpk",
+   "title": "Steve Vai's Best Advice for Beginner Guitar Players",
+   "channel": "Chris Rastelli",
+   "main": false,
+   "verify": true
+  }
+ ],
+ "48": [
+  {
+   "youtubeId": "kEaj8Pgj0oM",
+   "title": "How To Record Electric Guitar With an Audio Interface",
+   "channel": "Midlife Guitar",
+   "main": true,
+   "verify": true
+  },
+  {
+   "youtubeId": "xHjPdq16UBI",
+   "title": "Record GUITAR at Home in 5 Easy Steps!",
+   "channel": "dredimura",
+   "main": false,
+   "verify": true
+  },
+  {
+   "youtubeId": "2ZRtzikl5bA",
+   "title": "How to Professionally Record Guitar Videos",
+   "channel": "Brandon D'Eon",
+   "main": false,
+   "verify": true
+  }
+ ]
+}
