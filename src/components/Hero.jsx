@@ -1,4 +1,4 @@
-import { useMemo } from 'react'
+import { Fragment, useMemo } from 'react'
 import { Link } from 'react-router-dom'
 import { animate, motion, useMotionValue, useReducedMotion, useTransform } from 'framer-motion'
 import { Compass, ArrowRight } from 'lucide-react'
@@ -72,12 +72,14 @@ export default function Hero() {
         </motion.p>
         <h1 className="max-w-4xl font-display text-[2.7rem] font-extrabold leading-[1.02] tracking-tight text-cream sm:text-6xl lg:text-7xl">
           {words.map((w, i) => (
-            <motion.span key={i} className={`mr-[0.25em] inline-block ${i >= words.length - 2 ? 'text-gradient' : ''}`}
+            <Fragment key={i}>
+            <motion.span className={`inline-block ${i >= words.length - 2 ? 'text-gradient' : ''}`}
               initial={{ opacity: 0, y: 40, rotateX: -60, filter: 'blur(8px)' }}
               animate={{ opacity: 1, y: 0, rotateX: 0, filter: 'blur(0px)' }}
               transition={{ duration: 0.8, ease, delay: 0.15 + i * 0.09 }}>
               {w}
-            </motion.span>
+            </motion.span>{i < words.length - 1 ? ' ' : ''}
+            </Fragment>
           ))}
         </h1>
         <motion.p className="mt-6 max-w-xl text-lg leading-relaxed text-sand" initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0.75 }}>

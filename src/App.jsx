@@ -23,7 +23,7 @@ export default function App() {
     if (!location.hash) window.scrollTo({ top: 0, behavior: 'instant' })
     const m = location.pathname.match(/^\/stage\/(\d+)/)
     const st = m && getStage(m[1])
-    document.title = `${st ? `Stage ${st.stage}: ${st.title}` : TITLES[location.pathname] ?? 'Fretpath'} · Fretpath`
+    document.title = `${st ? `Stage ${st.stage}: ${st.title}` : TITLES[location.pathname] ?? 'Page Not Found'} · Fretpath`
   }, [location.pathname, location.hash])
 
   // Each stage gets its own transition, so key on the full path.
