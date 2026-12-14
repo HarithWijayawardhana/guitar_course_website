@@ -9,7 +9,7 @@ const DOUBLE = [12, 24]
  * Horizontal fretboard (high e on top, like tab). Notes: [{ s: 1-6, f: fret, l: label, root }].
  * Dots fade in along the neck; click a dot to hear the note.
  */
-export default function Fretboard({ title, startFret = 1, fretCount = 5, notes = [], animate = true }) {
+export default function Fretboard({ title, startFret = 1, fretCount = 5, notes = [], animate = true, active = null }) {
   const ref = useRef(null)
   const inView = useInView(ref, { once: true, margin: '-40px' })
   const show = !animate || inView
@@ -17,7 +17,7 @@ export default function Fretboard({ title, startFret = 1, fretCount = 5, notes =
   const first = Math.max(1, startFret)
   const nutVisible = first === 1
   const fretW = 64
-  const left = hasOpen || nutVisible ? 34 : 18
+  const left = hasOpen ? 50 : nutVisible ? 34 : 18
   const top = 20
   const gap = 22
   const W = left + fretCount * fretW + 14
@@ -74,9 +74,10 @@ export default function Fretboard({ title, startFret = 1, fretCount = 5, notes =
               style={{ transformOrigin: `${fx(n.f)}px ${sy(n.s)}px`, cursor: 'pointer' }}
               onClick={() => playNote(OPEN_STRINGS_MIDI[6 - n.s] + n.f)}
             >
-              <circle cx={fx(n.f)} cy={sy(n.s)} r="10" fill={n.root ? '#F0A63A' : '#F6EAD6'} stroke={n.root ? '#FFD27A' : 'none'} strokeWidth="2" />
+              {active === `${n.s}-${n.f}` && <circle cx={fx(n.f)} cy={sy(n.s)} r="15" fill="#F0A63A" opacity=".35" />}
+              <circle cx={fx(n.f)} cy={sy(n.s)} r={active === `${n.s}-${n.f}` ? 11.5 : 10} fill={n.root ? '#F0A63A' : '#F6EAD6'} stroke={n.root ? '#FFD27A' : 'none'} strokeWidth="2" />
               {n.l && (
-                <text x={fx(n.f)} y={sy(n.s) + 3.6} textAnchor="middle" fontSize={String(n.l).length > 2 ? 8 : 10} fontWeight="700" fill="#1F1711">{n.l}</text>
+                <text x={fx(n.f)} y={sy(n.s) + 3.6} textAnchor="middle" fontSize={String(n.l).length > 2 ? 8 : 10} pointerEvents="none" fontWeight="700" fill="#1F1711">{n.l}</text>
               )}
             </motion.g>
           ))}

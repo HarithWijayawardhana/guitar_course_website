@@ -217,3 +217,16 @@ export const CHORDS = ROOTS.flatMap((root) =>
     shapes: shapesFor(root, type),
   })),
 )
+
+/** Loose search: "bbm7", "B flat minor 7", "f#", "sus" all work. */
+export const norm = (s) =>
+  s
+    .replace(/M(?=7|9|aj)/g, (m, i, str) => (str.slice(i, i + 3) === 'Maj' ? 'm' : 'maj')) // capital M means major: CM7 = Cmaj7, CmM7 = Cm(maj7)
+    .toLowerCase()
+    .replace(/♯/g, '#').replace(/♭/g, 'b').replace(/\bsharp\b/g, '#').replace(/\bflat\b/g, 'b')
+    .replace(/[\s()/]+/g, '')
+
+/** Whether a chord-like item ({ id, symbol, name, root, type }) matches a query already passed through norm(). */
+export const matchesQuery = (c, nq) =>
+  !nq || norm(c.id).startsWith(nq) || norm(c.symbol).startsWith(nq) || norm(c.name).includes(nq) ||
+  (c.type.aliases ?? []).some((a) => norm(c.root.id + a).startsWith(nq) || norm(a) === nq)

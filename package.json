@@ -8,7 +8,7 @@
     "build": "vite build",
     "preview": "vite preview",
     "merge-stages": "node scripts/merge-stages.mjs",
-    "validate": "node scripts/validate-data.mjs && node scripts/check-theory.mjs && node scripts/check-chords.mjs",
+    "validate": "node scripts/validate-data.mjs && node scripts/check-theory.mjs && node scripts/check-chords.mjs && node scripts/check-arpeggios.mjs",
     "check-theory": "node scripts/check-theory.mjs",
     "db:setup": "node scripts/db-setup.mjs"
   },

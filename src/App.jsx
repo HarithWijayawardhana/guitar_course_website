@@ -12,10 +12,11 @@ const PlacementPage = lazy(() => import('./pages/PlacementPage'))
 const PracticePage = lazy(() => import('./pages/PracticePage'))
 const AccountPage = lazy(() => import('./pages/AccountPage'))
 const ChordsPage = lazy(() => import('./pages/ChordsPage'))
+const ArpeggiosPage = lazy(() => import('./pages/ArpeggiosPage'))
 import NotFound from './pages/NotFound'
 import { getStage } from './lib/content'
 
-const TITLES = { '/': 'Learn Guitar on One Continuous Path', '/path': 'The Learning Path', '/placement': 'Find Your Starting Stage', '/practice': 'Practice', '/account': 'Your Account', '/chords': 'Chord Library' }
+const TITLES = { '/': 'Learn Guitar on One Continuous Path', '/path': 'The Learning Path', '/placement': 'Find Your Starting Stage', '/practice': 'Practice', '/account': 'Your Account', '/chords': 'Chord Library', '/arpeggios': 'Arpeggio Library' }
 
 export default function App() {
   const location = useLocation()
@@ -41,6 +42,7 @@ export default function App() {
           <Route path="/practice" element={<PracticePage />} />
           <Route path="/account" element={<AccountPage />} />
           <Route path="/chords" element={<ChordsPage />} />
+          <Route path="/arpeggios" element={<ArpeggiosPage />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </AnimatePresence>

@@ -12,6 +12,7 @@ const LINKS = [
   ['/', 'Home'],
   ['/path', 'Learning Path'],
   ['/chords', 'Chords'],
+  ['/arpeggios', 'Arpeggios'],
   ['/practice', 'Practice'],
   ['/placement', 'Placement Quiz'],
 ]

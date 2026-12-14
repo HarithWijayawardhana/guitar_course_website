@@ -4,7 +4,7 @@ import { AnimatePresence, motion } from 'framer-motion'
 import { ChevronLeft, ChevronRight, Search, Volume2, X } from 'lucide-react'
 import ChordDiagram from '../components/diagrams/ChordDiagram'
 import { Page, Reveal } from '../components/motion'
-import { CHORDS, ROOTS, TYPE_GROUPS } from '../lib/chordLibrary'
+import { CHORDS, ROOTS, TYPE_GROUPS, norm, matchesQuery } from '../lib/chordLibrary'
 import { strumChord } from '../lib/audio'
 
 const pill = (active) =>
@@ -53,14 +53,6 @@ function ChordCard({ chord }) {
   )
 }
 
-/** Loose search: "bbm7", "B flat minor 7", "f#", "sus" all work. */
-const norm = (s) =>
-  s
-    .replace(/M(?=7|9|aj)/g, (m, i, str) => (str.slice(i, i + 3) === 'Maj' ? 'm' : 'maj')) // capital M means major: CM7 = Cmaj7, CmM7 = Cm(maj7)
-    .toLowerCase()
-    .replace(/♯/g, '#').replace(/♭/g, 'b').replace(/\bsharp\b/g, '#').replace(/\bflat\b/g, 'b')
-    .replace(/[\s()/]+/g, '')
-
 export default function ChordsPage() {
   const [params, setParams] = useSearchParams()
   const root = params.get('root') ?? 'all'
@@ -79,8 +71,7 @@ export default function ChordsPage() {
       (c) =>
         (root === 'all' || c.root.id === root) &&
         (group === 'all' || c.type.group === group) &&
-        (!nq || norm(c.id).startsWith(nq) || norm(c.symbol).startsWith(nq) || norm(c.name).includes(nq) ||
-          (c.type.aliases ?? []).some((a) => norm(c.root.id + a).startsWith(nq) || norm(a) === nq)),
+        matchesQuery(c, nq),
     )
   }, [root, group, q])
 

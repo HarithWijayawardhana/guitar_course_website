@@ -18,6 +18,7 @@ export default function Footer() {
             <li><Link className="hover:text-amber-glow" to="/placement">Placement quiz</Link></li>
             <li><Link className="hover:text-amber-glow" to="/stage/1">Start at Stage 1</Link></li>
             <li><Link className="hover:text-amber-glow" to="/chords">Chord library</Link></li>
+            <li><Link className="hover:text-amber-glow" to="/arpeggios">Arpeggio library</Link></li>
           </ul>
         </div>
         <div>
