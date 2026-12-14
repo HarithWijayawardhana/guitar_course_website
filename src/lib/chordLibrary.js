@@ -31,19 +31,25 @@ export const ROOTS = [
 export const TYPES = [
   { id: 'maj', symbol: '', name: 'major', group: 'Major & minor', tones: [[0, 0], [4, 2], [7, 4]], required: [4] },
   { id: 'min', symbol: 'm', name: 'minor', group: 'Major & minor', tones: [[0, 0], [3, 2], [7, 4]], required: [3] },
-  { id: '7', symbol: '7', name: '7', group: 'Sevenths', tones: [[0, 0], [4, 2], [7, 4], [10, 6]], required: [4, 10] },
+  { id: '7', symbol: '7', name: '7', short: true, group: 'Sevenths', tones: [[0, 0], [4, 2], [7, 4], [10, 6]], required: [4, 10] },
   { id: 'maj7', symbol: 'maj7', name: 'major 7', group: 'Sevenths', tones: [[0, 0], [4, 2], [7, 4], [11, 6]], required: [4, 11] },
   { id: 'm7', symbol: 'm7', name: 'minor 7', group: 'Sevenths', tones: [[0, 0], [3, 2], [7, 4], [10, 6]], required: [3, 10] },
+  { id: 'mmaj7', symbol: 'm(maj7)', name: 'minor major 7', group: 'Sevenths', tones: [[0, 0], [3, 2], [7, 4], [11, 6]], required: [3, 11], aliases: ['mmaj7', 'minmaj7', 'm/maj7'] },
+  { id: '7sus4', symbol: '7sus4', name: '7sus4', short: true, group: 'Sevenths', tones: [[0, 0], [5, 3], [7, 4], [10, 6]], required: [5, 10] },
+  { id: '7b5', symbol: '7♭5', name: '7 flat 5', short: true, group: 'Sevenths', tones: [[0, 0], [4, 2], [6, 4], [10, 6]], required: [4, 6, 10] },
+  { id: '7#5', symbol: '7♯5', name: '7 sharp 5', short: true, group: 'Sevenths', tones: [[0, 0], [4, 2], [8, 4], [10, 6]], required: [4, 8, 10], aliases: ['aug7', '+7'] },
+  { id: 'maj7b5', symbol: 'maj7♭5', name: 'major 7 flat 5', group: 'Sevenths', tones: [[0, 0], [4, 2], [6, 4], [11, 6]], required: [4, 6, 11] },
+  { id: 'maj7#5', symbol: 'maj7♯5', name: 'major 7 sharp 5', group: 'Sevenths', tones: [[0, 0], [4, 2], [8, 4], [11, 6]], required: [4, 8, 11], aliases: ['augmaj7', '+maj7'] },
   { id: 'sus2', symbol: 'sus2', name: 'sus2', group: 'Sus & add', tones: [[0, 0], [2, 1], [7, 4]], required: [2, 7] },
   { id: 'sus4', symbol: 'sus4', name: 'sus4', group: 'Sus & add', tones: [[0, 0], [5, 3], [7, 4]], required: [5, 7] },
   { id: 'add9', symbol: 'add9', name: 'add9', group: 'Sus & add', tones: [[0, 0], [2, 1], [4, 2], [7, 4]], required: [2, 4] },
-  { id: '6', symbol: '6', name: '6', group: 'Sixths & ninths', tones: [[0, 0], [4, 2], [7, 4], [9, 5]], required: [4, 9] },
+  { id: '6', symbol: '6', name: '6', short: true, group: 'Sixths & ninths', tones: [[0, 0], [4, 2], [7, 4], [9, 5]], required: [4, 9] },
   { id: 'm6', symbol: 'm6', name: 'minor 6', group: 'Sixths & ninths', tones: [[0, 0], [3, 2], [7, 4], [9, 5]], required: [3, 9] },
-  { id: '9', symbol: '9', name: '9', group: 'Sixths & ninths', tones: [[0, 0], [2, 1], [4, 2], [7, 4], [10, 6]], required: [2, 4, 10] },
-  { id: '5', symbol: '5', name: '5 (power chord)', group: 'Power chords', tones: [[0, 0], [7, 4]], required: [7] },
+  { id: '9', symbol: '9', name: '9', short: true, group: 'Sixths & ninths', tones: [[0, 0], [2, 1], [4, 2], [7, 4], [10, 6]], required: [2, 4, 10] },
+  { id: '5', symbol: '5', name: '5 (power chord)', short: true, group: 'Power chords', tones: [[0, 0], [7, 4]], required: [7] },
   { id: 'dim', symbol: 'dim', name: 'diminished', group: 'Diminished & augmented', tones: [[0, 0], [3, 2], [6, 4]], required: [3, 6] },
-  { id: 'dim7', symbol: 'dim7', name: 'diminished 7', group: 'Diminished & augmented', tones: [[0, 0], [3, 2], [6, 4], [9, 6]], required: [3, 6, 9] },
-  { id: 'm7b5', symbol: 'm7♭5', name: 'minor 7 flat 5', group: 'Diminished & augmented', tones: [[0, 0], [3, 2], [6, 4], [10, 6]], required: [3, 6, 10] },
+  { id: 'dim7', symbol: 'dim7', name: 'diminished 7', group: 'Sevenths', tones: [[0, 0], [3, 2], [6, 4], [9, 6]], required: [3, 6, 9] },
+  { id: 'm7b5', symbol: 'm7♭5', name: 'minor 7 flat 5', group: 'Sevenths', aliases: ['half-diminished', 'ø'], tones: [[0, 0], [3, 2], [6, 4], [10, 6]], required: [3, 6, 10] },
   { id: 'aug', symbol: 'aug', name: 'augmented', group: 'Diminished & augmented', tones: [[0, 0], [4, 2], [8, 4]], required: [4, 8] },
 ]
 export const TYPE_GROUPS = [...new Set(TYPES.map((t) => t.group))]
@@ -88,6 +94,12 @@ const SHAPES = {
     dim7: T([0, X, -1, 0, -1, X], [2, 0, 1, 3, 1, 0], null, 1),
     m7b5: T([0, X, 0, 0, -1, X], [2, 0, 3, 4, 1, 0], null, 1),
     aug: T([0, X, 2, 1, 1, X], [1, 0, 4, 2, 3, 0]),
+    mmaj7: T([0, 2, 1, 0, 0, 0], [1, 3, 2, 1, 1, 1], [0, 6, 1]),
+    '7sus4': T([0, 2, 0, 2, 0, 0], [1, 3, 1, 4, 1, 1], [0, 6, 1]),
+    '7b5': T([0, X, 0, 1, -1, X], [2, 0, 3, 4, 1, 0], null, 1),
+    '7#5': T([0, X, 0, 1, 1, X], [1, 0, 2, 3, 4, 0]),
+    maj7b5: T([0, X, 1, 1, -1, X], [2, 0, 3, 4, 1, 0], null, 1),
+    'maj7#5': T([0, X, 1, 1, 1, X], [1, 0, 2, 3, 4, 0]),
   },
   A: {
     maj: T([X, 0, 2, 2, 2, 0], [0, 1, 2, 3, 4, 1], [0, 5, 1]),
@@ -106,6 +118,12 @@ const SHAPES = {
     dim7: T([X, 0, 1, -1, 1, X], [0, 2, 3, 1, 4, 0], null, 1),
     m7b5: T([X, 0, 1, 0, 1, X], [0, 1, 3, 2, 4, 0]),
     aug: T([X, 0, -1, -2, -2, X], [0, 3, 2, 1, 1, 0], [-2, 3, 2], 2),
+    mmaj7: T([X, 0, 2, 1, 1, 0], [0, 1, 4, 2, 3, 1], [0, 5, 1]),
+    '7sus4': T([X, 0, 2, 0, 3, 0], [0, 1, 3, 1, 4, 1], [0, 5, 1]),
+    '7b5': T([X, 0, 1, 0, 2, X], [0, 1, 3, 2, 4, 0]),
+    '7#5': T([X, 0, X, 0, 2, 1], [0, 1, 0, 2, 4, 3]),
+    maj7b5: T([X, 0, 1, 1, 2, X], [0, 1, 2, 3, 4, 0]),
+    'maj7#5': T([X, 0, -1, -2, -3, X], [0, 4, 3, 2, 1, 0], null, 3),
   },
 }
 
@@ -185,12 +203,12 @@ function shapesFor(root, type) {
   return out
 }
 
-const nameOf = (root, type) => (type.id === '7' || type.id === '9' || type.id === '6' || type.id === '5' ? `${root.label}${type.symbol}` : `${root.label} ${type.name}`)
+const nameOf = (root, type) => (type.short ? `${root.label}${type.symbol}` : `${root.label} ${type.name}`)
 
 /** Every chord: { id, root, type, symbol, name, notes, shapes } */
 export const CHORDS = ROOTS.flatMap((root) =>
   TYPES.map((type) => ({
-    id: `${root.id}${type.symbol.replace('♭', 'b')}`,
+    id: `${root.id}${type.id === 'maj' ? '' : type.id === 'min' ? 'm' : type.id}`,
     root,
     type,
     symbol: `${root.label}${type.symbol}`,

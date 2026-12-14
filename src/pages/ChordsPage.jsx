@@ -55,7 +55,11 @@ function ChordCard({ chord }) {
 
 /** Loose search: "bbm7", "B flat minor 7", "f#", "sus" all work. */
 const norm = (s) =>
-  s.toLowerCase().replace(/♯/g, '#').replace(/♭/g, 'b').replace(/\bsharp\b/g, '#').replace(/\bflat\b/g, 'b').replace(/\s+/g, '')
+  s
+    .replace(/M(?=7|9|aj)/g, (m, i, str) => (str.slice(i, i + 3) === 'Maj' ? 'm' : 'maj')) // capital M means major: CM7 = Cmaj7, CmM7 = Cm(maj7)
+    .toLowerCase()
+    .replace(/♯/g, '#').replace(/♭/g, 'b').replace(/\bsharp\b/g, '#').replace(/\bflat\b/g, 'b')
+    .replace(/[\s()/]+/g, '')
 
 export default function ChordsPage() {
   const [params, setParams] = useSearchParams()
@@ -75,7 +79,8 @@ export default function ChordsPage() {
       (c) =>
         (root === 'all' || c.root.id === root) &&
         (group === 'all' || c.type.group === group) &&
-        (!nq || norm(c.id).startsWith(nq) || norm(c.symbol).startsWith(nq) || norm(c.name).includes(nq)),
+        (!nq || norm(c.id).startsWith(nq) || norm(c.symbol).startsWith(nq) || norm(c.name).includes(nq) ||
+          (c.type.aliases ?? []).some((a) => norm(c.root.id + a).startsWith(nq) || norm(a) === nq)),
     )
   }, [root, group, q])
 
