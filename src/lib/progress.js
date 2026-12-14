@@ -61,14 +61,23 @@ export function createLocalStorageAdapter(key = STORAGE_KEY) {
 }
 export const localStorageAdapter = createLocalStorageAdapter()
 
-/** The progress this browser made while signed out. */
-export const guestState = () => localStorageAdapter.load()
+const hasProgress = (g) => !!(g.placement || Object.keys(g.stages).length || g.practice.length)
 
-/** Whether this browser holds progress made before signing in. */
-export function guestHasProgress() {
-  const g = guestState()
-  return !!(g.placement || Object.keys(g.stages).length || g.practice.length)
+/**
+ * The progress this browser holds for someone about to create an account: the history of
+ * an older browser-only account with the same username (accounts before the database
+ * existed were stored under `fretpath:progress:v1:user:<name>`), or else the guest progress.
+ */
+export function guestState(username) {
+  if (username) {
+    const legacy = createLocalStorageAdapter(`${STORAGE_KEY}:user:${username.trim().toLowerCase()}`).load()
+    if (hasProgress(legacy)) return legacy
+  }
+  return localStorageAdapter.load()
 }
+
+/** Whether this browser holds progress to bring into a new account (see guestState). */
+export const guestHasProgress = (username) => hasProgress(guestState(username))
 
 let adapter = localStorageAdapter
 export const getAdapter = () => adapter

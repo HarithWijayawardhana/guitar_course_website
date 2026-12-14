@@ -48,14 +48,14 @@ export default function AccountPage() {
   const navigate = useNavigate()
   const [params] = useSearchParams()
   const prefill = params.get('create') ?? ''
-  const [mode, setMode] = useState(prefill || !guestHasProgress() ? 'create' : 'signin')
+  const [mode, setMode] = useState(prefill || !guestHasProgress(prefill) ? 'create' : 'signin')
   const [username, setUsername] = useState(prefill)
   const [password, setPassword] = useState('')
   const [confirm, setConfirm] = useState('')
   const [keep, setKeep] = useState(true)
   const [error, setError] = useState('')
   const [busy, setBusy] = useState(false)
-  const hasGuest = guestHasProgress()
+  const hasGuest = guestHasProgress(username)
 
   async function submit(e) {
     e.preventDefault()

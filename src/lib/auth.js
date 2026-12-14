@@ -75,7 +75,7 @@ export async function createAccount(rawUsername, password, { keepGuestProgress =
     res = await fetch('/api/signup', {
       method: 'POST',
       headers: { 'content-type': 'application/json' },
-      body: JSON.stringify({ username, password, state: keepGuestProgress ? guestState() : null }),
+      body: JSON.stringify({ username, password, state: keepGuestProgress ? guestState(username) : null }),
     })
   } catch {
     throw new Error('Could not reach the server. Check your connection and try again.')
