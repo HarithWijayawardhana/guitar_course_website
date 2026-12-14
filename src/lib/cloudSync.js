@@ -56,11 +56,21 @@ export function createCloudAdapter(supabase, userId) {
       clearTimeout(timer)
       await push()
     },
-    /** Download the server copy and keep whichever is newer. */
-    async pull() {
+    /**
+     * Download the server copy and keep whichever is newer. If the account has no progress
+     * yet, `fallback()` (this browser's guest or older local history) is uploaded instead.
+     */
+    async pull(fallback) {
       const { data, error } = await supabase.from('progress').select('state, updated_at').eq('user_id', userId).maybeSingle()
       if (error) return setStatus('offline')
       const remote = data?.state && Object.keys(data.state).length ? data.state : null
+      if (!remote && !getState().updatedAt) {
+        const local = fallback?.()
+        if (local) {
+          replaceState(local)
+          return this.save(getState())
+        }
+      }
       const mine = getState()
       const remoteAt = remote?.updatedAt ?? data?.updated_at ?? ''
       if (remote && (!mine.updatedAt || remoteAt >= mine.updatedAt)) {

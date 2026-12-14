@@ -31,7 +31,8 @@ function applyUser(user) {
     const adapter = createCloudAdapter(supabase, user.id)
     setAdapter(adapter) // shows the cached copy straight away
     // Supabase warns against awaiting its calls inside onAuthStateChange, so defer the download.
-    setTimeout(() => adapter.pull(), 0)
+    // An account with no progress yet picks up this browser's history (see cloudSync pull).
+    setTimeout(() => adapter.pull(() => (guestHasProgress(user.username) ? guestState(user.username) : null)), 0)
   } else {
     setAdapter(localStorageAdapter)
   }
