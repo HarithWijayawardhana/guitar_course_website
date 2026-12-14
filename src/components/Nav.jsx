@@ -11,6 +11,7 @@ import { useCurrentUser } from '../lib/auth'
 const LINKS = [
   ['/', 'Home'],
   ['/path', 'Learning Path'],
+  ['/chords', 'Chords'],
   ['/practice', 'Practice'],
   ['/placement', 'Placement Quiz'],
 ]
